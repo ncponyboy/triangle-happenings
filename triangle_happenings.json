@@ -1,259 +1,6 @@
 {
   "events": [
     {
-      "id": "d0560c2920e1",
-      "title": "Army Calls Detonation of Bomb Chemicals in Iowa A Success After Earlier Fears of A Toxic Plume",
-      "date": "2026-11-27T14:41:17",
-      "location": "Chapel Hill, NC",
-      "description": "",
-      "source": "Chapelboro",
-      "url": "https://chapelboro.com/world-news/army-calls-detonation-of-bomb-chemicals-in-iowa-a-success-after-earlier-fears-of-a-toxic-plume",
-      "latitude": 35.9132,
-      "longitude": -79.0558
-    },
-    {
-      "id": "c2de5a451672",
-      "title": "The Hunger Games: Sunrise",
-      "date": "2026-11-27T15:30:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/48990/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
-      "id": "f24157f9498c",
-      "title": "Museum Admission",
-      "date": "2026-11-27T19:00:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/47619/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
-      "id": "196258cd8dd7",
-      "title": "Friendsgiving Featuring Duck & friends",
-      "date": "2026-11-27T20:00:00",
-      "location": "Lincoln Theatre, 126 E Cabarrus St, Raleigh, NC",
-      "description": "",
-      "source": "Lincoln Theatre",
-      "url": "https://lincolntheatre.com/event/friendsgiving-featuring-duck-friends/lincoln-theatre/raleigh-north-carolina/",
-      "latitude": 35.774,
-      "longitude": -78.6376
-    },
-    {
-      "id": "75369c6eb4d5",
-      "title": "The Polar Express 3D",
-      "date": "2026-11-28T10:00:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/49082/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
-      "id": "9eefa8e398df",
-      "title": "Magic Tree House Space Mission",
-      "date": "2026-11-28T10:30:00",
-      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
-      "description": "",
-      "source": "Morehead Planetarium",
-      "url": "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-318/",
-      "latitude": 35.9133,
-      "longitude": -79.0521
-    },
-    {
-      "id": "d6a6b041bd70",
-      "title": "Small Business Saturday: The Art of Giving",
-      "date": "2026-11-28T11:00:00",
-      "location": "NCMA Winston-Salem Downtown | 400 W Fourth St. Ste. 130",
-      "description": "/ Events / Events Events Overview General Admission Free Share: Gift a Membership Gifting membership is a great way to support the Museum while sharing your love of art with someone who matters to you",
-      "source": "NC Museum of Art",
-      "url": "https://ncartmuseum.org/event/small-business-saturday-the-art-of-giving/",
-      "latitude": 35.8027,
-      "longitude": -78.6893
-    },
-    {
-      "id": "07a96b5ce3c1",
-      "title": "Earthquakes, Volcanoes, and Tsunamis",
-      "date": "2026-11-28T12:00:00",
-      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
-      "description": "",
-      "source": "Morehead Planetarium",
-      "url": "https://moreheadplanetarium.org/calendar/earthquakes-volcanoes-and-tsunamis-192/",
-      "latitude": 35.9133,
-      "longitude": -79.0521
-    },
-    {
-      "id": "693535218808",
-      "title": "Public Tour",
-      "date": "2026-11-28T13:00:00",
-      "location": "West Building",
-      "description": "/ Events / Events Events Overview General Admission Free Share:",
-      "source": "NC Museum of Art",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2026-11-28/",
-      "latitude": 35.8027,
-      "longitude": -78.6893
-    },
-    {
-      "id": "29c2e3914692",
-      "title": "Supermassive Black Holes",
-      "date": "2026-11-28T13:30:00",
-      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
-      "description": "",
-      "source": "Morehead Planetarium",
-      "url": "https://moreheadplanetarium.org/calendar/supermassive-black-holes-153/",
-      "latitude": 35.9133,
-      "longitude": -79.0521
-    },
-    {
-      "id": "68c980978a77",
-      "title": "The Hunger Games: Sunrise",
-      "date": "2026-11-28T15:00:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/48992/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
-      "id": "aefa0e9a6813",
-      "title": "The Longest Night: A Winter's Tale",
-      "date": "2026-11-28T15:00:00",
-      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
-      "description": "",
-      "source": "Morehead Planetarium",
-      "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-144/",
-      "latitude": 35.9133,
-      "longitude": -79.0521
-    },
-    {
-      "id": "71f5f7c628c7",
-      "title": "Carolina Skies",
-      "date": "2026-11-28T16:30:00",
-      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
-      "description": "",
-      "source": "Morehead Planetarium",
-      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-550/",
-      "latitude": 35.9133,
-      "longitude": -79.0521
-    },
-    {
-      "id": "0918e7d512ef",
-      "title": "Museum Admission",
-      "date": "2026-11-28T19:00:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/47643/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
-      "id": "0e7a2be54160",
-      "title": "Carolina Hurricanes vs. Ottawa",
-      "date": "2026-11-28T19:00:00",
-      "location": "Lenovo Center, Raleigh, NC",
-      "description": "Carolina Hurricanes NHL hockey game.",
-      "source": "Carolina Hurricanes",
-      "url": "https://www.nhl.com/hurricanes/schedule",
-      "latitude": 35.8033,
-      "longitude": -78.7228
-    },
-    {
-      "id": "809353be3459",
-      "title": "PhilStock \u201926",
-      "date": "2026-11-28T20:00:00",
-      "location": "Cat's Cradle, 300 E Main St, Carrboro, NC",
-      "description": "",
-      "source": "Cat's Cradle",
-      "url": "https://catscradle.com/event/philstock-26/cats-cradle-back-room/carrboro-north-carolina/",
-      "latitude": 35.9094,
-      "longitude": -79.0758
-    },
-    {
-      "id": "2dadfc06d1e7",
-      "title": "Crazy Chester: A Very Carrboro Tribute To The Band & The Last Waltz 50th Anniversary Tour",
-      "date": "2026-11-28T20:00:00",
-      "location": "Cat's Cradle, 300 E Main St, Carrboro, NC",
-      "description": "",
-      "source": "Cat's Cradle",
-      "url": "https://catscradle.com/event/crazy-chester-a-very-carrboro-tribute-to-the-band-the-last-waltz-50th-anniversary-tour/cats-cradle/carrboro-north-carolina/",
-      "latitude": 35.9094,
-      "longitude": -79.0758
-    },
-    {
-      "id": "539bd85056bc",
-      "title": "Thanksgiving Reggae Jam ft. Cruical Fiya & More",
-      "date": "2026-11-28T20:00:00",
-      "location": "Lincoln Theatre, 126 E Cabarrus St, Raleigh, NC",
-      "description": "",
-      "source": "Lincoln Theatre",
-      "url": "https://lincolntheatre.com/event/thanksgiving-reggae-jam-ft-cruical-fiya-more/lincoln-theatre/raleigh-north-carolina/",
-      "latitude": 35.774,
-      "longitude": -78.6376
-    },
-    {
-      "id": "c96b7b517ec8",
-      "title": "A THRILL OF HOPE -All Church Advent Program - 9:45am",
-      "date": "2026-11-29T09:45:00",
-      "location": "Divinity School",
-      "description": "Adults, youth, and children are invited join us to share in A Thrill of Hope! Advent begins in a weary world, fractured by division and despair. Yet across generations, humanity has clung to the hope ",
-      "source": "Duke Events",
-      "url": "https://congregation.chapel.duke.edu/children",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "9238b7c1a749",
-      "title": "Museum Store Sunday",
-      "date": "2026-11-29T10:00:00",
-      "location": "West Building, Museum Store",
-      "description": "/ Events / Events Events Overview General Admission Free Share: Gift a Membership Gifting membership is a great way to support the Museum while sharing your love of art with someone who matters to you",
-      "source": "NC Museum of Art",
-      "url": "https://ncartmuseum.org/event/museum-store-sunday/",
-      "latitude": 35.8027,
-      "longitude": -78.6893
-    },
-    {
-      "id": "98d74cc91a31",
-      "title": "The Polar Express 3D",
-      "date": "2026-11-29T10:00:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/49084/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
-      "id": "e4ab6893a03a",
-      "title": "University Worship",
-      "date": "2026-11-29T11:00:00",
-      "location": "Duke Chapel",
-      "description": "Join us in worship that offers stirring preaching, inspiring sacred music, and faithful prayer. Held year-round amid the beautiful, soaring architecture of Duke Chapel, this interdenominational Christ",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "b8c3686bbfc7",
-      "title": "Public Tour of Duke Chapel",
-      "date": "2026-11-29T13:00:00",
-      "location": "West Building",
-      "description": "Learn about the history, architecture, and life of Duke Chapel on this tour, which is free and open to the public. The tour begins at 12:15 p.m., or immediately following the conclusion of the Sunday ",
-      "source": "NC Museum of Art",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2026-11-29/",
-      "latitude": 35.8027,
-      "longitude": -78.6893
-    },
-    {
       "id": "adb5fd9d93bb",
       "title": "Mars: The Ultimate Voyage",
       "date": "2026-11-29T13:30:00",
@@ -679,6 +426,28 @@
       "description": "Health Assessment is a free, confidential health screening provided through Duke benefits. It includes total cholesterol, blood pressure, blood glucose, BMI, waist circumference height, weight and bod",
       "source": "Duke Events",
       "url": "https://hr.duke.edu/wellness/health-assessments/",
+      "latitude": 35.994,
+      "longitude": -78.8986
+    },
+    {
+      "id": "99cb2ec7939f",
+      "title": "LearnIT@ Lunch presents: Estimating Your AI's Power and Water Use",
+      "date": "2026-12-02T12:00:00",
+      "location": "None",
+      "description": "Meeting ID: 966 2686 6173 Passcode: 808476 Join us as we give a general awareness of estimating and understanding the power/water consumption of your AI use\". Learn how to be cognizant and responsible",
+      "source": "Duke Events",
+      "url": "https://calendar.duke.edu",
+      "latitude": 35.994,
+      "longitude": -78.8986
+    },
+    {
+      "id": "76bf2d96ba4b",
+      "title": "Joint NC BERD Seminar: Providing an NIH (or similar) Grant Review: How To Be a Good Reviewer",
+      "date": "2026-12-02T12:00:00",
+      "location": "Virtual",
+      "description": "This session will cover general strategies and best practices on how to review grants, including how to cover review of specific sections (i.e., Approach, Significance and Innovation), what is helpful",
+      "source": "Duke Events",
+      "url": "https://ctsi.wakehealth.edu/education-and-training/search-educational-offerings/b/biostatistics-epidemiology-and-research-design-berd-lunch-and-learn-series",
       "latitude": 35.994,
       "longitude": -78.8986
     },
@@ -1163,6 +932,17 @@
       "description": "/ Events / Events Events Overview General Admission Free Share:",
       "source": "NC Museum of Art",
       "url": "https://ncartmuseum.org/event/in-motion-in-time-casting-crowns-frankie-lee-iii-interprets-basquiat/",
+      "latitude": 35.8027,
+      "longitude": -78.6893
+    },
+    {
+      "id": "e9c72a4fe799",
+      "title": "Public Tour",
+      "date": "2026-12-12T13:00:00",
+      "location": "West Building",
+      "description": "/ Events / Events Events Overview General Admission Free Share:",
+      "source": "NC Museum of Art",
+      "url": "https://ncartmuseum.org/event/public-tour-2/2026-12-12/",
       "latitude": 35.8027,
       "longitude": -78.6893
     },
@@ -2344,6 +2124,17 @@
       "longitude": -79.0758
     },
     {
+      "id": "e5962df05146",
+      "title": "Durham Bulls vs. Nashville Sounds",
+      "date": "2027-03-28T21:05:00",
+      "location": "Durham Bulls Athletic Park, Durham, NC",
+      "description": "Durham Bulls minor league baseball \u2014 Triple-A affiliate of the Tampa Bay Rays.",
+      "source": "Durham Bulls",
+      "url": "https://www.milb.com/durham",
+      "latitude": 35.9883,
+      "longitude": -78.8986
+    },
+    {
       "id": "4f7c45fda569",
       "title": "Haken \u2013 In A Fever Dream Tour",
       "date": "2027-03-29T20:00:00",
@@ -2663,8 +2454,8 @@
       "longitude": -78.6383
     }
   ],
-  "last_updated": "2026-11-27T15:42:32.650087",
-  "total_events": 242,
+  "last_updated": "2026-11-29T14:39:14.014352",
+  "total_events": 223,
   "sources": [
     "Manual Events",
     "Visit Raleigh",
@@ -2695,22 +2486,22 @@
     "Visit Raleigh": 0,
     "Indy Week": 0,
     "Visit Durham": 0,
-    "Chapelboro": 1,
+    "Chapelboro": 0,
     "DPAC": 0,
-    "NC Museum of Art": 27,
-    "Cat's Cradle": 78,
-    "Lincoln Theatre": 40,
+    "NC Museum of Art": 24,
+    "Cat's Cradle": 76,
+    "Lincoln Theatre": 38,
     "Raleigh Arts": 0,
-    "Duke Events": 33,
+    "Duke Events": 32,
     "UNC Events": 4,
     "NC State Events": 1,
-    "Marbles Kids Museum": 10,
-    "Morehead Planetarium": 8,
+    "Marbles Kids Museum": 4,
+    "Morehead Planetarium": 3,
     "Raleigh Little Theatre": 6,
     "PlayMakers Rep": 3,
     "Artspace Raleigh": 0,
-    "Durham Bulls": 2,
-    "Carolina Hurricanes": 31,
+    "Durham Bulls": 3,
+    "Carolina Hurricanes": 30,
     "Booth Amphitheatre": 0,
     "Red Hat Amphitheater": 1,
     "The Ritz": 0
@@ -2738,6 +2529,6 @@
     "Carolina Hurricanes": 0,
     "Booth Amphitheatre": 0,
     "Red Hat Amphitheater": 0,
-    "The Ritz": 1
+    "The Ritz": 0
   }
 }
