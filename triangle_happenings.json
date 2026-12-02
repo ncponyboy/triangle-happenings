@@ -1,347 +1,6 @@
 {
   "events": [
     {
-      "id": "adb5fd9d93bb",
-      "title": "Mars: The Ultimate Voyage",
-      "date": "2026-11-29T13:30:00",
-      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
-      "description": "",
-      "source": "Morehead Planetarium",
-      "url": "https://moreheadplanetarium.org/calendar/mars-the-ultimate-voyage-227/",
-      "latitude": 35.9133,
-      "longitude": -79.0521
-    },
-    {
-      "id": "1190aa32319c",
-      "title": "The Hunger Games: Sunrise OCAP",
-      "date": "2026-11-29T15:00:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/48994/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
-      "id": "7eb7fb54cca3",
-      "title": "The Longest Night: A Winter's Tale",
-      "date": "2026-11-29T15:00:00",
-      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
-      "description": "",
-      "source": "Morehead Planetarium",
-      "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-145/",
-      "latitude": 35.9133,
-      "longitude": -79.0521
-    },
-    {
-      "id": "dfe646bcebb9",
-      "title": "Carolina Skies",
-      "date": "2026-11-29T16:30:00",
-      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
-      "description": "",
-      "source": "Morehead Planetarium",
-      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-551/",
-      "latitude": 35.9133,
-      "longitude": -79.0521
-    },
-    {
-      "id": "f4808b1baa95",
-      "title": "Museum Admission",
-      "date": "2026-11-29T19:00:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/47644/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
-      "id": "69007b85aac2",
-      "title": "Undergraduate classes resume (8:30 AM)",
-      "date": "2026-11-30T08:30:00",
-      "location": "None",
-      "description": "Undergraduate classes resume (8:30 AM)",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "f51f274c8128",
-      "title": "Executive Director, Entrepreneurship Search Committee Charge Meeting",
-      "date": "2026-11-30T08:30:00",
-      "location": "NC State University, Raleigh, NC",
-      "description": "",
-      "source": "NC State Events",
-      "url": "https://calendar.ncsu.edu/event/executive-director-entrepreneurship-search-committee-charge-meeting",
-      "latitude": 35.7847,
-      "longitude": -78.6821
-    },
-    {
-      "id": "c0aad3de74f9",
-      "title": "Mobile Health Assessment",
-      "date": "2026-11-30T09:30:00",
-      "location": "None",
-      "description": "Health Assessment is a free, confidential health screening provided through Duke benefits. It includes total cholesterol, blood pressure, blood glucose, BMI, waist circumference height, weight and bod",
-      "source": "Duke Events",
-      "url": "https://hr.duke.edu/wellness/health-assessments/",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "5c89a945c5a4",
-      "title": "Member Monday: Ancient Nubia",
-      "date": "2026-11-30T10:00:00",
-      "location": "NC Museum of Art, 2110 Blue Ridge Rd, Raleigh, NC",
-      "description": "/ Events / Events Events Overview Members Only Free Share:",
-      "source": "NC Museum of Art",
-      "url": "https://ncartmuseum.org/event/member-monday-ancient-nubia/",
-      "latitude": 35.8027,
-      "longitude": -78.6893
-    },
-    {
-      "id": "1ae702b5d243",
-      "title": "Monday Moves",
-      "date": "2026-11-30T12:30:00",
-      "location": "Webcast",
-      "description": "Make the most of your lunch break with Monday Moves! From 12:30-12:50 PM every Monday, you can participate in online guided stretch breaks with the LIVE FOR LIFE Fitness Team to benefit your mental an",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "5624dbccd2a0",
-      "title": "Justice in AI - Monthly Lunch",
-      "date": "2026-11-30T12:30:00",
-      "location": "Gross Hall, Ahmadieh Family Grand Hall, Room 330",
-      "description": "The faculty and graduate student affiliates of the Institute will present their own works-in-progress at monthly lunches from September 2026 through January 2027, to get to know each other better, pro",
-      "source": "Duke Events",
-      "url": "https://sites.duke.edu/justiceinai/",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "3884a14ee1a3",
-      "title": "Infectious Diseases Grand Rounds: \"Inside DCRI: How ID Research Happens at the World's Largest Academic CRO\"",
-      "date": "2026-11-30T16:00:00",
-      "location": "Hanes House 131",
-      "description": "Global Learning Objectives: Review and discuss diagnostic and treatment plans for diseases seen in Infectious Diseases. Discuss clinical research findings and advances in therapy as appropriate for th",
-      "source": "Duke Events",
-      "url": "https://duke.zoom.us/j/92640504548?pwd=nRQFLdXBaAUNYava3VgmzUWEJHbh0w.1",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "f643875a75a2",
-      "title": "GROUNDING AMERICA: COTTON guest talk",
-      "date": "2026-11-30T17:00:00",
-      "location": "None",
-      "description": "November 30. 2026. Fredric Jameson Gallery. GUEST TALK. BLACK COTTON U.S. Featuring Julius Tillery. For five generations, the Tillery family has worked the land of Northeastern NC. Black Cotton U.S. a",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "ad35c25e0100",
-      "title": "Sperling Center Presents Undergraduate Doc Fest",
-      "date": "2026-11-30T19:00:00",
-      "location": "Rubenstein Arts Center, Film Theater",
-      "description": "The Sperling Center for Jewish Studies at Duke University is pleased to present its Undergraduate Documentary Film Festival, featuring original documentary films created by Duke undergraduates explori",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "7688f02c0720",
-      "title": "Marbles is Closed",
-      "date": "2026-11-30T19:00:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/48816/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
-      "id": "17ea57afeac8",
-      "title": "Hematology Case Conference:",
-      "date": "2026-12-01T08:00:00",
-      "location": "Duke South, Room M224",
-      "description": "This weekly conference is held each Tuesday from 8-9 a.m. and includes case-based presentations on a wide variety of topics in hematology. In general, discussion will cover inpatient and outpatient pr",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "e052ff0d47fe",
-      "title": "Gastronauts",
-      "date": "2026-12-01T10:00:00",
-      "location": "None",
-      "description": "Gastronauts is a focused group of researchers passionate about gut-brain matters. From food to mood, we are always thinking about how to tap into the gut to improve human health and the world in which",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "e07d55ae944e",
-      "title": "Neurobiology Seminar: Zoe Donaldson: \"Neurobiology of pair bonding in prairie voles\"",
-      "date": "2026-12-01T10:00:00",
-      "location": "Bryan Research 103",
-      "description": "Zoe Donaldson is Professor of Behavioral Neuroscience at The University of Colorado Boulder.",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "6c1bf62968e8",
-      "title": "FHI & DUP | Publishing Fundamentals II",
-      "date": "2026-12-01T10:00:00",
-      "location": "Doris Duke Center at Sarah P. Duke Gardens",
-      "description": "To mark the Centennial of Duke University Press (DUP), DUP and the John Hope Franklin Humanities Institute (FHI) are jointly hosting the second event in the 2026 series, Publishing Fundamentals. This ",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "bc1cc89b76cd",
-      "title": "Mobile Health Assessment",
-      "date": "2026-12-01T10:30:00",
-      "location": "None",
-      "description": "Health Assessment is a free, confidential health screening provided through Duke benefits. It includes total cholesterol, blood pressure, blood glucose, BMI, waist circumference height, weight and bod",
-      "source": "Duke Events",
-      "url": "https://hr.duke.edu/wellness/health-assessments/",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "50f480407d30",
-      "title": "RNHD seminar | Kim: APOBEC3 mutagenesis promotes squamous differentiation in urothelial bladder cancer.",
-      "date": "2026-12-01T11:30:00",
-      "location": "Bryan Research 103",
-      "description": "The Pharmacology and Cancer Biology seminar series \"Regulatory Networks in Health and Disease\" is held during the academic year. Outside speakers are selected from a pool of nominations made by facult",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "ba1bfe544e0a",
-      "title": "Duke Pratt in Costa Rica Summer 2027 Info Session",
-      "date": "2026-12-01T11:30:00",
-      "location": "Teer 203",
-      "description": "December 1 | 11:30 a.m.-12:15 p.m. | Teer 203 Spend six weeks in Costa Rica while staying on track with your engineering coursework. Duke Pratt in Costa Rica combines an engineering course with Spanis",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "a4d27cfec57c",
-      "title": "Chemistry Seminar Presented by Prof. Hans Renata (Rice University)Combining Synthetic Chemistry and Biology to Streamline Access to Complex Molecules",
-      "date": "2026-12-01T11:40:00",
-      "location": "French Family Science Center 2237",
-      "description": "The Department of Chemistry is excited to host Prof. Hans Renata (Rice University) on Tuesday, December 1, 2026, for a departmental seminar. By virtue of their unrivaled selectivity profiles, enzymes ",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "c2e65c56116a",
-      "title": "DQC Seminar Series: An End-to-End Approach to the Challenges in Photonic Integrated Circuits (PIC) and Packaging",
-      "date": "2026-12-01T12:00:00",
-      "location": "None",
-      "description": "AIM Photonics, a Department of War Manufacturing Innovation Institute (DoW MII), offers end-to-end services spanning photonic integrated circuits (PICs), interposers, heterogeneous integration (HI), e",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "f9b1b5cf8a54",
-      "title": "MMCi Program Overview",
-      "date": "2026-12-01T12:00:00",
-      "location": "None",
-      "description": "Ready to shape the future of digital health, AI, and clinical innovation? The Master of Management in Clinical Informatics (MMCi) at Duke University School of Medicine prepares healthcare professional",
-      "source": "Duke Events",
-      "url": "https://medschool.duke.edu/education/health-professions-education-programs/master-management-clinical-informatics",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "60ed6ffd47ff",
-      "title": "Organ Demonstration",
-      "date": "2026-12-01T13:00:00",
-      "location": "Duke Chapel",
-      "description": "This organ demonstration is an opportunity to stop in to hear a Duke Chapel organ or B\u00f6sendorfer grand piano played in the informal atmosphere of an open rehearsal. These demonstrations are typically ",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "59202e8aeb01",
-      "title": "Who Owns Patriot Culture?: Frederick Douglass, Martin R. Delany, and the Roots of Intelligent Patriotism\u201d",
-      "date": "2026-12-01T13:30:00",
-      "location": "Smith Warehouse, Ahmadieh Family Lecture Hall, Bay 4, C105",
-      "description": "In this talk, Roy examines the emergence and evolution of what he calls \"Patriot Culture\" in American society, and in particular the ways in which African American political thinkers diagnosed and eng",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "cbd4b8de7002",
-      "title": "Mindful Moment",
-      "date": "2026-12-01T14:00:00",
-      "location": "Webcast",
-      "description": "Every Tuesday at 2 p.m., take a moment to relax, recharge, and re-center yourself with Mindful Moment, a group mindfulness program offered by LIVE FOR LIFE. During these quick, 15-minute sessions, you",
-      "source": "Duke Events",
-      "url": "https://hr.duke.edu/wellness/webinars/mindfulness/",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "c2f6d748d4fb",
-      "title": "Physician-Scientist Strong Start Award Townhall",
-      "date": "2026-12-01T16:00:00",
-      "location": "Virtual",
-      "description": "Join this December 1st virtual meeting at 4 PM to learn about the Physician-Scientist \"Strong Start\" program and hear directly from Strong Start scholars how the program supported their journey to ind",
-      "source": "Duke Events",
-      "url": "https://medschool.duke.edu/research/research-support/research-support-offices/office-physician-scientist-development/research",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "85fb72c5ff6b",
-      "title": "Duke Chorale: Holiday Concert feat. Durham School of the Arts",
-      "date": "2026-12-01T19:00:00",
-      "location": "Duke Chapel",
-      "description": "Celebrate the season with the Duke Chorale and special guests from Durham School of the Arts in a joyful, family-friendly concert at Duke Chapel. Featuring lullabies, carols, and seasonal music from S",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "cf310d1f615b",
-      "title": "Chamber Music at Duke: Concert 2",
-      "date": "2026-12-01T19:00:00",
-      "location": "East Duke 201 - Nelson Music Room",
-      "description": "Experience the artistry, collaboration, and expressive range of Duke student musicians during the second and final night of this two-concert chamber music series. Featuring performers from the Duke Ch",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
       "id": "118f4a6e1bec",
       "title": "Duke Anesthesiology Grand Rounds",
       "date": "2026-12-02T07:00:00",
@@ -430,6 +89,39 @@
       "longitude": -78.8986
     },
     {
+      "id": "965085d5d50e",
+      "title": "Journey to Space 3D",
+      "date": "2026-12-02T10:15:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/48531/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "4415084c0c8d",
+      "title": "Free Employee Wellness and Fitness Classes",
+      "date": "2026-12-02T11:00:00",
+      "location": "NC State University, Raleigh, NC",
+      "description": "",
+      "source": "NC State Events",
+      "url": "https://calendar.ncsu.edu/event/free-employee-wellness-and-fitness-classes",
+      "latitude": 35.7847,
+      "longitude": -78.6821
+    },
+    {
+      "id": "f9746ffee0dd",
+      "title": "Flight of the Butterflies 3D",
+      "date": "2026-12-02T11:15:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/48228/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
       "id": "99cb2ec7939f",
       "title": "LearnIT@ Lunch presents: Estimating Your AI's Power and Water Use",
       "date": "2026-12-02T12:00:00",
@@ -452,6 +144,105 @@
       "longitude": -78.8986
     },
     {
+      "id": "32d36c976fb5",
+      "title": "Hart Fellowship Virtual Info Session",
+      "date": "2026-12-02T12:00:00",
+      "location": "Virtual",
+      "description": "Want to learn more about the 2027-2028 Hart Fellowship? Join the Hart Fellowship team for a virtual info session on Wednesday, December 2, at noon. It will last about an hour. What we'll cover: - The ",
+      "source": "Duke Events",
+      "url": "https://duke.zoom.us/j/99821323666",
+      "latitude": 35.994,
+      "longitude": -78.8986
+    },
+    {
+      "id": "ecb0ddacf556",
+      "title": "Secrets of Great Salt Lake",
+      "date": "2026-12-02T12:15:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49134/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "230c9b472e33",
+      "title": "Organ Demonstration",
+      "date": "2026-12-02T13:00:00",
+      "location": "Duke Chapel",
+      "description": "This organ demonstration is an opportunity to stop in to hear a Duke Chapel organ or B\u00f6sendorfer grand piano played in the informal atmosphere of an open rehearsal. These demonstrations are typically ",
+      "source": "Duke Events",
+      "url": "https://calendar.duke.edu",
+      "latitude": 35.994,
+      "longitude": -78.8986
+    },
+    {
+      "id": "9e3b5dffdc21",
+      "title": "Cities of the Future 3D",
+      "date": "2026-12-02T13:15:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49135/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "3efeee0bfe78",
+      "title": "DQC Theory Seminars",
+      "date": "2026-12-02T14:00:00",
+      "location": "Gross Hall 324",
+      "description": "The DQC Theory Seminars meet every other Wednesday from 2:00-3:00 p.m. in Gross Hall 324, beginning September 2. Tea and cookies are available from 1:45 p.m. Talks are primarily given by students and ",
+      "source": "Duke Events",
+      "url": "https://calendar.duke.edu",
+      "latitude": 35.994,
+      "longitude": -78.8986
+    },
+    {
+      "id": "b73a91ffef23",
+      "title": "High-Performance Graph Analytics for Motif Finding in Neuroscience Connectome Graphs and Beyond using Arachne",
+      "date": "2026-12-02T14:00:00",
+      "location": "None",
+      "description": "Abstract: The growth of network-structured data across domains like neuroscience and cybersecurity demands scalable graph analytics, but complex tasks like subgraph isomorphism remain accessible only ",
+      "source": "Duke Events",
+      "url": "https://duke.is/CompHealthDec2026Seminar",
+      "latitude": 35.994,
+      "longitude": -78.8986
+    },
+    {
+      "id": "8992cf7e8678",
+      "title": "Wild Rescue 3D",
+      "date": "2026-12-02T14:15:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49136/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "1c1732df6cc1",
+      "title": "CAPER WIP",
+      "date": "2026-12-02T15:00:00",
+      "location": "None",
+      "description": "Occurs on Wednesdays from 3:00 PM to 4:00 PM via Zoom. Questions: Dr. Vijay Krishnamoorthy or Dr. Tetsu Ohnuma.",
+      "source": "Duke Events",
+      "url": "https://calendar.duke.edu",
+      "latitude": 35.994,
+      "longitude": -78.8986
+    },
+    {
+      "id": "b3e03ed7cfde",
+      "title": "Physics Colloquium - Confessions of a Converted Lecturer",
+      "date": "2026-12-02T15:30:00",
+      "location": "None",
+      "description": "I once believed I was a good teacher-until I realized my students were memorizing rather than truly understanding the material. Who was to blame? The students? The content? The painful truth was that ",
+      "source": "Duke Events",
+      "url": "https://calendar.duke.edu",
+      "latitude": 35.994,
+      "longitude": -78.8986
+    },
+    {
       "id": "24db22513a1b",
       "title": "Lecture: Chromatic Basquiat",
       "date": "2026-12-02T18:30:00",
@@ -461,6 +252,17 @@
       "url": "https://ncartmuseum.org/event/lecture-chromatic-basquiat/",
       "latitude": 35.8027,
       "longitude": -78.6893
+    },
+    {
+      "id": "92483051d59d",
+      "title": "Museum Admission",
+      "date": "2026-12-02T19:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/48884/",
+      "latitude": 35.776,
+      "longitude": -78.635
     },
     {
       "id": "38567fe5bc55",
@@ -474,6 +276,17 @@
       "longitude": -79.0558
     },
     {
+      "id": "7591af28589e",
+      "title": "We the People",
+      "date": "2026-12-03T10:15:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/47864/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
       "id": "4d90eabcb67f",
       "title": "Audio Description Tour of Ancient Nubia",
       "date": "2026-12-03T10:30:00",
@@ -483,6 +296,17 @@
       "url": "https://ncartmuseum.org/event/audio-description-tour-of-ancient-nubia-2/",
       "latitude": 35.8027,
       "longitude": -78.6893
+    },
+    {
+      "id": "7f5e796c24a7",
+      "title": "Superhuman Body 3D",
+      "date": "2026-12-03T12:15:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49137/",
+      "latitude": 35.776,
+      "longitude": -78.635
     },
     {
       "id": "a5fad63f73c3",
@@ -496,6 +320,17 @@
       "longitude": -78.6893
     },
     {
+      "id": "8c2c02d50da7",
+      "title": "Wild Rescue 3D",
+      "date": "2026-12-03T13:15:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49138/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
       "id": "287d32137662",
       "title": "Week of Balance: Therapy dog",
       "date": "2026-12-03T14:00:00",
@@ -505,6 +340,28 @@
       "url": "https://calendar.unc.edu/event/week-of-balance-pet-therapy-181",
       "latitude": 35.9132,
       "longitude": -79.0558
+    },
+    {
+      "id": "c7728e61c731",
+      "title": "Secrets of Great Salt Lake",
+      "date": "2026-12-03T14:15:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49139/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "3a566a9decbf",
+      "title": "Museum Admission",
+      "date": "2026-12-03T19:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/48909/",
+      "latitude": 35.776,
+      "longitude": -78.635
     },
     {
       "id": "1fc682358216",
@@ -529,6 +386,17 @@
       "longitude": -79.0758
     },
     {
+      "id": "ec0995bcc844",
+      "title": "Oceans: Our Blue Planet 3D",
+      "date": "2026-12-04T11:15:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/47790/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
       "id": "0eb5cbae8134",
       "title": "Jingle Bell Jog",
       "date": "2026-12-04T11:30:00",
@@ -540,6 +408,50 @@
       "longitude": -79.0558
     },
     {
+      "id": "f1f9d3aef115",
+      "title": "Secrets of Great Salt Lake",
+      "date": "2026-12-04T13:15:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49140/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "8de777c2e1cc",
+      "title": "Wild Rescue 3D",
+      "date": "2026-12-04T14:15:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49141/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "abd83a858e17",
+      "title": "We Are Stars",
+      "date": "2026-12-04T15:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/we-are-stars-231/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "d6e82679d2f1",
+      "title": "One Sky, Many Eyes",
+      "date": "2026-12-04T16:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/one-sky-many-eyes-199/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
       "id": "81262b8e7c1c",
       "title": "Family Movie Night: Abominable",
       "date": "2026-12-04T18:00:00",
@@ -549,6 +461,39 @@
       "url": "https://ncartmuseum.org/event/family-movie-night-abominable/",
       "latitude": 35.8027,
       "longitude": -78.6893
+    },
+    {
+      "id": "3664d575ec9c",
+      "title": "Evening with Elves",
+      "date": "2026-12-04T18:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/48048/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "1a797905593e",
+      "title": "The Hunger Games: Sunrise",
+      "date": "2026-12-04T18:30:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49282/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "02d1bc171bc9",
+      "title": "Museum Admission",
+      "date": "2026-12-04T19:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/48921/",
+      "latitude": 35.776,
+      "longitude": -78.635
     },
     {
       "id": "f23407711ba4",
@@ -595,6 +540,28 @@
       "longitude": -78.6376
     },
     {
+      "id": "acf5403f6431",
+      "title": "The Polar Express 2D OCAP",
+      "date": "2026-12-05T10:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49086/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "854e6353f059",
+      "title": "Music Makers",
+      "date": "2026-12-05T10:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49149/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
       "id": "75dddfd87c48",
       "title": "Family-Friendly Tours",
       "date": "2026-12-05T10:30:00",
@@ -604,6 +571,28 @@
       "url": "https://ncartmuseum.org/event/family-friendly-tours-7/",
       "latitude": 35.8027,
       "longitude": -78.6893
+    },
+    {
+      "id": "4303670999a4",
+      "title": "Magic Tree House Space Mission",
+      "date": "2026-12-05T10:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-319/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "80d2e5d6c22f",
+      "title": "Saturday Science Sparks: The Science of Robotics",
+      "date": "2026-12-05T11:00:00",
+      "location": "Morehead Planetarium and Science Center, 250 E Franklin St, Chapel Hill, North Carolina, 27516, Unit",
+      "description": "(Megan Mendenhall / Office of Research Communications) Join us for Saturday Science Sparks Mark your calendars! In this edition of Saturday Science Sparks, we\u2019ll be joined by the EELs Lab and Spot the",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/saturday-science-sparks-science-of-robotics/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
     },
     {
       "id": "fee0d2e14e1b",
@@ -617,6 +606,28 @@
       "longitude": -78.6893
     },
     {
+      "id": "65e94162d78b",
+      "title": "Messengers of Time & Space",
+      "date": "2026-12-05T12:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/messengers-of-time-space-59/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "62d83ee99f13",
+      "title": "The Polar Express 3D",
+      "date": "2026-12-05T12:30:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49087/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
       "id": "2a48c899d531",
       "title": "Docent-Led Public Tour of Ancient Nubia",
       "date": "2026-12-05T13:00:00",
@@ -628,6 +639,17 @@
       "longitude": -78.6893
     },
     {
+      "id": "5e111bd391c6",
+      "title": "Supermassive Black Holes",
+      "date": "2026-12-05T13:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/supermassive-black-holes-154/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
       "id": "74b2a9fb05c2",
       "title": "Art on the Dot",
       "date": "2026-12-05T14:30:00",
@@ -637,6 +659,50 @@
       "url": "https://ncartmuseum.org/event/art-on-the-dot-3/2026-12-05/",
       "latitude": 35.8027,
       "longitude": -78.6893
+    },
+    {
+      "id": "59a68818325d",
+      "title": "The Longest Night: A Winter's Tale",
+      "date": "2026-12-05T15:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-146/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "94be2a94dcce",
+      "title": "Carolina Skies",
+      "date": "2026-12-05T16:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-552/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "8d0c946b6f11",
+      "title": "The Hunger Games: Sunrise",
+      "date": "2026-12-05T18:30:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49283/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "dfec244da6cb",
+      "title": "Museum Admission",
+      "date": "2026-12-05T19:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/48932/",
+      "latitude": 35.776,
+      "longitude": -78.635
     },
     {
       "id": "709c96462643",
@@ -683,6 +749,28 @@
       "longitude": -78.6376
     },
     {
+      "id": "a54457c791ae",
+      "title": "The Polar Express 3D",
+      "date": "2026-12-06T10:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49088/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "30c3eb65c363",
+      "title": "The Polar Express 2D OCAP",
+      "date": "2026-12-06T12:30:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49089/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
       "id": "d92c4e6b0f64",
       "title": "Public Tour",
       "date": "2026-12-06T13:00:00",
@@ -692,6 +780,17 @@
       "url": "https://ncartmuseum.org/event/public-tour-2/2026-12-06/",
       "latitude": 35.8027,
       "longitude": -78.6893
+    },
+    {
+      "id": "ece3eb7ba146",
+      "title": "Mars: The Ultimate Voyage",
+      "date": "2026-12-06T13:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/mars-the-ultimate-voyage-228/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
     },
     {
       "id": "ad9b3afec708",
@@ -714,6 +813,50 @@
       "url": "https://ncartmuseum.org/event/art-on-the-dot-3/2026-12-06/",
       "latitude": 35.8027,
       "longitude": -78.6893
+    },
+    {
+      "id": "24923d3e1770",
+      "title": "The Longest Night: A Winter's Tale",
+      "date": "2026-12-06T15:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-147/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "851beb0f6300",
+      "title": "Carolina Skies",
+      "date": "2026-12-06T16:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-553/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "6f7710149c68",
+      "title": "The Hunger Games: Sunrise",
+      "date": "2026-12-06T18:30:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49284/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "ce6b7c747e61",
+      "title": "Museum Admission",
+      "date": "2026-12-06T19:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/48933/",
+      "latitude": 35.776,
+      "longitude": -78.635
     },
     {
       "id": "84f7a33b2f35",
@@ -870,6 +1013,28 @@
       "longitude": -78.6893
     },
     {
+      "id": "446063cc2f8e",
+      "title": "We Are Stars",
+      "date": "2026-12-11T15:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/we-are-stars-232/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "09a8257977db",
+      "title": "One Sky, Many Eyes",
+      "date": "2026-12-11T16:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/one-sky-many-eyes-200/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
       "id": "4f95366b9d15",
       "title": "Carolina Hurricanes vs. New York",
       "date": "2026-12-11T19:00:00",
@@ -914,6 +1079,17 @@
       "longitude": -78.6893
     },
     {
+      "id": "9975172c9185",
+      "title": "Magic Tree House Space Mission",
+      "date": "2026-12-12T10:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-320/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
       "id": "ec79e3b30d85",
       "title": "Notes on View: Holiday Special Featuring United Strings of Color",
       "date": "2026-12-12T11:00:00",
@@ -936,6 +1112,17 @@
       "longitude": -78.6893
     },
     {
+      "id": "552636307dec",
+      "title": "Earthquakes, Volcanoes, and Tsunamis",
+      "date": "2026-12-12T12:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/earthquakes-volcanoes-and-tsunamis-193/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
       "id": "e9c72a4fe799",
       "title": "Public Tour",
       "date": "2026-12-12T13:00:00",
@@ -945,6 +1132,50 @@
       "url": "https://ncartmuseum.org/event/public-tour-2/2026-12-12/",
       "latitude": 35.8027,
       "longitude": -78.6893
+    },
+    {
+      "id": "2fc20f072025",
+      "title": "Supermassive Black Holes",
+      "date": "2026-12-12T13:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/supermassive-black-holes-155/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "a03bf40517ac",
+      "title": "Art on the Dot",
+      "date": "2026-12-12T14:30:00",
+      "location": "West Building",
+      "description": "/ Events / Events Events Overview General Admission Free Share:",
+      "source": "NC Museum of Art",
+      "url": "https://ncartmuseum.org/event/art-on-the-dot-3/2026-12-12/",
+      "latitude": 35.8027,
+      "longitude": -78.6893
+    },
+    {
+      "id": "d9768096891c",
+      "title": "The Longest Night: A Winter's Tale",
+      "date": "2026-12-12T15:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-148/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "5abe24e2f0c3",
+      "title": "Carolina Skies",
+      "date": "2026-12-12T16:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-554/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
     },
     {
       "id": "08ab2016e3a9",
@@ -1002,6 +1233,39 @@
       "longitude": -78.7228
     },
     {
+      "id": "94ef63782c83",
+      "title": "Mars: The Ultimate Voyage",
+      "date": "2026-12-13T13:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/mars-the-ultimate-voyage-229/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "8b162fa71ec9",
+      "title": "The Longest Night: A Winter's Tale",
+      "date": "2026-12-13T15:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-149/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "fec016ebae67",
+      "title": "Carolina Skies",
+      "date": "2026-12-13T16:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-555/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
       "id": "e829d973ad68",
       "title": "School of Rock Chapel Hill\u2019s End of Season Showcase",
       "date": "2026-12-13T20:00:00",
@@ -1046,6 +1310,28 @@
       "longitude": -78.6376
     },
     {
+      "id": "d4e60daea1fa",
+      "title": "We Are Stars",
+      "date": "2026-12-18T15:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/we-are-stars-233/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "e18e865d4390",
+      "title": "One Sky, Many Eyes",
+      "date": "2026-12-18T16:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/one-sky-many-eyes-201/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
       "id": "b240d1a9a6de",
       "title": "He Is Legend\u2019s Holiday Hootenanny 4",
       "date": "2026-12-18T20:00:00",
@@ -1066,6 +1352,61 @@
       "url": "https://lincolntheatre.com/event/band-togethers-holiday-rock-rock-along-w-raleighoke/lincoln-theatre/raleigh-north-carolina/",
       "latitude": 35.774,
       "longitude": -78.6376
+    },
+    {
+      "id": "7a51986fa626",
+      "title": "Magic Tree House Space Mission",
+      "date": "2026-12-19T10:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-321/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "dc210b7d48ba",
+      "title": "Messengers of Time & Space",
+      "date": "2026-12-19T12:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/messengers-of-time-space-60/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "87612aa45ef0",
+      "title": "Supermassive Black Holes",
+      "date": "2026-12-19T13:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/supermassive-black-holes-156/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "b542d870f94b",
+      "title": "The Longest Night: A Winter's Tale",
+      "date": "2026-12-19T15:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-150/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "f81942979fe9",
+      "title": "Carolina Skies",
+      "date": "2026-12-19T16:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-556/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
     },
     {
       "id": "6f60bceaaf4e",
@@ -1110,6 +1451,17 @@
       "url": "https://lincolntheatre.com/event/yarn-w-dune-dogs-2/lincoln-theatre/raleigh-north-carolina/",
       "latitude": 35.774,
       "longitude": -78.6376
+    },
+    {
+      "id": "803a9ef48829",
+      "title": "Mars: The Ultimate Voyage",
+      "date": "2026-12-20T13:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/mars-the-ultimate-voyage-230/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
     },
     {
       "id": "d95f4312d77d",
@@ -1167,6 +1519,17 @@
       "longitude": -79.0758
     },
     {
+      "id": "98b283ce1561",
+      "title": "The All Y\u2019all New Years Ball",
+      "date": "2026-12-31T20:00:00",
+      "location": "Cat's Cradle, 300 E Main St, Carrboro, NC",
+      "description": "",
+      "source": "Cat's Cradle",
+      "url": "https://catscradle.com/event/the-all-yall-new-years-ball/cats-cradle-back-room/carrboro-north-carolina/",
+      "latitude": 35.9094,
+      "longitude": -79.0758
+    },
+    {
       "id": "439c5f9be710",
       "title": "Cosmic Charlie New Year\u2019s Eve Bash 2027",
       "date": "2026-12-31T20:00:00",
@@ -1211,6 +1574,17 @@
       "longitude": -78.7228
     },
     {
+      "id": "f56c074eeb98",
+      "title": "Jess Klein Band, Fox Fires",
+      "date": "2027-01-08T20:00:00",
+      "location": "Cat's Cradle, 300 E Main St, Carrboro, NC",
+      "description": "",
+      "source": "Cat's Cradle",
+      "url": "https://catscradle.com/event/jess-klein-band-fox-fires/cats-cradle-back-room/carrboro-north-carolina/",
+      "latitude": 35.9094,
+      "longitude": -79.0758
+    },
+    {
       "id": "50ee8ff43067",
       "title": "Crank It Loud Presents Emo Night Karaoke",
       "date": "2027-01-08T20:00:00",
@@ -1231,6 +1605,17 @@
       "url": "https://lincolntheatre.com/event/shoot-to-thrill-all-female-ac-dc-tribute-automag-stone-whiskey-4/lincoln-theatre/raleigh-north-carolina/",
       "latitude": 35.774,
       "longitude": -78.6376
+    },
+    {
+      "id": "b9291a11c863",
+      "title": "The Auxiliary",
+      "date": "2027-01-09T20:00:00",
+      "location": "Cat's Cradle, 300 E Main St, Carrboro, NC",
+      "description": "",
+      "source": "Cat's Cradle",
+      "url": "https://catscradle.com/event/the-auxiliary/cats-cradle-back-room/carrboro-north-carolina/",
+      "latitude": 35.9094,
+      "longitude": -79.0758
     },
     {
       "id": "96e862103a7f",
@@ -1497,17 +1882,6 @@
       "longitude": -79.0758
     },
     {
-      "id": "1d437d1180b7",
-      "title": "American Aquarium Package",
-      "date": "2027-02-04T20:00:00",
-      "location": "Lincoln Theatre, 126 E Cabarrus St, Raleigh, NC",
-      "description": "",
-      "source": "Lincoln Theatre",
-      "url": "https://lincolntheatre.com/event/american-aquarium-package-4/lincoln-theatre/raleigh-north-carolina/",
-      "latitude": 35.774,
-      "longitude": -78.6376
-    },
-    {
       "id": "af6e87889fcb",
       "title": "Penelope Road",
       "date": "2027-02-05T20:00:00",
@@ -1704,6 +2078,17 @@
       "url": "https://raleighlittletheatre.org/shows/finding-nemo/",
       "latitude": 35.786,
       "longitude": -78.658
+    },
+    {
+      "id": "195e3b4767ef",
+      "title": "Jeffrey Lewis & The Voltage",
+      "date": "2027-02-19T20:00:00",
+      "location": "Cat's Cradle, 300 E Main St, Carrboro, NC",
+      "description": "",
+      "source": "Cat's Cradle",
+      "url": "https://catscradle.com/event/jeffrey-lewis-the-voltage/the-pinhook/durham-north-carolina/",
+      "latitude": 35.9094,
+      "longitude": -79.0758
     },
     {
       "id": "fcfd2abb9391",
@@ -1904,6 +2289,17 @@
       "longitude": -78.7228
     },
     {
+      "id": "323be3d40a6c",
+      "title": "The Braymores",
+      "date": "2027-03-06T20:00:00",
+      "location": "Cat's Cradle, 300 E Main St, Carrboro, NC",
+      "description": "",
+      "source": "Cat's Cradle",
+      "url": "https://catscradle.com/event/the-braymores/cats-cradle-back-room/carrboro-north-carolina/",
+      "latitude": 35.9094,
+      "longitude": -79.0758
+    },
+    {
       "id": "09db965b0ce8",
       "title": "Carolina Hurricanes vs. Utah",
       "date": "2027-03-07T14:00:00",
@@ -2069,6 +2465,17 @@
       "longitude": -79.0758
     },
     {
+      "id": "44de5fff27df",
+      "title": "Melrose Avenue \u2013 The 50 Shades of G\u2019Day Tour",
+      "date": "2027-03-24T20:00:00",
+      "location": "Cat's Cradle, 300 E Main St, Carrboro, NC",
+      "description": "",
+      "source": "Cat's Cradle",
+      "url": "https://catscradle.com/event/melrose-avenue-the-50-shades-of-gday-tour/cats-cradle/carrboro-north-carolina/",
+      "latitude": 35.9094,
+      "longitude": -79.0758
+    },
+    {
       "id": "ace67eb5394d",
       "title": "Carolina Hurricanes vs. Dallas",
       "date": "2027-03-25T19:00:00",
@@ -2146,6 +2553,17 @@
       "longitude": -79.0758
     },
     {
+      "id": "bb55d04c5a31",
+      "title": "Durham Bulls vs. Rochester Red Wings",
+      "date": "2027-03-30T15:05:00",
+      "location": "Durham Bulls Athletic Park, Durham, NC",
+      "description": "Durham Bulls minor league baseball \u2014 Triple-A affiliate of the Tampa Bay Rays.",
+      "source": "Durham Bulls",
+      "url": "https://www.milb.com/durham",
+      "latitude": 35.9883,
+      "longitude": -78.8986
+    },
+    {
       "id": "0deba7985833",
       "title": "Cornelius",
       "date": "2027-03-31T20:00:00",
@@ -2155,6 +2573,28 @@
       "url": "https://catscradle.com/event/cornelius/cats-cradle/carrboro-north-carolina/",
       "latitude": 35.9094,
       "longitude": -79.0758
+    },
+    {
+      "id": "4a888c422ba9",
+      "title": "Durham Bulls vs. Rochester Red Wings",
+      "date": "2027-03-31T22:35:00",
+      "location": "Durham Bulls Athletic Park, Durham, NC",
+      "description": "Durham Bulls minor league baseball \u2014 Triple-A affiliate of the Tampa Bay Rays.",
+      "source": "Durham Bulls",
+      "url": "https://www.milb.com/durham",
+      "latitude": 35.9883,
+      "longitude": -78.8986
+    },
+    {
+      "id": "0375d32b0ef9",
+      "title": "Durham Bulls vs. Rochester Red Wings",
+      "date": "2027-04-01T22:35:00",
+      "location": "Durham Bulls Athletic Park, Durham, NC",
+      "description": "Durham Bulls minor league baseball \u2014 Triple-A affiliate of the Tampa Bay Rays.",
+      "source": "Durham Bulls",
+      "url": "https://www.milb.com/durham",
+      "latitude": 35.9883,
+      "longitude": -78.8986
     },
     {
       "id": "e26d41680124",
@@ -2256,6 +2696,17 @@
       "longitude": -78.658
     },
     {
+      "id": "f0d9cf530bfe",
+      "title": "James McMurtry and The Martial Law Review \u2013 The Black Dog & The Wandering Boy Tour",
+      "date": "2027-04-09T20:00:00",
+      "location": "Cat's Cradle, 300 E Main St, Carrboro, NC",
+      "description": "",
+      "source": "Cat's Cradle",
+      "url": "https://catscradle.com/event/james-mcmurtry-and-the-martial-law-review-the-black-dog-the-wandering-boy-tour/cats-cradle/carrboro-north-carolina/",
+      "latitude": 35.9094,
+      "longitude": -79.0758
+    },
+    {
       "id": "406db7067b1c",
       "title": "TWRP W/ Jazz Emu",
       "date": "2027-04-09T20:00:00",
@@ -2331,6 +2782,17 @@
       "url": "https://catscradle.com/event/an-evening-with-the-tannahill-weavers-2/cats-cradle-back-room/carrboro-north-carolina/",
       "latitude": 35.9094,
       "longitude": -79.0758
+    },
+    {
+      "id": "f4ea5e5aa6b4",
+      "title": "Josh Ross",
+      "date": "2027-04-16T20:00:00",
+      "location": "Lincoln Theatre, 126 E Cabarrus St, Raleigh, NC",
+      "description": "",
+      "source": "Lincoln Theatre",
+      "url": "https://lincolntheatre.com/event/josh-ross/lincoln-theatre/raleigh-north-carolina/",
+      "latitude": 35.774,
+      "longitude": -78.6376
     },
     {
       "id": "313a2c04676c",
@@ -2441,21 +2903,10 @@
       "url": "https://raleighlittletheatre.org/shows/come-from-away/",
       "latitude": 35.786,
       "longitude": -78.658
-    },
-    {
-      "id": "e184fb9f43cf",
-      "title": "Dermot Kennedy",
-      "date": "2027-08-21T19:00:00",
-      "location": "Red Hat Amphitheater, 500 S McDowell St, Raleigh, NC",
-      "description": "",
-      "source": "Red Hat Amphitheater",
-      "url": "https://www.redhatamphitheater.com/events/detail/dermot-kennedy-1",
-      "latitude": 35.7737,
-      "longitude": -78.6383
     }
   ],
-  "last_updated": "2026-11-29T14:39:14.014352",
-  "total_events": 223,
+  "last_updated": "2026-12-02T00:33:34.104302",
+  "total_events": 264,
   "sources": [
     "Manual Events",
     "Visit Raleigh",
@@ -2489,21 +2940,21 @@
     "Chapelboro": 0,
     "DPAC": 0,
     "NC Museum of Art": 24,
-    "Cat's Cradle": 76,
+    "Cat's Cradle": 83,
     "Lincoln Theatre": 38,
     "Raleigh Arts": 0,
-    "Duke Events": 32,
+    "Duke Events": 15,
     "UNC Events": 4,
     "NC State Events": 1,
-    "Marbles Kids Museum": 4,
-    "Morehead Planetarium": 3,
+    "Marbles Kids Museum": 26,
+    "Morehead Planetarium": 29,
     "Raleigh Little Theatre": 6,
     "PlayMakers Rep": 3,
     "Artspace Raleigh": 0,
-    "Durham Bulls": 3,
+    "Durham Bulls": 6,
     "Carolina Hurricanes": 30,
     "Booth Amphitheatre": 0,
-    "Red Hat Amphitheater": 1,
+    "Red Hat Amphitheater": 0,
     "The Ritz": 0
   },
   "zero_strikes": {
