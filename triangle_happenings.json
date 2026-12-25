@@ -1,149 +1,6 @@
 {
   "events": [
     {
-      "id": "c15e201a4ae8",
-      "title": "The Polar Express 3D",
-      "date": "2026-12-23T12:30:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/49103/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
-      "id": "6455712a9a6a",
-      "title": "Dune: Part Three",
-      "date": "2026-12-23T15:00:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/47901/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
-      "id": "83c446c068f8",
-      "title": "Museum Admission",
-      "date": "2026-12-23T19:00:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/48890/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
-      "id": "393e73e7a6b3",
-      "title": "Winter Wonder Weeks",
-      "date": "2026-12-23T19:00:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/49309/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
-      "id": "d95f4312d77d",
-      "title": "NGHTMRE BEFORE XMAS",
-      "date": "2026-12-23T20:00:00",
-      "location": "Lincoln Theatre, 126 E Cabarrus St, Raleigh, NC",
-      "description": "",
-      "source": "Lincoln Theatre",
-      "url": "https://lincolntheatre.com/event/nghtmre-before-xmas/lincoln-theatre/raleigh-north-carolina/",
-      "latitude": 35.774,
-      "longitude": -78.6376
-    },
-    {
-      "id": "4717b424bd77",
-      "title": "Mindful Movement",
-      "date": "2026-12-24T10:00:00",
-      "location": "Webcast",
-      "description": "Every Thursday at 10 a.m., add some movement to your mindfulness practice with Mindful Movement. The 15-minute Zoom sessions will combine movement, breathwork, visualization and intention to create a ",
-      "source": "Duke Events",
-      "url": "https://hr.duke.edu/wellness/webinars/mindfulness/",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "68fefdea541a",
-      "title": "The Polar Express 3D",
-      "date": "2026-12-24T10:00:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/49104/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
-      "id": "1f68f129bb13",
-      "title": "Infectious Diseases Case Conference",
-      "date": "2026-12-24T12:00:00",
-      "location": "Hanes House 160",
-      "description": "In this weekly clinical conference, fellows present cases from the inpatient consult services followed by a review of literature supporting key clinical questions raised in the case. This is a highly ",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "dbc70cc6e7a3",
-      "title": "Dune: Part Three",
-      "date": "2026-12-24T15:00:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/47904/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
-      "id": "e508283dbfa4",
-      "title": "Christmas Eve Service with Holy Communion",
-      "date": "2026-12-24T17:00:00",
-      "location": "Duke Chapel",
-      "description": "This Christmas Eve Service has Holy Communion and Chapel Dean Luke A. Powery preaching the sermon. The Amalgam Brass ensemble and Chapel organists lead the congregation in singing Christmas hymns. All",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "e08d8155efc6",
-      "title": "Marbles is Closed",
-      "date": "2026-12-24T19:00:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/48819/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
-      "id": "8823a07505d6",
-      "title": "Gerald Finzi's 'In Terra Pax'",
-      "date": "2026-12-24T22:30:00",
-      "location": "Duke Chapel",
-      "description": "The Duke Chapel Schola Cantorum, soloists Ted Federle and Danielle Assessor, harpist Heather Hills, Mallarm\u00e9 Music, and conductor Zebulon Highben present composer Gerald Finzi's choral-orchestral work",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "70d2318ec177",
-      "title": "Christmas Eve Lessons and Carols",
-      "date": "2026-12-24T23:00:00",
-      "location": "Duke Chapel",
-      "description": "This is the traditional Lessons and Carols Christmas Eve Service with candlelight, scripture readings, and Christmas carols. All are welcome to attend this service, which is free and open to the publi",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
       "id": "2b7c3f7b4340",
       "title": "Pathology Grand Rounds",
       "date": "2026-12-25T12:00:00",
@@ -386,6 +243,28 @@
       "longitude": -78.8986
     },
     {
+      "id": "de5239a0b7ce",
+      "title": "Baby Time Meet-up",
+      "date": "2026-12-28T10:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49303/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "e6bacde7f834",
+      "title": "Superhuman Body 3D",
+      "date": "2026-12-28T11:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49192/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
       "id": "75db7f2239b0",
       "title": "Expressive Writing Webinar",
       "date": "2026-12-28T12:00:00",
@@ -395,6 +274,61 @@
       "url": "https://hr.duke.edu/wellness/webinars/expressive-writing/",
       "latitude": 35.994,
       "longitude": -78.8986
+    },
+    {
+      "id": "e89e83829416",
+      "title": "Secrets of Great Salt Lake",
+      "date": "2026-12-28T12:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49187/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "2004820e7583",
+      "title": "Wild Rescue 3D",
+      "date": "2026-12-28T13:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49182/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "70c33a8cbe10",
+      "title": "Dune: Part Three",
+      "date": "2026-12-28T14:30:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/47914/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "39f5f43aef0b",
+      "title": "Museum Admission",
+      "date": "2026-12-28T19:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/48874/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "112e7d9a1f86",
+      "title": "Winter Wonder Weeks",
+      "date": "2026-12-28T19:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49312/",
+      "latitude": 35.776,
+      "longitude": -78.635
     },
     {
       "id": "8cd00ab86cd8",
@@ -439,6 +373,28 @@
       "url": "https://hr.duke.edu/wellness/webinars/mindfulness/",
       "latitude": 35.994,
       "longitude": -78.8986
+    },
+    {
+      "id": "06f0707e65e6",
+      "title": "Museum Admission",
+      "date": "2026-12-29T19:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/48891/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "cfc6b72b883e",
+      "title": "Winter Wonder Weeks",
+      "date": "2026-12-29T19:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49313/",
+      "latitude": 35.776,
+      "longitude": -78.635
     },
     {
       "id": "2b9a4d0b514f",
@@ -716,6 +672,28 @@
       "longitude": -78.8986
     },
     {
+      "id": "2c84ee41f4ab",
+      "title": "\u201cChanging Standard of Care\u201d",
+      "date": "2027-01-06T08:00:00",
+      "location": "Duke North, Room 2002",
+      "description": "Title of Presentation: \"Changing Standard of Care\" Speaker: Armando E. Giuliano, MD, FACS, FRCSEd, FPCS (Hon.), FSSO Chief of Breast Surgical Oncology Regional Medical Director for Breast Oncology Ced",
+      "source": "Duke Events",
+      "url": "https://surgery.duke.edu/education-and-training/continuing-medical-education/surgery-grand-rounds",
+      "latitude": 35.994,
+      "longitude": -78.8986
+    },
+    {
+      "id": "19b439894e03",
+      "title": "Spring semester begins",
+      "date": "2027-01-06T08:30:00",
+      "location": "None",
+      "description": "Spring semester begins (8:30 AM). A Monday class schedule is followed on this day. Drop/Add continues",
+      "source": "Duke Events",
+      "url": "https://calendar.duke.edu",
+      "latitude": 35.994,
+      "longitude": -78.8986
+    },
+    {
       "id": "504b3c46d079",
       "title": "What\u2019s in the Box?",
       "date": "2027-01-06T10:00:00",
@@ -725,6 +703,39 @@
       "url": "https://ncartmuseum.org/event/whats-in-the-box-10/",
       "latitude": 35.8027,
       "longitude": -78.6893
+    },
+    {
+      "id": "6d163bbbc039",
+      "title": "Neurobiology Research in Progress: TBD",
+      "date": "2027-01-06T12:00:00",
+      "location": "Bryan Research 103",
+      "description": "TBD",
+      "source": "Duke Events",
+      "url": "https://calendar.duke.edu",
+      "latitude": 35.994,
+      "longitude": -78.8986
+    },
+    {
+      "id": "afc78e448db1",
+      "title": "PhD New Student Orientation Spring 2027",
+      "date": "2027-01-06T12:00:00",
+      "location": "Fitzpatrick CIEMAS 3121",
+      "description": "Orientation programming and presentation for incoming PhD students. Content will include academic preparation as well as health, campus and Pratt resources and a current student panel with Q & A.",
+      "source": "Duke Events",
+      "url": "https://calendar.duke.edu",
+      "latitude": 35.994,
+      "longitude": -78.8986
+    },
+    {
+      "id": "09731944e55b",
+      "title": "Reflect and Connect: Catching Our Breath in a Busy Season",
+      "date": "2027-01-06T12:00:00",
+      "location": "None",
+      "description": "The winter holiday season can be a busy, stressful, and isolating time for many. Personal Assistance Service (PAS) is hosting four 1-hour \"Reflect and Connect\" sessions that will use guided reflection",
+      "source": "Duke Events",
+      "url": "https://calendar.duke.edu",
+      "latitude": 35.994,
+      "longitude": -78.8986
     },
     {
       "id": "2482fae06e42",
@@ -1306,6 +1317,17 @@
       "description": "",
       "source": "Cat's Cradle",
       "url": "https://catscradle.com/event/snocaps-2/cats-cradle-presents-at-107-brewer-lane/carrboro-north-carolina/",
+      "latitude": 35.9094,
+      "longitude": -79.0758
+    },
+    {
+      "id": "d4083ff018db",
+      "title": "27th Annual Bob Marley Bash",
+      "date": "2027-02-06T20:00:00",
+      "location": "Cat's Cradle, 300 E Main St, Carrboro, NC",
+      "description": "",
+      "source": "Cat's Cradle",
+      "url": "https://catscradle.com/event/27th-annual-bob-marley-bash/cats-cradle/carrboro-north-carolina/",
       "latitude": 35.9094,
       "longitude": -79.0758
     },
@@ -2716,21 +2738,10 @@
       "url": "https://raleighlittletheatre.org/shows/come-from-away/",
       "latitude": 35.786,
       "longitude": -78.658
-    },
-    {
-      "id": "e184fb9f43cf",
-      "title": "Dermot Kennedy",
-      "date": "2027-08-21T19:00:00",
-      "location": "Red Hat Amphitheater, 500 S McDowell St, Raleigh, NC",
-      "description": "",
-      "source": "Red Hat Amphitheater",
-      "url": "https://www.redhatamphitheater.com/events/detail/dermot-kennedy-1",
-      "latitude": 35.7737,
-      "longitude": -78.6383
     }
   ],
-  "last_updated": "2026-12-23T12:46:59.773831",
-  "total_events": 248,
+  "last_updated": "2026-12-25T12:44:05.197195",
+  "total_events": 249,
   "sources": [
     "Manual Events",
     "Visit Raleigh",
@@ -2764,13 +2775,13 @@
     "Chapelboro": 0,
     "DPAC": 0,
     "NC Museum of Art": 24,
-    "Cat's Cradle": 85,
-    "Lincoln Theatre": 38,
+    "Cat's Cradle": 86,
+    "Lincoln Theatre": 37,
     "Raleigh Arts": 0,
-    "Duke Events": 34,
+    "Duke Events": 33,
     "UNC Events": 0,
     "NC State Events": 0,
-    "Marbles Kids Museum": 21,
+    "Marbles Kids Museum": 23,
     "Morehead Planetarium": 0,
     "Raleigh Little Theatre": 5,
     "PlayMakers Rep": 3,
@@ -2778,7 +2789,7 @@
     "Durham Bulls": 15,
     "Carolina Hurricanes": 25,
     "Booth Amphitheatre": 0,
-    "Red Hat Amphitheater": 1,
+    "Red Hat Amphitheater": 0,
     "The Ritz": 0
   },
   "zero_strikes": {
