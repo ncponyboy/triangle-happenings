@@ -641,8 +641,14 @@ async def scrape_visit_durham(session: aiohttp.ClientSession) -> List[Dict]:
     return []
 
 
-def _parse_dpac_list(html: str, seen: set) -> List[Dict]:
-    """DPAC's event cards: one entry per show, dated its first (or next) performance day."""
+DPAC_VENUE = ("DPAC", "DPAC, 123 Vivian St, Durham, NC", 35.9942, -78.9030)
+RED_HAT_VENUE = ("Red Hat Amphitheater", "Red Hat Amphitheater, 500 S McDowell St, Raleigh, NC", 35.7737, -78.6383)
+
+
+def _parse_event_cards(html: str, seen: set, venue: tuple) -> List[Dict]:
+    """Event cards shared by DPAC and Red Hat (same website builder): one entry per show,
+    dated its first (or next) performance day."""
+    source_name, location, lat, lon = venue
     events = []
     now = datetime.now()
     today = now.replace(hour=0, minute=0, second=0, microsecond=0)
@@ -666,8 +672,14 @@ def _parse_dpac_list(html: str, seen: set) -> List[Dict]:
             start = start.replace(year=start.year - 1)
         if end < today:
             continue
-        # The list has no show times; 7:30 PM is DPAC's usual curtain.
+        # Red Hat lists show times; DPAC doesn't, and 7:30 PM is its usual curtain.
         event_date = max(start, today).replace(hour=19, minute=30)
+        time_el = card.select_one(".time")
+        try:
+            show = datetime.strptime(time_el.get_text().strip().upper(), "%I:%M %p")
+            event_date = event_date.replace(hour=show.hour, minute=show.minute)
+        except (AttributeError, ValueError):
+            pass
         title = clean_text(link.get_text())
         url = link["href"]
         if not title or url in seen:
@@ -675,15 +687,15 @@ def _parse_dpac_list(html: str, seen: set) -> List[Dict]:
         seen.add(url)
         tagline = card.select_one(".tagline")
         events.append({
-            "id": create_event_id(title, event_date.isoformat(), "DPAC"),
+            "id": create_event_id(title, event_date.isoformat(), source_name),
             "title": title,
             "date": event_date.isoformat(),
-            "location": "DPAC, 123 Vivian St, Durham, NC",
+            "location": location,
             "description": clean_text(tagline.get_text())[:200] if tagline else "",
-            "source": "DPAC",
+            "source": source_name,
             "url": url,
-            "latitude": 35.9942,
-            "longitude": -78.9030,
+            "latitude": lat,
+            "longitude": lon,
         })
     return events
 
@@ -698,7 +710,7 @@ async def scrape_dpac(session: aiohttp.ClientSession) -> List[Dict]:
         listing = await fetch_url(f"{base_url}/events/", session, HONEST_HEADERS)
         if listing:
             urls: set = set()
-            events = _parse_dpac_list(listing, urls)
+            events = _parse_event_cards(listing, urls, DPAC_VENUE)
             for offset in range(12, 121, 12):   # the page's "load more" batches
                 batch = []
                 for attempt in range(3):   # the site sometimes returns an empty batch by mistake
@@ -708,7 +720,7 @@ async def scrape_dpac(session: aiohttp.ClientSession) -> List[Dict]:
                                            f"&exclude=&per_page=12&came_from_page=event-list-page",
                                            session, HONEST_HEADERS)
                     try:
-                        batch = _parse_dpac_list(json.loads(more), urls) if more else []
+                        batch = _parse_event_cards(json.loads(more), urls, DPAC_VENUE) if more else []
                     except ValueError:
                         batch = []
                     if batch:
@@ -1502,134 +1514,99 @@ async def scrape_carolina_hurricanes(session: aiohttp.ClientSession) -> List[Dic
     return events
 
 
-async def scrape_booth_amphitheatre(session: aiohttp.ClientSession) -> List[Dict]:
-    """boothamphitheatre.com — Booth Amphitheatre, Cary (outdoor summer venue)."""
-    log_info("Scraping Booth Amphitheatre (Cary)...")
+def _parse_booth_events(html: str, now: datetime) -> List[Dict]:
+    """Koka Booth's event cards. Dates have no year ("Sat, May 08" or "Sat, Nov 21 - sun, Jan 10")."""
     events = []
-    source_name = "Booth Amphitheatre"
-    base_url = "https://www.boothamphitheatre.com"
-    location = "Booth Amphitheatre, 8003 Regency Pkwy, Cary, NC"
-    try:
-        html = await fetch_url(f"{base_url}/events", session) or await fetch_with_geekflare(f"{base_url}/events", session)
-        if not html:
-            return events
-        soup = BeautifulSoup(html, 'html.parser')
-        cutoff = datetime.now() - timedelta(hours=2)
-        seen = set()
-        # Date format: "May 22, 2026"
-        date_re = re.compile(
-            r'(January|February|March|April|May|June|July|August|September|October|November|December)'
-            r'\s+(\d{1,2}),?\s+(\d{4})', re.IGNORECASE
-        )
-        time_re = re.compile(r'(\d{1,2}(?::\d{2})?\s*(?:am|pm))', re.IGNORECASE)
-        skip = {'events', 'more info', 'buy tickets', 'all events'}
-        for heading in soup.find_all(['h2', 'h3', 'h4']):
-            a = heading.find('a')
-            title_text = clean_text(heading.get_text())
-            if not title_text or len(title_text) < 4 or title_text.lower() in skip:
+    today = now.replace(hour=0, minute=0, second=0, microsecond=0)
+
+    def on_or_after(day_text: str, earliest: datetime) -> Optional[datetime]:
+        m = re.search(r"([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})\s*$", day_text.strip())
+        for year in range(earliest.year, earliest.year + 2):
+            try:
+                day = datetime.strptime(f"{m.group(1)} {m.group(2)} {year}", "%b %d %Y")
+            except (AttributeError, ValueError):
                 continue
-            event_url = (a.get('href', '') if a else '') or f"{base_url}/events"
-            if event_url.startswith('/'):
-                event_url = base_url + event_url
-            block = heading.parent or heading
-            block_text = block.get_text()
-            dm = date_re.search(block_text)
-            if not dm and block.parent:
-                block_text = block.parent.get_text()
-                dm = date_re.search(block_text)
-            if not dm:
+            if day >= earliest:
+                return day
+        return None
+
+    def show_time(text: str) -> tuple:
+        m = re.search(r"Show:\s*(\d{1,2})(?::(\d{2}))?\s*(am|pm)", text, re.I)
+        if not m or (m.group(1) == "12" and m.group(3).lower() == "am"):   # 12 am means "not set"
+            return 19, 0
+        return int(m.group(1)) % 12 + (12 if m.group(3).lower() == "pm" else 0), int(m.group(2) or 0)
+
+    for card in BeautifulSoup(html, "html.parser").select(".eventMainWrapper"):
+        title_el = card.select_one(".rhp-event__title--grid")
+        date_el = card.select_one(".eventDateListTop")
+        title = clean_text(title_el.get_text(" ")) if title_el else ""
+        if not title or not date_el:
+            continue
+        date_text = clean_text(date_el.get_text(" "))
+        parts = re.split(r"\s+[-–]\s+", date_text)
+        end = on_or_after(parts[-1], today)
+        if not end:
+            continue
+        shows, note = [], ""
+        if len(parts) == 1:
+            weekday = date_text[:3].lower()
+            if weekday.isalpha() and "," in date_text and end.strftime("%a").lower() != weekday:
+                continue   # a past show still listed, not one a year from now
+            hour, minute = show_time(card.get_text(" "))
+            shows = [end.replace(hour=hour, minute=minute)]
+        else:   # a series: its own dates if they have times, otherwise one entry for the whole run
+            start = on_or_after(parts[0], end - timedelta(days=364))
+            for row in card.select(".rhp-event-series-individual"):
+                day_el, time_el = row.select_one(".rhp-event-series-date"), row.select_one(".rhp-event-series-time")
+                day = on_or_after(day_el.get_text(), start) if day_el and start else None
+                if day and time_el and today <= day <= end and not re.search(r"12\s*am", time_el.get_text(), re.I):
+                    hour, minute = show_time(time_el.get_text())
+                    shows.append(day.replace(hour=hour, minute=minute))
+            if not shows:
+                shows = [max(start or today, today).replace(hour=19)]
+                note = f"Runs {date_text.title()}. Check the website for open days and hours."
+        link = card.select_one("a.url[href^=http]")
+        for show in shows:
+            if show < now - timedelta(hours=2):
                 continue
-            month, day, year = dm.group(1).title(), dm.group(2), int(dm.group(3))
-            tm = time_re.search(block_text)
-            event_date = parse_date_time(month, day, year=year, time_str=tm.group(1) if tm else "7:00 pm")
-            if not event_date or event_date < cutoff or event_date.year != year:
-                continue
-            key = f"{title_text.lower()}_{event_date.date()}"
-            if key in seen:
-                continue
-            seen.add(key)
             events.append({
-                "id": create_event_id(title_text, event_date.isoformat(), source_name),
-                "title": title_text,
-                "date": event_date.isoformat(),
-                "location": location,
-                "description": "",
-                "source": source_name,
-                "url": event_url,
+                "id": create_event_id(title, show.isoformat(), "Booth Amphitheatre"),
+                "title": title,
+                "date": show.isoformat(),
+                "location": "Koka Booth Amphitheatre, 8003 Regency Pkwy, Cary, NC",
+                "description": note,
+                "source": "Booth Amphitheatre",
+                "url": link["href"] if link else "https://www.boothamphitheatre.com/events/",
                 "latitude": 35.7916,
                 "longitude": -78.8152,
             })
+    return events
+
+
+async def scrape_booth_amphitheatre(session: aiohttp.ClientSession) -> List[Dict]:
+    """boothamphitheatre.com — Koka Booth Amphitheatre, Cary."""
+    log_info("Scraping Booth Amphitheatre (Cary)...")
+    try:
+        html = await fetch_url("https://www.boothamphitheatre.com/events/", session, HONEST_HEADERS)
+        events = _parse_booth_events(html or "", datetime.now())
         log_info(f"  ✓ Found {len(events)} Booth Amphitheatre events")
+        return events
     except Exception as e:
         log_error(f"  ✗ Booth Amphitheatre error: {e}")
-    return events
+    return []
 
 
 async def scrape_red_hat_amphitheater(session: aiohttp.ClientSession) -> List[Dict]:
-    """redhatamphitheater.com — Red Hat Amphitheater, downtown Raleigh."""
+    """redhatamphitheater.com — Red Hat Amphitheater, downtown Raleigh (the next 12 shows)."""
     log_info("Scraping Red Hat Amphitheater (Raleigh)...")
-    events = []
-    source_name = "Red Hat Amphitheater"
-    base_url = "https://www.redhatamphitheater.com"
-    location = "Red Hat Amphitheater, 500 S McDowell St, Raleigh, NC"
     try:
-        html = await fetch_url(f"{base_url}/events", session) or await fetch_with_geekflare(f"{base_url}/events", session)
-        if not html:
-            return events
-        soup = BeautifulSoup(html, 'html.parser')
-        cutoff = datetime.now() - timedelta(hours=2)
-        seen = set()
-        # Date format: "Sat. May 16, 2026 7:30 PM"
-        date_re = re.compile(
-            r'(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\.?\s+'
-            r'(January|February|March|April|May|June|July|August|September|October|November|December|'
-            r'Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Oct|Nov|Dec)'
-            r'\s+(\d{1,2}),?\s+(\d{4})', re.IGNORECASE
-        )
-        time_re = re.compile(r'(\d{1,2}(?::\d{2})?\s*(?:am|pm))', re.IGNORECASE)
-        skip = {'events', 'more info', 'buy tickets', 'all events', 'tickets'}
-        for heading in soup.find_all(['h2', 'h3', 'h4']):
-            a = heading.find('a')
-            title_text = clean_text(heading.get_text())
-            if not title_text or len(title_text) < 4 or title_text.lower() in skip:
-                continue
-            event_url = (a.get('href', '') if a else '') or f"{base_url}/events"
-            if event_url.startswith('/'):
-                event_url = base_url + event_url
-            # Date is often in a sibling element — try parent then grandparent
-            block = heading.parent or heading
-            block_text = block.get_text()
-            dm = date_re.search(block_text)
-            if not dm and block.parent:
-                block_text = block.parent.get_text()
-                dm = date_re.search(block_text)
-            if not dm:
-                continue
-            month = _MONTH_ABBR.get(dm.group(1)[:3].lower(), dm.group(1).title())
-            day, year = dm.group(2), int(dm.group(3))
-            tm = time_re.search(block_text)
-            event_date = parse_date_time(month, day, year=year, time_str=tm.group(1) if tm else "7:00 pm")
-            if not event_date or event_date < cutoff or event_date.year != year:
-                continue
-            key = f"{title_text.lower()}_{event_date.date()}"
-            if key in seen:
-                continue
-            seen.add(key)
-            events.append({
-                "id": create_event_id(title_text, event_date.isoformat(), source_name),
-                "title": title_text,
-                "date": event_date.isoformat(),
-                "location": location,
-                "description": "",
-                "source": source_name,
-                "url": event_url,
-                "latitude": 35.7737,
-                "longitude": -78.6383,
-            })
+        html = await fetch_url("https://www.redhatamphitheater.com/events", session, HONEST_HEADERS)
+        events = _parse_event_cards(html or "", set(), RED_HAT_VENUE)
         log_info(f"  ✓ Found {len(events)} Red Hat Amphitheater events")
+        return events
     except Exception as e:
         log_error(f"  ✗ Red Hat Amphitheater error: {e}")
-    return events
+    return []
 
 
 async def scrape_motorco(session: aiohttp.ClientSession) -> List[Dict]:
