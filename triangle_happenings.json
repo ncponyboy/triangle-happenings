@@ -276,6 +276,28 @@
       "longitude": -78.64725399999999
     },
     {
+      "id": "d4084242e832",
+      "title": "Teacher Workday Camp: Craft Sampler 4th-8th Grade",
+      "date": "2026-12-31T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Ready to level up your creativity? Makers' Studio is a dynamic, one-day craft camp designed specifically for 4th through 8th graders. We're diving deep into exciting art forms, focusing on detailed te",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/teacher-workday-camp%3a-craft-sampler-4th-8th-grade/113439/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "fa011a0048a1",
+      "title": "Teacher Workday Camp: Craft Sampler K-3rd Grade",
+      "date": "2026-12-31T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Give your K-3rd grader a creative spin on their school break! Our single-day camp sessions are a perfect blend of unique crafts, fun games, and imaginative play. Each day features a new project that k",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/teacher-workday-camp%3a-craft-sampler-k-3rd-grade/113436/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
       "id": "fdcbfd91d9cb",
       "title": "New Year\u2019s Eve Extravaganza at Ponysaurus Brewing Co. \ud83e\udea9\ud83c\udf89",
       "date": "2026-12-31T19:00:00",
@@ -870,6 +892,28 @@
       "longitude": -78.8505785
     },
     {
+      "id": "d97d16b50df5",
+      "title": "Sewing Level 1: Machine Sewing for Absolute Beginners",
+      "date": "2027-01-02T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "This new class is for absolute beginners in the machine sewing world and those that do not own their own machines (yet). In this two-hour class, you'll learn to set up & thread the machine, change the",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/sewing-level-1%3a-machine-sewing-for-absolute-beginners/113441/",
+      "latitude": 35.8020468,
+      "longitude": -78.5885185
+    },
+    {
+      "id": "88696e76ce2c",
+      "title": "Sewing Level 1: Get to Know Your Sewing Machine",
+      "date": "2027-01-02T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Do you have a sewing machine that you're not sure how to make it work? This class is for you! Learn to set up & thread the machine, change the needle, wind a bobbin, stitch with a seam allowance, back",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/sewing-level-1%3a-get-to-know-your-sewing-machine/113440/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
       "id": "d1fe5b14e215",
       "title": "Downtown Durham Food Tour with Taste Carolina",
       "date": "2027-01-02T19:00:00",
@@ -956,17 +1000,6 @@
       "url": "https://congregation.chapel.duke.edu/children",
       "latitude": 35.994,
       "longitude": -78.8986
-    },
-    {
-      "id": "085ff3b3650e",
-      "title": "Dune: Part Three",
-      "date": "2027-01-03T10:30:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/47995/",
-      "latitude": 35.776,
-      "longitude": -78.635
     },
     {
       "id": "84729aa921c2",
@@ -1079,6 +1112,28 @@
       "longitude": -78.851067
     },
     {
+      "id": "f871e499e6f3",
+      "title": "Knitting Level 1: Intro To Knitting",
+      "date": "2027-01-03T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Get started knitting! Learn how to \"cast on\" (getting yarn onto knitting needles), master the knit stitch (the cornerstone of all knitting), and learn the purl stitch! We will discuss various yarn and",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/knitting-level-1%3a-intro-to-knitting/113443/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "8bed42f9e741",
+      "title": "Yarn Habit",
+      "date": "2027-01-03T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Meet other yarn nerds, knitwits, hookers, stabbers, and stitchers at our month meetup for fiber crafters! Bring a fibers project you are working on (that doesn't need much table space), and socialize ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/yarn-habit/113442/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
       "id": "c7e945ab3a7d",
       "title": "Phone Free Fun",
       "date": "2027-01-03T19:00:00",
@@ -1097,17 +1152,6 @@
       "description": "",
       "source": "Marbles Kids Museum",
       "url": "https://marbleskidsmuseum.org/event/49316/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
-      "id": "6dc08dfd9ee3",
-      "title": "Museum Admission",
-      "date": "2027-01-03T19:00:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/48941/",
       "latitude": 35.776,
       "longitude": -78.635
     },
@@ -1242,17 +1286,6 @@
       "url": "https://www.discoverdurham.com/events/music-bingo-monday-hi-wire-taproom/",
       "latitude": 35.9916802,
       "longitude": -78.8904517
-    },
-    {
-      "id": "823d028957c8",
-      "title": "Museum Admission",
-      "date": "2027-01-04T19:00:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/48875/",
-      "latitude": 35.776,
-      "longitude": -78.635
     },
     {
       "id": "502195c14807",
@@ -1394,17 +1427,6 @@
       "description": "",
       "source": "Marbles Kids Museum",
       "url": "https://marbleskidsmuseum.org/event/49297/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
-      "id": "5bd21c17b3cb",
-      "title": "Dune: Part Three",
-      "date": "2027-01-05T14:30:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/48001/",
       "latitude": 35.776,
       "longitude": -78.635
     },
@@ -1561,17 +1583,6 @@
       "url": "https://sites.duke.edu/diss/",
       "latitude": 35.994,
       "longitude": -78.8986
-    },
-    {
-      "id": "8b33c9a8d154",
-      "title": "Museum Admission",
-      "date": "2027-01-05T19:00:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/48893/",
-      "latitude": 35.776,
-      "longitude": -78.635
     },
     {
       "id": "14de06c85b11",
@@ -1750,17 +1761,6 @@
       "longitude": -78.8986
     },
     {
-      "id": "9ba4c25bce81",
-      "title": "Weekday Carillon Recital",
-      "date": "2027-01-06T17:00:00",
-      "location": "None",
-      "description": "Each weekday at 5:00 p.m., a Duke Chapel carillonneur plays a fifteen-minute recital on the bells in the Duke Chapel tower. The recital begins with an opening excerpt of music, then a bell tolls five ",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
       "id": "db43202c0ba5",
       "title": "ISEPS Q&A Session on Graduate Certificates & Fellowships",
       "date": "2027-01-06T17:00:00",
@@ -1781,17 +1781,6 @@
       "url": "https://cglink.me/2do/r2287406",
       "latitude": 35.994,
       "longitude": -78.8986
-    },
-    {
-      "id": "0219b4c0fd4f",
-      "title": "Dune: Part Three",
-      "date": "2027-01-06T17:40:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/48000/",
-      "latitude": 35.776,
-      "longitude": -78.635
     },
     {
       "id": "4aa2be469f7f",
@@ -1904,17 +1893,6 @@
       "longitude": -78.8986
     },
     {
-      "id": "63780bdf1df0",
-      "title": "Museum Admission",
-      "date": "2027-01-06T19:00:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/48894/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
       "id": "9f9e436f1a46",
       "title": "Wednesday Night Trivia",
       "date": "2027-01-06T20:00:00",
@@ -1935,28 +1913,6 @@
       "url": "https://calendar.duke.edu",
       "latitude": 35.994,
       "longitude": -78.8986
-    },
-    {
-      "id": "fdfb0e92a1e0",
-      "title": "Mobile Health Assessment",
-      "date": "2027-01-07T10:00:00",
-      "location": "None",
-      "description": "Health Assessment is a free, confidential health screening provided through Duke benefits. It includes total cholesterol, blood pressure, blood glucose, BMI, waist circumference height, weight and bod",
-      "source": "Duke Events",
-      "url": "https://hr.duke.edu/wellness/health-assessments/",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "7e7cc0a21bb7",
-      "title": "Wild Rescue 3D",
-      "date": "2027-01-07T10:15:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/49322/",
-      "latitude": 35.776,
-      "longitude": -78.635
     },
     {
       "id": "5175fa18c5cc",
@@ -1992,17 +1948,6 @@
       "longitude": -78.8986
     },
     {
-      "id": "2ef12e6da593",
-      "title": "Secrets of Great Salt Lake",
-      "date": "2027-01-07T12:15:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/49323/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
       "id": "1b249d285736",
       "title": "Public Tour",
       "date": "2027-01-07T13:00:00",
@@ -2019,17 +1964,6 @@
       "date": "2027-01-07T13:00:00",
       "location": "Duke Chapel",
       "description": "This organ demonstration is an opportunity to stop in to hear a Duke Chapel organ or B\u00f6sendorfer grand piano played in the informal atmosphere of an open rehearsal. These demonstrations are typically ",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "dbe56d780ce0",
-      "title": "Weekday Carillon Recital",
-      "date": "2027-01-07T17:00:00",
-      "location": "None",
-      "description": "Each weekday at 5:00 p.m., a Duke Chapel carillonneur plays a fifteen-minute recital on the bells in the Duke Chapel tower. The recital begins with an opening excerpt of music, then a bell tolls five ",
       "source": "Duke Events",
       "url": "https://calendar.duke.edu",
       "latitude": 35.994,
@@ -2133,17 +2067,6 @@
       "url": "https://ncartmuseum.org/event/patron-party-2027-gems-jazz-and-the-crown-jewels/",
       "latitude": 35.8027,
       "longitude": -78.6893
-    },
-    {
-      "id": "d4c0ceba76e7",
-      "title": "Museum Admission",
-      "date": "2027-01-07T19:00:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/48913/",
-      "latitude": 35.776,
-      "longitude": -78.635
     },
     {
       "id": "6d10714e3e11",
@@ -2355,6 +2278,28 @@
       "longitude": -78.5087038
     },
     {
+      "id": "c137837561f5",
+      "title": "Sewing Level 1: Machine Sewing for Absolute Beginners",
+      "date": "2027-01-08T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "This new class is for absolute beginners in the machine sewing world and those that do not own their own machines (yet). In this two-hour class, you'll learn to set up & thread the machine, change the",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/sewing-level-1%3a-machine-sewing-for-absolute-beginners/113444/",
+      "latitude": 35.8020468,
+      "longitude": -78.5885185
+    },
+    {
+      "id": "c15460d85328",
+      "title": "Milestone Moves - Is Your Home Ready for You?",
+      "date": "2027-01-08T19:00:00",
+      "location": "W.E. Hunt Recreation Center, 301 Stinson Ave., Holly Springs",
+      "description": "You love your home, but will it continue to meet your needs as you age? Join us for a practical conversation about home safety, maintaining independence, and recognizing when simple changes can help y",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/milestone-moves-is-your-home-ready-for-you%3f/113423/",
+      "latitude": 35.6464417,
+      "longitude": -78.8293599
+    },
+    {
       "id": "60f4cee2f8ce",
       "title": "Butthole Surfers: The Hole Truth and Nothing Butt + Zoom Q&A with director Tom Stern",
       "date": "2027-01-08T19:30:00",
@@ -2564,17 +2509,6 @@
       "longitude": -78.6893
     },
     {
-      "id": "0f505fbd73fc",
-      "title": "The Longest Night: A Winter\u2019s Tale",
-      "date": "2027-01-09T15:00:00",
-      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
-      "description": "",
-      "source": "Morehead Planetarium",
-      "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-154/",
-      "latitude": 35.9133,
-      "longitude": -79.0521
-    },
-    {
       "id": "2784b147f009",
       "title": "Not Entirely Strauss *Kids edition",
       "date": "2027-01-09T15:30:00",
@@ -2584,17 +2518,6 @@
       "url": "https://www.discoverdurham.com/events/not-entirely-strauss-kids-edition/",
       "latitude": 35.9934627,
       "longitude": -78.9052607
-    },
-    {
-      "id": "319f6578f7c9",
-      "title": "Carolina Skies",
-      "date": "2027-01-09T16:30:00",
-      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
-      "description": "",
-      "source": "Morehead Planetarium",
-      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-560/",
-      "latitude": 35.9133,
-      "longitude": -79.0521
     },
     {
       "id": "f9fa9b972666",
@@ -2685,6 +2608,83 @@
       "longitude": -78.8504515
     },
     {
+      "id": "ed6902eb8e14",
+      "title": "Find Your Kind of Wellness",
+      "date": "2027-01-09T19:00:00",
+      "location": "Current Wellness, 219 S East St., Raleigh",
+      "description": "An Introductory Movement + Wellness Experience. New to Current Wellness? Come explore a little bit of everything! Join us for a welcoming, feel-good introduction to the many ways you can move, connect",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/find-your-kind-of-wellness/113458/",
+      "latitude": 35.7771917,
+      "longitude": -78.6321207
+    },
+    {
+      "id": "b94a5dfcfbda",
+      "title": "Crochet Level 2: Round Coaster - Spring 2027",
+      "date": "2027-01-09T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr STE 101, Raleigh",
+      "description": "This Round Coaster class teaches techniques of crochet which can be used for projects like amigurumi, rugs, and blankets. In this class, you will learn the Magic Ring technique/crocheting in the round",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/crochet-level-2%3a-round-coaster-spring-2027/113450/",
+      "latitude": 35.8020468,
+      "longitude": -78.5885185
+    },
+    {
+      "id": "71c13eeee460",
+      "title": "Sewing Level 2: Drawstring Bag",
+      "date": "2027-01-09T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "In this follow-up class to Sewing Level 1, learn the importance of step-by-step construction while making a simple drawstring bag. Learn why we sew everything inside out & backwards, how to tell the r",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/sewing-level-2%3a-drawstring-bag/113449/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "74d764fc826a",
+      "title": "Intro To Leatherwork: Card Holder",
+      "date": "2027-01-09T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Learn the basics of leatherworking and make your own card holder! In this class you will learn how to transfer a pattern to genuine leather, cut, punch, and stitch it using the traditional saddle stit",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/intro-to-leatherwork%3a-card-holder/113448/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "58592a77ea89",
+      "title": "Crochet Level 1: Square Coaster",
+      "date": "2027-01-09T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Join Craft Habit's Amy Stagner for this two-part beginner crochet series in our new project based format. You do not have to take both square and round coaster classes but we recommend you do for a mo",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/crochet-level-1%3a-square-coaster/113447/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "a4de07557aef",
+      "title": "Sewing Level 3: Boxed Bottom Zipper Pouch",
+      "date": "2027-01-09T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "NEW for 2027 we've re-designed our Lined Zipper Pouch to have a boxed bottom. If you have taken our Sewing Level 2: Patchwork Organizer class, you will be familiar with how to box corners so that an i",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/sewing-level-3%3a-boxed-bottom-zipper-pouch/113446/",
+      "latitude": 35.8020468,
+      "longitude": -78.5885185
+    },
+    {
+      "id": "7c346c369307",
+      "title": "Youth Art Series - Spring",
+      "date": "2027-01-09T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Youth Art Series is an exploration of multiple arts and crafts disciplines to inspire creative expression in our crafty elementary school age friends. Join Danielle who will lead the students in fiber",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/youth-art-series-spring/113445/",
+      "latitude": 35.8020468,
+      "longitude": -78.5885185
+    },
+    {
       "id": "3115008f419c",
       "title": "Saba Taj's ephemera exhibition",
       "date": "2027-01-09T19:00:00",
@@ -2762,17 +2762,6 @@
       "longitude": -78.8980574
     },
     {
-      "id": "5896a1c11f36",
-      "title": "Public Tour",
-      "date": "2027-01-10T13:00:00",
-      "location": "West Building",
-      "description": "/ Events / Events Events Overview General Admission Free Share:",
-      "source": "NC Museum of Art",
-      "url": "https://ncartmuseum.org/event/public-tour-3/2027-01-10/",
-      "latitude": 35.8027,
-      "longitude": -78.6893
-    },
-    {
       "id": "5a27381ff175",
       "title": "Tour: A Closer Look at the Collection",
       "date": "2027-01-10T13:00:00",
@@ -2828,17 +2817,6 @@
       "longitude": -78.6893
     },
     {
-      "id": "e4dfa3d00518",
-      "title": "The Longest Night: A Winter\u2019s Tale",
-      "date": "2027-01-10T15:00:00",
-      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
-      "description": "",
-      "source": "Morehead Planetarium",
-      "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-155/",
-      "latitude": 35.9133,
-      "longitude": -79.0521
-    },
-    {
       "id": "809f20759bb0",
       "title": "\u201cTo BEethoven Rather Than To Seem\u201d: Part III | Gut Instinct Chamber Music Project",
       "date": "2027-01-10T16:00:00",
@@ -2848,17 +2826,6 @@
       "url": "https://calendar.unc.edu/event/to-beethoven-rather-than-to-seem-part-iii-gut-instinct-chamber-music-project",
       "latitude": 35.912607,
       "longitude": -79.053261
-    },
-    {
-      "id": "bd00e669c1cc",
-      "title": "Carolina Skies",
-      "date": "2027-01-10T16:30:00",
-      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
-      "description": "",
-      "source": "Morehead Planetarium",
-      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-561/",
-      "latitude": 35.9133,
-      "longitude": -79.0521
     },
     {
       "id": "b805d9f1af26",
@@ -2971,6 +2938,50 @@
       "longitude": -78.851067
     },
     {
+      "id": "7736513fe0aa",
+      "title": "Knitting Level 2: Basketweave Scarf",
+      "date": "2027-01-10T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Learn how to knit a basketweave pattern in this 2 session Knitting Level 2 class. This followup class to our Knitting Level 1 class will teach you how to use the basic knit and purl stitches to create",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/knitting-level-2%3a-basketweave-scarf/113462/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "b7d16a65c0d2",
+      "title": "Youth Sewing Level 2: Button Pouch",
+      "date": "2027-01-10T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "In our Youth Sewing 2 classes, students will learn how to sew consistent seam allowances as well as learn other sewing skills. In this class, students will sew a button pouch that has a little bit of ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/youth-sewing-level-2%3a-button-pouch/113461/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "09c92a4b4e70",
+      "title": "Intro to Lotion Making",
+      "date": "2027-01-10T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Keep your skin happy and nourished by learning to make your own hand and body lotion! In this class, you'll see just how easy it is to build your own custom blend of oils, butters, and fragrance out o",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/intro-to-lotion-making/113460/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "d3bf102b18fd",
+      "title": "Intro To Kumihimo",
+      "date": "2027-01-10T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Learn how to make kumihimo cords! Kumihimo is a traditional Japanese art form that means \"gathered threads\". The strong intricately woven silk Kumihimo cords were originally used for decorating scroll",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/intro-to-kumihimo/113459/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
       "id": "b9e47451df0f",
       "title": "Pacifica Quartet",
       "date": "2027-01-10T19:00:00",
@@ -3035,6 +3046,17 @@
       "url": "https://www.visitraleigh.com/event/flying-dragon-stained-glass-workshop/113865/",
       "latitude": 35.880505,
       "longitude": -78.64735680000001
+    },
+    {
+      "id": "e00d983686f2",
+      "title": "Crochet Level 1: Square Coaster",
+      "date": "2027-01-12T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Join Craft Habit's Amy Stagner for this two-part beginner crochet series in our new project based format. You do not have to take both square and round coaster classes but we recommend you do for a mo",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/crochet-level-1%3a-square-coaster/113463/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
     },
     {
       "id": "f145de5e29f7",
@@ -3114,6 +3136,39 @@
       "longitude": -78.6577961
     },
     {
+      "id": "e9217c44d58b",
+      "title": "Sewing Level 1: Get to Know Your Sewing Machine",
+      "date": "2027-01-13T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Do you have a sewing machine that you're not sure how to make it work? This class is for you! Learn to set up & thread the machine, change the needle, wind a bobbin, stitch with a seam allowance, back",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/sewing-level-1%3a-get-to-know-your-sewing-machine/113465/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "7ea059bf65ac",
+      "title": "Comedy N Dice",
+      "date": "2027-01-13T19:00:00",
+      "location": "Goodnights Comedy Club, 401 Woodburn Rd., Raleigh",
+      "description": "Join Tyler Wood, Grant Janik, and their fellow nerdy friends as they take you on a LIVE humorous one-of-a-kind adventure. Will they succeed? Will they perish? Either way, you will laugh until you die,",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/comedy-n-dice/113455/",
+      "latitude": 35.7896074,
+      "longitude": -78.6597085
+    },
+    {
+      "id": "0cd1ebc5ddbc",
+      "title": "Family Bingo Zebulon 2027",
+      "date": "2027-01-13T19:00:00",
+      "location": "Zebulon Community Park, 301 S Arendell Ave, Zebulon",
+      "description": "Join us for BINGO! We will be holding a free BINGO event at the Zebulon Community Center. In January we will have Winter Bingo. February we will have Sweetheart Bingo and in March Shamrock Bingo. Apri",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/family-bingo-zebulon-2027/113416/",
+      "latitude": 35.8188888,
+      "longitude": -78.3102963
+    },
+    {
       "id": "5f31d8f7913a",
       "title": "Adam del Monte - Echoes of Andalusia",
       "date": "2027-01-13T19:30:00",
@@ -3145,17 +3200,6 @@
       "url": "https://calendar.ncsu.edu/event/sustainability-stroll-8702",
       "latitude": 35.783987,
       "longitude": -78.670804
-    },
-    {
-      "id": "53c047931828",
-      "title": "Public Tour",
-      "date": "2027-01-14T13:00:00",
-      "location": "West Building",
-      "description": "/ Events / Events Events Overview General Admission Free Share:",
-      "source": "NC Museum of Art",
-      "url": "https://ncartmuseum.org/event/public-tour-3/2027-01-14/",
-      "latitude": 35.8027,
-      "longitude": -78.6893
     },
     {
       "id": "3a6628af1217",
@@ -3499,6 +3543,17 @@
       "longitude": -78.8504515
     },
     {
+      "id": "c79d82d6162a",
+      "title": "Friday Freebies: Tiny Tapestries",
+      "date": "2027-01-15T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Once a month we offer Friday Freebies - a quick, fun craft activity with no registration fee. January's activity is Tiny Tapestries! Try out our new tiny looms and play with a variety of colors and te",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/friday-freebies%3a-tiny-tapestries/113466/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
       "id": "3eecb24fe92c",
       "title": "The Local Vocals Karaoke Band",
       "date": "2027-01-15T19:00:00",
@@ -3587,17 +3642,6 @@
       "longitude": -78.699671
     },
     {
-      "id": "032fa5c32299",
-      "title": "Magic Tree House Space Mission",
-      "date": "2027-01-16T10:30:00",
-      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
-      "description": "",
-      "source": "Morehead Planetarium",
-      "url": "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-324/",
-      "latitude": 35.9133,
-      "longitude": -79.0521
-    },
-    {
       "id": "30047293c94c",
       "title": "Girl Scout Cookie & Beer Pairing",
       "date": "2027-01-16T11:00:00",
@@ -3616,61 +3660,6 @@
       "description": "",
       "source": "Morehead Planetarium",
       "url": "https://moreheadplanetarium.org/calendar/earthquakes-volcanoes-and-tsunamis-195/",
-      "latitude": 35.9133,
-      "longitude": -79.0521
-    },
-    {
-      "id": "2c945725b4e9",
-      "title": "Public Tour",
-      "date": "2027-01-16T13:00:00",
-      "location": "West Building",
-      "description": "/ Events / Events Events Overview General Admission Free Share:",
-      "source": "NC Museum of Art",
-      "url": "https://ncartmuseum.org/event/public-tour-3/2027-01-16/",
-      "latitude": 35.8027,
-      "longitude": -78.6893
-    },
-    {
-      "id": "6fcd3d7a497b",
-      "title": "Supermassive Black Holes",
-      "date": "2027-01-16T13:30:00",
-      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
-      "description": "",
-      "source": "Morehead Planetarium",
-      "url": "https://moreheadplanetarium.org/calendar/supermassive-black-holes-159/",
-      "latitude": 35.9133,
-      "longitude": -79.0521
-    },
-    {
-      "id": "80c4d5fb3ddd",
-      "title": "Art on the Dot",
-      "date": "2027-01-16T14:30:00",
-      "location": "West Building",
-      "description": "/ Events / Events Events Overview General Admission Free Share:",
-      "source": "NC Museum of Art",
-      "url": "https://ncartmuseum.org/event/art-on-the-dot-3/2027-01-16/",
-      "latitude": 35.8027,
-      "longitude": -78.6893
-    },
-    {
-      "id": "d32698f1538a",
-      "title": "The Longest Night: A Winter\u2019s Tale",
-      "date": "2027-01-16T15:00:00",
-      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
-      "description": "",
-      "source": "Morehead Planetarium",
-      "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-156/",
-      "latitude": 35.9133,
-      "longitude": -79.0521
-    },
-    {
-      "id": "d32f5cc3e8be",
-      "title": "Carolina Skies",
-      "date": "2027-01-16T16:30:00",
-      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
-      "description": "",
-      "source": "Morehead Planetarium",
-      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-562/",
       "latitude": 35.9133,
       "longitude": -79.0521
     },
@@ -3752,6 +3741,39 @@
       "longitude": -78.689006
     },
     {
+      "id": "421e08c06691",
+      "title": "Sewing Level 4: Intro to Garments Workshop - Strata Top",
+      "date": "2027-01-16T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "In this five-hour intensive workshop we will be assembling a garment from scratch! The Strata Top by Sew Liberated is a perfect first garment project -- as well as a versatile layering piece you'll fi",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/sewing-level-4%3a-intro-to-garments-workshop-strata-top/113468/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "75d181ce4628",
+      "title": "Youth Crochet Level 1: Intro to Crochet",
+      "date": "2027-01-16T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Join us and learn the basics of crochet over two 90 minute sessions and make a square coaster! When students finish this two part class, they will be ready to move up to Youth Crochet - Level 2 and le",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/youth-crochet-level-1%3a-intro-to-crochet/113467/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "316ab2c8b984",
+      "title": "Engage Your Senses With Mindful Mocktails",
+      "date": "2027-01-16T19:00:00",
+      "location": "Current Wellness, 219 S East St., Raleigh",
+      "description": "January can be an exciting time to reconnect with your senses and build mindfulness into more of your daily activities \u2013 including your drinks! In this class, you\u2019ll learn how to make three alcohol-fr",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/engage-your-senses-with-mindful-mocktails/113457/",
+      "latitude": 35.7771917,
+      "longitude": -78.6321207
+    },
+    {
       "id": "48930d37b82e",
       "title": "Film Trivia",
       "date": "2027-01-16T19:00:00",
@@ -3829,39 +3851,6 @@
       "longitude": -78.9018252
     },
     {
-      "id": "b6e8fad20335",
-      "title": "Public Tour",
-      "date": "2027-01-17T13:00:00",
-      "location": "West Building",
-      "description": "/ Events / Events Events Overview General Admission Free Share:",
-      "source": "NC Museum of Art",
-      "url": "https://ncartmuseum.org/event/public-tour-3/2027-01-17/",
-      "latitude": 35.8027,
-      "longitude": -78.6893
-    },
-    {
-      "id": "c9385f4fc31a",
-      "title": "Mars: The Ultimate Voyage",
-      "date": "2027-01-17T13:30:00",
-      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
-      "description": "",
-      "source": "Morehead Planetarium",
-      "url": "https://moreheadplanetarium.org/calendar/mars-the-ultimate-voyage-233/",
-      "latitude": 35.9133,
-      "longitude": -79.0521
-    },
-    {
-      "id": "0696c00b024b",
-      "title": "Artspace Open Studio (free)",
-      "date": "2027-01-17T13:30:00",
-      "location": "Artspace, 201 E Davie St, Raleigh, NC",
-      "description": "",
-      "source": "Artspace Raleigh",
-      "url": "https://www.eventbrite.com/e/artspace-open-studio-tickets-1115849950239?aff=oddtdtcreator",
-      "latitude": 35.7773,
-      "longitude": -78.6358
-    },
-    {
       "id": "cb501b8cc78e",
       "title": "Modern Calligraphy & Curse Word Calligraphy at Beer Tooth Taproom 21+",
       "date": "2027-01-17T14:00:00",
@@ -3882,39 +3871,6 @@
       "url": "https://ncartmuseum.org/event/hermitage-piano-trio/",
       "latitude": 35.8027,
       "longitude": -78.6893
-    },
-    {
-      "id": "ec176a2e3e30",
-      "title": "Art on the Dot",
-      "date": "2027-01-17T14:30:00",
-      "location": "West Building",
-      "description": "/ Events / Events Events Overview General Admission Free Share:",
-      "source": "NC Museum of Art",
-      "url": "https://ncartmuseum.org/event/art-on-the-dot-3/2027-01-17/",
-      "latitude": 35.8027,
-      "longitude": -78.6893
-    },
-    {
-      "id": "6bf30db53a0e",
-      "title": "The Longest Night: A Winter\u2019s Tale",
-      "date": "2027-01-17T15:00:00",
-      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
-      "description": "",
-      "source": "Morehead Planetarium",
-      "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-157/",
-      "latitude": 35.9133,
-      "longitude": -79.0521
-    },
-    {
-      "id": "d85fa5c1fa6a",
-      "title": "Carolina Skies",
-      "date": "2027-01-17T16:30:00",
-      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
-      "description": "",
-      "source": "Morehead Planetarium",
-      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-563/",
-      "latitude": 35.9133,
-      "longitude": -79.0521
     },
     {
       "id": "8b2243257cee",
@@ -3970,6 +3926,39 @@
       "url": "https://www.visitraleigh.com/event/bookish-lil-terrarium-workshop/113531/",
       "latitude": 35.7320581,
       "longitude": -78.851067
+    },
+    {
+      "id": "acfd86de8d57",
+      "title": "Needle Felting Mending Sweaters",
+      "date": "2027-01-17T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Repair your natural fiber sweaters with needle felted designs you will create such as flowers, critters, organic or geometric designs, etc. If you're new to needle felting or have done this craft in t",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/needle-felting-mending-sweaters/113473/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "d5c64edcf1a2",
+      "title": "Needle Felting Round Critters",
+      "date": "2027-01-17T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Learn the art of Needle Felting and make a 3D critter. This class will cover how to use wool roving and a needle to make basic shapes and tips on controlling and shaping the wool. You'll leave with a ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/needle-felting-round-critters/113471/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "83976520faea",
+      "title": "Dr. Martin Luther King Jr. Celebration Musical",
+      "date": "2027-01-17T19:00:00",
+      "location": "Zebulon Community Park, 301 S Arendell Ave, Zebulon",
+      "description": "The MLK Community Zebulon Chapter Workshop Choir presents the 20th Annual Dr. Martin Luther King Jr. Celebration Musical! This diverse group of over 40 singers and musicians from Wake and Johnston Cou",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/dr-martin-luther-king-jr-celebration-musical/113417/",
+      "latitude": 35.8188888,
+      "longitude": -78.3102963
     },
     {
       "id": "af4ee7b96b53",
@@ -4038,6 +4027,28 @@
       "longitude": -78.5886125
     },
     {
+      "id": "1b3c49d24fbd",
+      "title": "Teacher Workday Camp: Makers' Studio 4th-8th Grade",
+      "date": "2027-01-18T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Ready to level up your creativity? Makers' Studio is a dynamic, one-day craft camp designed specifically for 4th through 8th graders. We're diving deep into exciting art forms, focusing on detailed te",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/teacher-workday-camp%3a-makers-studio-4th-8th-grade/113476/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "69320ecd7aa9",
+      "title": "Teacher Workday Camp: Craft Sampler K-3rd Grade",
+      "date": "2027-01-18T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Give your K-3rd grader a creative spin on their school break! Our single-day camp sessions are a perfect blend of unique crafts, fun games, and imaginative play. Each day features a new project that k",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/teacher-workday-camp%3a-craft-sampler-k-3rd-grade/113474/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
       "id": "eeec4d1a6b31",
       "title": "Poison Ruin",
       "date": "2027-01-18T20:00:00",
@@ -4067,6 +4078,17 @@
       "description": "Ready for a sewing challenge? This one-day camp is for students who are comfortable using a sewing machine, have completed some basic projects like making a tote bag or pillow, and are ready to try so",
       "source": "Visit Raleigh",
       "url": "https://www.visitraleigh.com/event/teacher-workday-camp%3a-sewing-explorations-2nd-8th-grade/113479/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "1a954b7327c2",
+      "title": "Teacher Workday Camp: Makers' Studio 4th-8th Grade",
+      "date": "2027-01-19T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Ready to level up your creativity? Makers' Studio is a dynamic, one-day craft camp designed specifically for 4th through 8th graders. We're diving deep into exciting art forms, focusing on detailed te",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/teacher-workday-camp%3a-makers-studio-4th-8th-grade/113477/",
       "latitude": 35.8021384,
       "longitude": -78.5886125
     },
@@ -4258,6 +4280,17 @@
       "longitude": -78.5886125
     },
     {
+      "id": "1b70845d42f7",
+      "title": "Princeton Triangle Show Presents: DING",
+      "date": "2027-01-21T19:00:00",
+      "location": "Burning Coal Theatre, 224 Polk St.,, Raleigh",
+      "description": "Get ready for a night of razor-sharp wit, show-stopping vocals, and collegiate comedy! America\u2019s oldest touring musical-comedy troupe, the Princeton Triangle Club\u2014which launched the performing careers",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/princeton-triangle-show-presents%3a-ding/113452/",
+      "latitude": 35.7858726,
+      "longitude": -78.6351655
+    },
+    {
       "id": "41ce7a44971d",
       "title": "Peter Antoniou",
       "date": "2027-01-21T19:00:00",
@@ -4289,17 +4322,6 @@
       "url": "https://lincolntheatre.com/event/north-mississippi-allstars/lincoln-theatre/raleigh-north-carolina/",
       "latitude": 35.774,
       "longitude": -78.6376
-    },
-    {
-      "id": "535f8389fa1b",
-      "title": "Tour: A Closer Look at \"Laughing Matters\"",
-      "date": "2027-01-22T13:00:00",
-      "location": "Ackland Art Museum, Chapel Hill, NC",
-      "description": "Join Ackland educators for a lively half-hour look at a small handful of artworks in Laughing Matters: Social Satire from an Unruly Age. These engaging conversational tours offer a closer look at and ",
-      "source": "UNC Events",
-      "url": "https://calendar.unc.edu/event/tour-a-closer-look-at-laughing-matters-9594",
-      "latitude": 35.912593,
-      "longitude": -79.054867
     },
     {
       "id": "4be88f15a904",
@@ -4401,17 +4423,6 @@
       "longitude": -78.8504403
     },
     {
-      "id": "a3683afeeab8",
-      "title": "Sewing Level 1: Machine Sewing for Absolute Beginners",
-      "date": "2027-01-22T19:00:00",
-      "location": "Craft Habit, 3224 Lake Woodard Dr., Ste. 101, Raleigh",
-      "description": "This new class is for absolute beginners in the machine sewing world and those that do not own their own machines (yet). In this two-hour class, you'll learn to set up & thread the machine, change the",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/sewing-level-1%3a-machine-sewing-for-absolute-beginners/113481/",
-      "latitude": 35.8021384,
-      "longitude": -78.5886125
-    },
-    {
       "id": "a17995876760",
       "title": "Rayland Baxter \u2013 The True Violet Tour",
       "date": "2027-01-22T20:00:00",
@@ -4454,17 +4465,6 @@
       "url": "https://www.discoverdurham.com/events/winter-tea-gathering-blend-and-sip-together/",
       "latitude": 35.9723235,
       "longitude": -78.9461545
-    },
-    {
-      "id": "f07fecfa53e6",
-      "title": "Tour: A Closer Look at the Collection",
-      "date": "2027-01-23T13:00:00",
-      "location": "Ackland Art Museum, Chapel Hill, NC",
-      "description": "Join Ackland educators for a lively half-hour look at a small handful of artworks in the collection. These engaging conversational tours offer a closer look at and new perspectives on works on view at",
-      "source": "UNC Events",
-      "url": "https://calendar.unc.edu/event/tour-a-closer-look-at-the-collection-8388",
-      "latitude": 35.912593,
-      "longitude": -79.054867
     },
     {
       "id": "cfba74c348ce",
@@ -4687,28 +4687,6 @@
       "longitude": -78.6376
     },
     {
-      "id": "4ef8d0f8d0c5",
-      "title": "Tour: A Closer Look at the Collection",
-      "date": "2027-01-24T13:00:00",
-      "location": "Ackland Art Museum, Chapel Hill, NC",
-      "description": "Join Ackland educators for a lively half-hour look at a small handful of artworks in the collection. These engaging conversational tours offer a closer look at and new perspectives on works on view at",
-      "source": "UNC Events",
-      "url": "https://calendar.unc.edu/event/tour-a-closer-look-at-the-collection-1399",
-      "latitude": 35.912593,
-      "longitude": -79.054867
-    },
-    {
-      "id": "3b0aea2d6b87",
-      "title": "Artspace Open Studio (free)",
-      "date": "2027-01-24T13:30:00",
-      "location": "Artspace, 201 E Davie St, Raleigh, NC",
-      "description": "",
-      "source": "Artspace Raleigh",
-      "url": "https://www.eventbrite.com/e/artspace-open-studio-tickets-1115849950239?aff=oddtdtcreator",
-      "latitude": 35.7773,
-      "longitude": -78.6358
-    },
-    {
       "id": "95820616c45b",
       "title": "SPAZI and The Low Tide Losers, Early Exit, Proton & The Hare Brothers Band",
       "date": "2027-01-24T19:00:00",
@@ -4764,15 +4742,15 @@
       "longitude": -78.5886125
     },
     {
-      "id": "5f52e5f20a46",
-      "title": "Crochet Level 1: Square Coaster",
+      "id": "0cc406eda123",
+      "title": "Pride Flow Yoga",
       "date": "2027-01-24T19:00:00",
-      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
-      "description": "Join Craft Habit's Amy Stagner for this two-part beginner crochet series in our new project based format. You do not have to take both square and round coaster classes but we recommend you do for a mo",
+      "location": "Current Wellness, 219 S East St., Raleigh",
+      "description": "For the sustainability of our small business and to support our community sliding scale program that makes our offerings more accessible, there will now be a choice to attend Pride Flow for free or wi",
       "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/crochet-level-1%3a-square-coaster/113486/",
-      "latitude": 35.8021384,
-      "longitude": -78.5886125
+      "url": "https://www.visitraleigh.com/event/pride-flow-yoga/113472/",
+      "latitude": 35.7771917,
+      "longitude": -78.6321207
     },
     {
       "id": "d943728076ed",
@@ -4852,15 +4830,15 @@
       "longitude": -78.676638
     },
     {
-      "id": "34137efffbac",
-      "title": "Sewing Level 1: Machine Sewing for Absolute Beginners",
+      "id": "8125ce8d64fb",
+      "title": "Crochet Level 2: Round Coaster - Spring 2027",
       "date": "2027-01-26T19:00:00",
-      "location": "Craft Habit, 3224 Lake Woodard Dr., Ste. 101, Raleigh",
-      "description": "This new class is for absolute beginners in the machine sewing world and those that do not own their own machines (yet). In this two-hour class, you'll learn to set up & thread the machine, change the",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "This Round Coaster class teaches techniques of crochet which can be used for projects like amigurumi, rugs, and blankets. In this class, you will learn the Magic Ring technique/crocheting in the round",
       "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/sewing-level-1%3a-machine-sewing-for-absolute-beginners/113489/",
-      "latitude": 35.8021384,
-      "longitude": -78.5886125
+      "url": "https://www.visitraleigh.com/event/crochet-level-2%3a-round-coaster-spring-2027/113451/",
+      "latitude": 35.8020468,
+      "longitude": -78.58851849999999
     },
     {
       "id": "2b08d63236ba",
@@ -5083,28 +5061,6 @@
       "longitude": -78.9018252
     },
     {
-      "id": "e350cecbe8c6",
-      "title": "Tour: A Closer Look at \"Laughing Matters\"",
-      "date": "2027-01-29T13:00:00",
-      "location": "Ackland Art Museum, Chapel Hill, NC",
-      "description": "Join Ackland educators for a lively half-hour look at a small handful of artworks in Laughing Matters: Social Satire from an Unruly Age. These engaging conversational tours offer a closer look at and ",
-      "source": "UNC Events",
-      "url": "https://calendar.unc.edu/event/tour-a-closer-look-at-laughing-matters-7854",
-      "latitude": 35.912593,
-      "longitude": -79.054867
-    },
-    {
-      "id": "773115cf9c57",
-      "title": "Agroecology Education Farm Volunteer Workday",
-      "date": "2027-01-29T13:00:00",
-      "location": "Agroecology Education Farm, Raleigh, NC",
-      "description": "We are so excited that you're interested in volunteering at the Agroecology Education Farm. Come have fun, get your hands dirty and lend the farm a helping hand. We encourage you to bring a friend. Am",
-      "source": "NC State Events",
-      "url": "https://calendar.ncsu.edu/event/agroecology-education-farm-volunteer-workday-1793",
-      "latitude": 35.724193,
-      "longitude": -78.693125
-    },
-    {
       "id": "2e7162ac1426",
       "title": "KBomb & The Kool Whips Duo",
       "date": "2027-01-29T19:00:00",
@@ -5281,17 +5237,6 @@
       "longitude": -78.699671
     },
     {
-      "id": "c84a0f2aa5b4",
-      "title": "Tour: A Closer Look at the Collection",
-      "date": "2027-01-30T13:00:00",
-      "location": "Ackland Art Museum, Chapel Hill, NC",
-      "description": "Join Ackland educators for a lively half-hour look at a small handful of artworks in the collection. These engaging conversational tours offer a closer look at and new perspectives on works on view at",
-      "source": "UNC Events",
-      "url": "https://calendar.unc.edu/event/tour-a-closer-look-at-the-collection-7457",
-      "latitude": 35.912593,
-      "longitude": -79.054867
-    },
-    {
       "id": "7f4f557c32ac",
       "title": "Family Film Screening: Anastasia",
       "date": "2027-01-30T13:00:00",
@@ -5380,6 +5325,28 @@
       "longitude": -78.5886125
     },
     {
+      "id": "28d26bb91c59",
+      "title": "Youth Crochet Level 1: Intro to Crochet",
+      "date": "2027-01-30T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Join us and learn the basics of crochet over two 90 minute sessions and make a square coaster! When students finish this two part class, they will be ready to move up to Youth Crochet - Level 2 and le",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/youth-crochet-level-1%3a-intro-to-crochet/113469/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "7c69ab608a78",
+      "title": "WFPD Polar Plunge 2027",
+      "date": "2027-01-30T19:00:00",
+      "location": "Heritage Lake Pool, 804 Heritage Lake Rd, Wake Forest",
+      "description": "The Wake Forest Police Department (WFPD) is inviting community members to help raise money for Special Olympics NC (SONC) by taking part in the Third Annual Polar Plunge. Community members are invited",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/wfpd-polar-plunge-2027/113418/",
+      "latitude": 35.950962,
+      "longitude": -78.5013013
+    },
+    {
       "id": "c62cd0c7fb99",
       "title": "Carolina Hurricanes vs. Los Angeles",
       "date": "2027-01-30T19:00:00",
@@ -5400,28 +5367,6 @@
       "url": "https://catscradle.com/event/turnabout/cats-cradle-back-room/carrboro-north-carolina/",
       "latitude": 35.9094,
       "longitude": -79.0758
-    },
-    {
-      "id": "919b252aab6c",
-      "title": "Tour: A Closer Look at the Collection",
-      "date": "2027-01-31T13:00:00",
-      "location": "Ackland Art Museum, Chapel Hill, NC",
-      "description": "Join Ackland educators for a lively half-hour look at a small handful of artworks in the collection. These engaging conversational tours offer a closer look at and new perspectives on works on view at",
-      "source": "UNC Events",
-      "url": "https://calendar.unc.edu/event/tour-a-closer-look-at-the-collection-174",
-      "latitude": 35.912593,
-      "longitude": -79.054867
-    },
-    {
-      "id": "471e06612809",
-      "title": "Artspace Open Studio (free)",
-      "date": "2027-01-31T13:30:00",
-      "location": "Artspace, 201 E Davie St, Raleigh, NC",
-      "description": "",
-      "source": "Artspace Raleigh",
-      "url": "https://www.eventbrite.com/e/artspace-open-studio-tickets-1115849950239?aff=oddtdtcreator",
-      "latitude": 35.7773,
-      "longitude": -78.6358
     },
     {
       "id": "e6752ceff86d",
@@ -5453,17 +5398,6 @@
       "description": "Join Craft Habit's Kelly McKay, lady of all crafts, for an introduction to this super duper popular craft: punch needle! It's a very cathartic craft as you are stabbing the fabric with a special punch",
       "source": "Visit Raleigh",
       "url": "https://www.visitraleigh.com/event/punch-needle-level-1%3a-intro-to-punch-needle/113495/",
-      "latitude": 35.8021384,
-      "longitude": -78.5886125
-    },
-    {
-      "id": "2cbb5c1cf8a9",
-      "title": "Sewing Level 1: Machine Sewing for Absolute Beginners",
-      "date": "2027-01-31T19:00:00",
-      "location": "Craft Habit, 3224 Lake Woodard Dr., Ste. 101, Raleigh",
-      "description": "This new class is for absolute beginners in the machine sewing world and those that do not own their own machines (yet). In this two-hour class, you'll learn to set up & thread the machine, change the",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/sewing-level-1%3a-machine-sewing-for-absolute-beginners/113494/",
       "latitude": 35.8021384,
       "longitude": -78.5886125
     },
@@ -5719,28 +5653,6 @@
       "url": "https://www.discoverdurham.com/events/candlelight-tribute-to-michael-jackson/",
       "latitude": 35.9975142,
       "longitude": -78.9023468
-    },
-    {
-      "id": "535db9888c26",
-      "title": "Tour: A Closer Look at \"Laughing Matters\"",
-      "date": "2027-02-05T13:00:00",
-      "location": "Ackland Art Museum, Chapel Hill, NC",
-      "description": "Join Ackland educators for a lively half-hour look at a small handful of artworks in Laughing Matters: Social Satire from an Unruly Age. These engaging conversational tours offer a closer look at and ",
-      "source": "UNC Events",
-      "url": "https://calendar.unc.edu/event/tour-a-closer-look-at-laughing-matters-3697",
-      "latitude": 35.912593,
-      "longitude": -79.054867
-    },
-    {
-      "id": "a5132404458d",
-      "title": "Agroecology Education Farm Volunteer Workday",
-      "date": "2027-02-05T13:00:00",
-      "location": "Agroecology Education Farm, Raleigh, NC",
-      "description": "We are so excited that you're interested in volunteering at the Agroecology Education Farm. Come have fun, get your hands dirty and lend the farm a helping hand. We encourage you to bring a friend. Am",
-      "source": "NC State Events",
-      "url": "https://calendar.ncsu.edu/event/agroecology-education-farm-volunteer-workday-7619",
-      "latitude": 35.724193,
-      "longitude": -78.693125
     },
     {
       "id": "dbc64bd41461",
@@ -6172,17 +6084,6 @@
       "longitude": -79.0758
     },
     {
-      "id": "9f4af231e8e2",
-      "title": "Tour: A Closer Look at \"Laughing Matters\"",
-      "date": "2027-02-12T13:00:00",
-      "location": "Ackland Art Museum, Chapel Hill, NC",
-      "description": "Join Ackland educators for a lively half-hour look at a small handful of artworks in Laughing Matters: Social Satire from an Unruly Age. These engaging conversational tours offer a closer look at and ",
-      "source": "UNC Events",
-      "url": "https://calendar.unc.edu/event/tour-a-closer-look-at-laughing-matters-1930",
-      "latitude": 35.912593,
-      "longitude": -79.054867
-    },
-    {
       "id": "a922af15e5a5",
       "title": "2nd Friday ArtWalk: Extended Museum Hours",
       "date": "2027-02-12T17:00:00",
@@ -6249,6 +6150,17 @@
       "longitude": -78.8504515
     },
     {
+      "id": "084da40e781d",
+      "title": "Milestone Moves - Independent Living - What's the Buzz?",
+      "date": "2027-02-12T19:00:00",
+      "location": "W.E. Hunt Recreation Center, 301 Stinson Ave., Holly Springs",
+      "description": "Exploring Today\u2019s Senior Living Options Without the Pressure. Retirement living has changed, and today\u2019s communities may surprise you. Whether you\u2019re simply curious or planning ahead, join us to separ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/milestone-moves-independent-living-whats-the-buzz%3f/113424/",
+      "latitude": 35.6464417,
+      "longitude": -78.8293599
+    },
+    {
       "id": "b08a691dac2a",
       "title": "Ali Wong Live",
       "date": "2027-02-12T19:00:00",
@@ -6302,28 +6214,6 @@
       "url": "https://lincolntheatre.com/event/j-roddy-walston-w-holy-roller/lincoln-theatre/raleigh-north-carolina/",
       "latitude": 35.774,
       "longitude": -78.6376
-    },
-    {
-      "id": "1059eff44e25",
-      "title": "Agroecology Education Farm Volunteer Workday",
-      "date": "2027-02-13T09:00:00",
-      "location": "Agroecology Education Farm, Raleigh, NC",
-      "description": "We are so excited that you're interested in volunteering at the Agroecology Education Farm. Come have fun, get your hands dirty and lend the farm a helping hand. We encourage you to bring a friend. Am",
-      "source": "NC State Events",
-      "url": "https://calendar.ncsu.edu/event/agroecology-education-farm-volunteer-workday-8197",
-      "latitude": 35.724193,
-      "longitude": -78.693125
-    },
-    {
-      "id": "617f072ce5ec",
-      "title": "Tour: A Closer Look at the Collection",
-      "date": "2027-02-13T13:00:00",
-      "location": "Ackland Art Museum, Chapel Hill, NC",
-      "description": "Join Ackland educators for a lively half-hour look at a small handful of artworks in the collection. These engaging conversational tours offer a closer look at and new perspectives on works on view at",
-      "source": "UNC Events",
-      "url": "https://calendar.unc.edu/event/tour-a-closer-look-at-the-collection-829",
-      "latitude": 35.912593,
-      "longitude": -79.054867
     },
     {
       "id": "1e1c9ca7f6d7",
@@ -6447,28 +6337,6 @@
       "longitude": -78.7812738
     },
     {
-      "id": "ea569b9dd7c0",
-      "title": "Crochet Level 2: Round Coaster - Spring 2027",
-      "date": "2027-02-13T19:00:00",
-      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
-      "description": "This Round Coaster class teaches techniques of crochet which can be used for projects like amigurumi, rugs, and blankets. In this class, you will learn the Magic Ring technique/crocheting in the round",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/crochet-level-2%3a-round-coaster-spring-2027/113544/",
-      "latitude": 35.8020468,
-      "longitude": -78.5885185
-    },
-    {
-      "id": "d53bcba9dd52",
-      "title": "Crochet Level 1: Square Coaster",
-      "date": "2027-02-13T19:00:00",
-      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
-      "description": "Join Craft Habit's Amy Stagner for this two-part beginner crochet series in our new project based format. You do not have to take both square and round coaster classes but we recommend you do for a mo",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/crochet-level-1%3a-square-coaster/113543/",
-      "latitude": 35.8021384,
-      "longitude": -78.5886125
-    },
-    {
       "id": "f4b89b02cbd7",
       "title": "Youth Art Series - Spring",
       "date": "2027-02-13T19:00:00",
@@ -6546,17 +6414,6 @@
       "longitude": -78.8966359
     },
     {
-      "id": "2036c501b9fb",
-      "title": "Tour: A Closer Look at the Collection",
-      "date": "2027-02-14T13:00:00",
-      "location": "Ackland Art Museum, Chapel Hill, NC",
-      "description": "Join Ackland educators for a lively half-hour look at a small handful of artworks in the collection. These engaging conversational tours offer a closer look at and new perspectives on works on view at",
-      "source": "UNC Events",
-      "url": "https://calendar.unc.edu/event/tour-a-closer-look-at-the-collection-4769",
-      "latitude": 35.912593,
-      "longitude": -79.054867
-    },
-    {
       "id": "ab59c71b81de",
       "title": "I Set My Friends on Fire / Callmepretty / Infinxty",
       "date": "2027-02-14T19:00:00",
@@ -6608,28 +6465,6 @@
       "description": "Learn the art of Needle Felting and make a 3D critter. This class will cover how to use wool roving and a needle to make basic shapes and tips on controlling and shaping the wool. You'll leave with a ",
       "source": "Visit Raleigh",
       "url": "https://www.visitraleigh.com/event/needle-felting-round-critters/113545/",
-      "latitude": 35.8021384,
-      "longitude": -78.5886125
-    },
-    {
-      "id": "5e889ae2b651",
-      "title": "Teacher Workday Camp: Sewing Explorations 2nd-8th Grade",
-      "date": "2027-02-15T19:00:00",
-      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
-      "description": "Ready for a sewing challenge? This one-day camp is for students who are comfortable using a sewing machine, have completed some basic projects like making a tote bag or pillow, and are ready to try so",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/teacher-workday-camp%3a-sewing-explorations-2nd-8th-grade/113549/",
-      "latitude": 35.8021384,
-      "longitude": -78.5886125
-    },
-    {
-      "id": "291ba5ba739b",
-      "title": "Teacher Workday Camp: Makers' Studio 4th-8th Grade",
-      "date": "2027-02-15T19:00:00",
-      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
-      "description": "Ready to level up your creativity? Makers' Studio is a dynamic, one-day craft camp designed specifically for 4th through 8th graders. We're diving deep into exciting art forms, focusing on detailed te",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/teacher-workday-camp%3a-makers-studio-4th-8th-grade/113548/",
       "latitude": 35.8021384,
       "longitude": -78.5886125
     },
@@ -6808,17 +6643,6 @@
       "url": "https://calendar.ncsu.edu/event/2027-buchdahl-symposium-preserving-human-stories-in-science",
       "latitude": 35.78681,
       "longitude": -78.665717
-    },
-    {
-      "id": "662f4c2a5d35",
-      "title": "Tour: A Closer Look at \"Laughing Matters\"",
-      "date": "2027-02-19T13:00:00",
-      "location": "Ackland Art Museum, Chapel Hill, NC",
-      "description": "Join Ackland educators for a lively half-hour look at a small handful of artworks in Laughing Matters: Social Satire from an Unruly Age. These engaging conversational tours offer a closer look at and ",
-      "source": "UNC Events",
-      "url": "https://calendar.unc.edu/event/tour-a-closer-look-at-laughing-matters-5364",
-      "latitude": 35.912593,
-      "longitude": -79.054867
     },
     {
       "id": "30763a5fd4da",
@@ -7019,28 +6843,6 @@
       "longitude": -78.8469666
     },
     {
-      "id": "21c061363a68",
-      "title": "Youth Crochet Level 1: Intro to Crochet",
-      "date": "2027-02-20T19:00:00",
-      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
-      "description": "Join us and learn the basics of crochet over two 90 minute sessions and make a square coaster! When students finish this two part class, they will be ready to move up to Youth Crochet - Level 2 and le",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/youth-crochet-level-1%3a-intro-to-crochet/113552/",
-      "latitude": 35.8021384,
-      "longitude": -78.5886125
-    },
-    {
-      "id": "58e59c4dbb55",
-      "title": "Youth Sewing Level 1: Intro to Sewing Machines",
-      "date": "2027-02-20T19:00:00",
-      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
-      "description": "Do you have a young person in your life who has been asking for a sewing machine or how to use one? This class is perfect to help beginners get started on their sewing journey! Over the course of two ",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/youth-sewing-level-1%3a-intro-to-sewing-machines/113551/",
-      "latitude": 35.8021384,
-      "longitude": -78.5886125
-    },
-    {
       "id": "60f5056336fc",
       "title": "Laya",
       "date": "2027-02-20T20:00:00",
@@ -7083,17 +6885,6 @@
       "url": "https://www.discoverdurham.com/events/ely-oaks/",
       "latitude": 35.9906486,
       "longitude": -78.8966359
-    },
-    {
-      "id": "d42d85736541",
-      "title": "Tour: A Closer Look at the Collection",
-      "date": "2027-02-21T13:00:00",
-      "location": "Ackland Art Museum, Chapel Hill, NC",
-      "description": "Join Ackland educators for a lively half-hour look at a small handful of artworks in the collection. These engaging conversational tours offer a closer look at and new perspectives on works on view at",
-      "source": "UNC Events",
-      "url": "https://calendar.unc.edu/event/tour-a-closer-look-at-the-collection-9661",
-      "latitude": 35.912593,
-      "longitude": -79.054867
     },
     {
       "id": "7fd24b2495c3",
@@ -7415,28 +7206,6 @@
       "longitude": -78.9029223
     },
     {
-      "id": "af7ac872deab",
-      "title": "Tour: A Closer Look at \"Laughing Matters\"",
-      "date": "2027-02-26T13:00:00",
-      "location": "Ackland Art Museum, Chapel Hill, NC",
-      "description": "Join Ackland educators for a lively half-hour look at a small handful of artworks in Laughing Matters: Social Satire from an Unruly Age. These engaging conversational tours offer a closer look at and ",
-      "source": "UNC Events",
-      "url": "https://calendar.unc.edu/event/tour-a-closer-look-at-laughing-matters-1261",
-      "latitude": 35.912593,
-      "longitude": -79.054867
-    },
-    {
-      "id": "6d45606220a5",
-      "title": "Agroecology Education Farm Volunteer Workday",
-      "date": "2027-02-26T13:00:00",
-      "location": "Agroecology Education Farm, Raleigh, NC",
-      "description": "We are so excited that you're interested in volunteering at the Agroecology Education Farm. Come have fun, get your hands dirty and lend the farm a helping hand. We encourage you to bring a friend. Am",
-      "source": "NC State Events",
-      "url": "https://calendar.ncsu.edu/event/agroecology-education-farm-volunteer-workday-6650",
-      "latitude": 35.724193,
-      "longitude": -78.693125
-    },
-    {
       "id": "f05a44f3b79c",
       "title": "Chuyin: Rehabilitado Tour",
       "date": "2027-02-26T19:00:00",
@@ -7558,17 +7327,6 @@
       "longitude": -79.053261
     },
     {
-      "id": "239b6738a2a4",
-      "title": "Tour: A Closer Look at the Collection",
-      "date": "2027-02-27T13:00:00",
-      "location": "Ackland Art Museum, Chapel Hill, NC",
-      "description": "Join Ackland educators for a lively half-hour look at a small handful of artworks in the collection. These engaging conversational tours offer a closer look at and new perspectives on works on view at",
-      "source": "UNC Events",
-      "url": "https://calendar.unc.edu/event/tour-a-closer-look-at-the-collection-788",
-      "latitude": 35.912593,
-      "longitude": -79.054867
-    },
-    {
       "id": "2ddf72c608ca",
       "title": "Author Talk with Dean Bartoli Smith: Poetry, Personal Histories, and the Grateful Dead",
       "date": "2027-02-27T14:00:00",
@@ -7624,6 +7382,17 @@
       "longitude": -78.7812738
     },
     {
+      "id": "65fbce926ba1",
+      "title": "Culture on the Mic: If Beale Street Could Talk",
+      "date": "2027-02-27T19:00:00",
+      "location": "The Wright Village, 315 Hubert St, Ste 2, Raleigh",
+      "description": "Culture on the Mic is an incredible showcase that partners with artist from across the east coast to retells cultural and classic stories through the lens of poetry, food, and dance.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/culture-on-the-mic%3a-if-beale-street-could-talk/113453/",
+      "latitude": 35.757213,
+      "longitude": -78.6503345
+    },
+    {
       "id": "c5ce12d31ba1",
       "title": "Carolina Hurricanes vs. Tampa Bay",
       "date": "2027-02-27T19:00:00",
@@ -7666,17 +7435,6 @@
       "url": "https://calendar.ncsu.edu/event/quickscripts-5425",
       "latitude": 35.782789,
       "longitude": -78.666924
-    },
-    {
-      "id": "40268b0d3006",
-      "title": "Tour: A Closer Look at the Collection",
-      "date": "2027-02-28T13:00:00",
-      "location": "Ackland Art Museum, Chapel Hill, NC",
-      "description": "Join Ackland educators for a lively half-hour look at a small handful of artworks in the collection. These engaging conversational tours offer a closer look at and new perspectives on works on view at",
-      "source": "UNC Events",
-      "url": "https://calendar.unc.edu/event/tour-a-closer-look-at-the-collection-4774",
-      "latitude": 35.912593,
-      "longitude": -79.054867
     },
     {
       "id": "0afc1eec567a",
@@ -7723,26 +7481,15 @@
       "longitude": -78.7136989
     },
     {
-      "id": "f1d82b2608c1",
-      "title": "Crochet Level 2: Round Coaster - Spring 2027",
-      "date": "2027-02-28T19:00:00",
-      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
-      "description": "This Round Coaster class teaches techniques of crochet which can be used for projects like amigurumi, rugs, and blankets. In this class, you will learn the Magic Ring technique/crocheting in the round",
+      "id": "4c06dab98729",
+      "title": "Launching Your Solo Business",
+      "date": "2027-03-01T19:00:00",
+      "location": "W.E. Hunt Recreation Center, 301 Stinson Ave., Holly Springs",
+      "description": "Turn your entrepreneurial idea into a practical plan for launching a small solo business. Using a fact-based approach, you\u2019ll learn how to analyze your idea, develop a strategic plan, and take the fir",
       "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/crochet-level-2%3a-round-coaster-spring-2027/113555/",
-      "latitude": 35.8020468,
-      "longitude": -78.5885185
-    },
-    {
-      "id": "cafe7a8f0f92",
-      "title": "Crochet Level 1: Square Coaster",
-      "date": "2027-02-28T19:00:00",
-      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
-      "description": "Join Craft Habit's Amy Stagner for this two-part beginner crochet series in our new project based format. You do not have to take both square and round coaster classes but we recommend you do for a mo",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/crochet-level-1%3a-square-coaster/113554/",
-      "latitude": 35.8021384,
-      "longitude": -78.5886125
+      "url": "https://www.visitraleigh.com/event/launching-your-solo-business/113420/",
+      "latitude": 35.6464417,
+      "longitude": -78.8293599
     },
     {
       "id": "913428bcaf51",
@@ -7844,6 +7591,17 @@
       "longitude": -78.661636
     },
     {
+      "id": "63f8f56c8ba3",
+      "title": "Craft Session: Soap",
+      "date": "2027-03-03T19:00:00",
+      "location": "W.E. Hunt Recreation Center, 301 Stinson Ave., Holly Springs",
+      "description": "Create something useful and take home a new handmade item! In this class, create soap to use in your home.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/craft-session%3a-soap/113419/",
+      "latitude": 35.6464417,
+      "longitude": -78.8293599
+    },
+    {
       "id": "f19a28bc6801",
       "title": "Jeff Dunham",
       "date": "2027-03-03T19:00:00",
@@ -7930,17 +7688,6 @@
       "url": "https://calendar.unc.edu/event/tour-curators-tour-of-laughing-matters-3710",
       "latitude": 35.912593,
       "longitude": -79.054867
-    },
-    {
-      "id": "02763ad918c2",
-      "title": "Agroecology Education Farm Volunteer Workday",
-      "date": "2027-03-05T13:00:00",
-      "location": "Agroecology Education Farm, Raleigh, NC",
-      "description": "We are so excited that you're interested in volunteering at the Agroecology Education Farm. Come have fun, get your hands dirty and lend the farm a helping hand. We encourage you to bring a friend. Am",
-      "source": "NC State Events",
-      "url": "https://calendar.ncsu.edu/event/agroecology-education-farm-volunteer-workday-5676",
-      "latitude": 35.724193,
-      "longitude": -78.693125
     },
     {
       "id": "2329e8804568",
@@ -8196,6 +7943,17 @@
       "longitude": -79.0758
     },
     {
+      "id": "2ed022068fd0",
+      "title": "Launching Your Solo Business",
+      "date": "2027-03-08T19:00:00",
+      "location": "W.E. Hunt Recreation Center, 301 Stinson Ave., Holly Springs",
+      "description": "Turn your entrepreneurial idea into a practical plan for launching a small solo business. Using a fact-based approach, you\u2019ll learn how to analyze your idea, develop a strategic plan, and take the fir",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/launching-your-solo-business/113421/",
+      "latitude": 35.6464417,
+      "longitude": -78.8293599
+    },
+    {
       "id": "0d1b8ca97397",
       "title": "NEEDTOBREATHE: The Long Surrender Tour",
       "date": "2027-03-09T19:00:00",
@@ -8394,17 +8152,6 @@
       "longitude": -78.6376
     },
     {
-      "id": "d71710647730",
-      "title": "Agroecology Education Farm Volunteer Workday",
-      "date": "2027-03-12T13:00:00",
-      "location": "Agroecology Education Farm, Raleigh, NC",
-      "description": "We are so excited that you're interested in volunteering at the Agroecology Education Farm. Come have fun, get your hands dirty and lend the farm a helping hand. We encourage you to bring a friend. Am",
-      "source": "NC State Events",
-      "url": "https://calendar.ncsu.edu/event/agroecology-education-farm-volunteer-workday-3311",
-      "latitude": 35.724193,
-      "longitude": -78.693125
-    },
-    {
       "id": "156755ea5a6a",
       "title": "Jim Ferris Quartet",
       "date": "2027-03-12T19:00:00",
@@ -8414,6 +8161,17 @@
       "url": "https://www.visitraleigh.com/event/jim-ferris-quartet/113838/",
       "latitude": 35.7906777,
       "longitude": -78.7676894
+    },
+    {
+      "id": "b45525a0f7fd",
+      "title": "Milestone Moves",
+      "date": "2027-03-12T19:00:00",
+      "location": "W.E. Hunt Recreation Center, 301 Stinson Ave., Holly Springs",
+      "description": "What Every Homeowner 60+ Should Know Before They Need to Sell. You may not be thinking about selling today, but if a move is in your future, understanding today\u2019s market can help you plan ahead. Learn",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/milestone-moves/113422/",
+      "latitude": 35.6464417,
+      "longitude": -78.8293599
     },
     {
       "id": "5032c1fac67f",
@@ -8469,6 +8227,17 @@
       "url": "https://www.visitraleigh.com/event/pot-of-gold-5k/113763/",
       "latitude": 35.7957839,
       "longitude": -78.4745353
+    },
+    {
+      "id": "681734167f17",
+      "title": "Morrisville Stormwater Runoff 5K 2027",
+      "date": "2027-03-13T19:00:00",
+      "location": "Cedar Fork District Park, 228 Aviation Pkwy., Morrisville",
+      "description": "Returning this year as part of Morrisville Creek Week 2027, the Morrisville Stormwater Runoff 5K offers a fun and active way to learn about the importance of protecting our local waterways. Hosted by ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/morrisville-stormwater-runoff-5k-2027/113414/",
+      "latitude": 35.8243996,
+      "longitude": -78.8211562
     },
     {
       "id": "a16b6d15a57d",
@@ -8623,6 +8392,17 @@
       "url": "https://www.visitraleigh.com/event/wines-from-the-bible/113610/",
       "latitude": 35.8089767,
       "longitude": -78.62125429999999
+    },
+    {
+      "id": "1777216be055",
+      "title": "Growing Older | Living Digitally - Scam Defense and AI Made Simple",
+      "date": "2027-03-19T19:00:00",
+      "location": "W.E. Hunt Recreation Center, 301 Stinson Ave., Holly Springs",
+      "description": "Learn how to recognize and shut down common scams targeting older adults, including red flags, warning signs, and practical ways to protect yourself. Then, discover how AI tools can simplify everyday ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/growing-older-%7c-living-digitally-scam-defense-and-ai-made-simple/113426/",
+      "latitude": 35.6464417,
+      "longitude": -78.8293599
     },
     {
       "id": "af1b7b51847d",
@@ -8909,17 +8689,6 @@
       "url": "https://www.milb.com/durham",
       "latitude": 35.9883,
       "longitude": -78.8986
-    },
-    {
-      "id": "05c3db9b6ccc",
-      "title": "Agroecology Education Farm Volunteer Workday",
-      "date": "2027-03-27T09:00:00",
-      "location": "Agroecology Education Farm, Raleigh, NC",
-      "description": "We are so excited that you're interested in volunteering at the Agroecology Education Farm. Come have fun, get your hands dirty and lend the farm a helping hand. We encourage you to bring a friend. Am",
-      "source": "NC State Events",
-      "url": "https://calendar.ncsu.edu/event/agroecology-education-farm-volunteer-workday-7278",
-      "latitude": 35.724193,
-      "longitude": -78.693125
     },
     {
       "id": "eea4d8d2f9fa",
@@ -9395,6 +9164,17 @@
       "longitude": -78.6577961
     },
     {
+      "id": "291efa1d7555",
+      "title": "Acrylic Painting Tutorial: Farmhouse",
+      "date": "2027-04-07T19:00:00",
+      "location": "W.E. Hunt Recreation Center, 301 Stinson Ave., Holly Springs",
+      "description": "Create a farmhouse-inspired acrylic painting on canvas through a step-by-step, follow-along tutorial. Paint at your own pace while enjoying a relaxing opportunity to socialize, connect with friends, a",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/acrylic-painting-tutorial%3a-farmhouse/113427/",
+      "latitude": 35.6464417,
+      "longitude": -78.8293599
+    },
+    {
       "id": "df9a58fdbd6a",
       "title": "Carolina Hurricanes vs. Ottawa",
       "date": "2027-04-07T19:00:00",
@@ -9483,17 +9263,6 @@
       "longitude": -79.0758
     },
     {
-      "id": "0ca2f0dafd07",
-      "title": "Agroecology Education Farm Volunteer Workday",
-      "date": "2027-04-09T13:00:00",
-      "location": "Agroecology Education Farm, Raleigh, NC",
-      "description": "We are so excited that you're interested in volunteering at the Agroecology Education Farm. Come have fun, get your hands dirty and lend the farm a helping hand. We encourage you to bring a friend. Am",
-      "source": "NC State Events",
-      "url": "https://calendar.ncsu.edu/event/agroecology-education-farm-volunteer-workday-3485",
-      "latitude": 35.724193,
-      "longitude": -78.693125
-    },
-    {
       "id": "8322e668d241",
       "title": "UNC Jazz Combos 4, 5, 6 with Greg Hyslop",
       "date": "2027-04-09T14:00:00",
@@ -9514,6 +9283,17 @@
       "url": "https://www.visitraleigh.com/event/sugg-%26-the-old-night-%26-adam-faucett/113675/",
       "latitude": 35.7773903,
       "longitude": -78.638023
+    },
+    {
+      "id": "5d464fc1d95b",
+      "title": "Milestone Moves - Right-Sizing Your Life",
+      "date": "2027-04-09T19:00:00",
+      "location": "W.E. Hunt Recreation Center, 301 Stinson Ave., Holly Springs",
+      "description": "It's Not About Less Space...It's About the Right Space. Your next home should support the life you want to live. Whether you\u2019re thinking about staying put, downsizing, exploring a retirement community",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/milestone-moves-right-sizing-your-life/113425/",
+      "latitude": 35.6464417,
+      "longitude": -78.8293599
     },
     {
       "id": "97dade6be9a8",
@@ -9857,6 +9637,17 @@
       "longitude": -78.6398083
     },
     {
+      "id": "f9623059317b",
+      "title": "2027 Battle of the Badges",
+      "date": "2027-04-16T19:00:00",
+      "location": "North Main Athletic Complex, 101 Sportsmanship Way, Fuquay-Varina",
+      "description": "Join us for the 2027 Battle of the Badges Tournament as local fire, police and EMS departments face off in a single elimination softball tournament. \"The Burn Aftercare Program brings pediatric and ad",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/2027-battle-of-the-badges/113428/",
+      "latitude": 35.6678939,
+      "longitude": -78.837763
+    },
+    {
       "id": "96ea526e81d2",
       "title": "UNC Jazz Faculty with Felipe Zaccarias de Brito",
       "date": "2027-04-16T19:00:00",
@@ -9899,17 +9690,6 @@
       "url": "https://www.milb.com/durham",
       "latitude": 35.9883,
       "longitude": -78.8986
-    },
-    {
-      "id": "e68d29ae0155",
-      "title": "Agroecology Education Farm Volunteer Workday",
-      "date": "2027-04-17T09:00:00",
-      "location": "Agroecology Education Farm, Raleigh, NC",
-      "description": "We are so excited that you're interested in volunteering at the Agroecology Education Farm. Come have fun, get your hands dirty and lend the farm a helping hand. We encourage you to bring a friend. Am",
-      "source": "NC State Events",
-      "url": "https://calendar.ncsu.edu/event/agroecology-education-farm-volunteer-workday-8754",
-      "latitude": 35.724193,
-      "longitude": -78.693125
     },
     {
       "id": "9cdf2cbba8f1",
@@ -10275,17 +10055,6 @@
       "longitude": -79.054454
     },
     {
-      "id": "f09f62abcf0d",
-      "title": "Agroecology Education Farm Volunteer Workday",
-      "date": "2027-04-23T13:00:00",
-      "location": "Agroecology Education Farm, Raleigh, NC",
-      "description": "We are so excited that you're interested in volunteering at the Agroecology Education Farm. Come have fun, get your hands dirty and lend the farm a helping hand. We encourage you to bring a friend. Am",
-      "source": "NC State Events",
-      "url": "https://calendar.ncsu.edu/event/agroecology-education-farm-volunteer-workday-7814",
-      "latitude": 35.724193,
-      "longitude": -78.693125
-    },
-    {
       "id": "102cbd6bb48a",
       "title": "Lil Texas w/ TBA",
       "date": "2027-04-23T19:00:00",
@@ -10605,6 +10374,17 @@
       "longitude": -78.8986
     },
     {
+      "id": "8108861aee44",
+      "title": "Wild About Nature 2027",
+      "date": "2027-05-01T19:00:00",
+      "location": "Jefferson L. Sugg Farm at Bass Lake Park, 2401 Grigsby Ave., Holly Springs",
+      "description": "Holly Springs is going WILD with this free family nature event. Discover and play alongside animals from around the world and learn about conservation efforts from experts and local leaders. Wild Abou",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/wild-about-nature-2027/113429/",
+      "latitude": 35.6404938,
+      "longitude": -78.8200484
+    },
+    {
       "id": "e1221f4c6cf8",
       "title": "Earth, Wind & Fire",
       "date": "2027-05-01T19:30:00",
@@ -10757,17 +10537,6 @@
       "url": "https://www.visitraleigh.com/event/steel-pulse-reggae-against-racism-tour/113791/",
       "latitude": 35.7738728,
       "longitude": -78.6374357
-    },
-    {
-      "id": "890cd626e9c6",
-      "title": "The Harry Show",
-      "date": "2027-05-07T19:00:00",
-      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
-      "description": "Looking for a fun and different night out? No two Harry Shows are ever the same. Our host chats with the crowd, discovers unexpected stories, and uses your suggestions to inspire fast-paced games, big",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/the-harry-show/113730/",
-      "latitude": 35.7939173,
-      "longitude": -78.6883692
     },
     {
       "id": "ea183ce03520",
@@ -11364,39 +11133,6 @@
       "longitude": -78.9023017
     },
     {
-      "id": "b64bf9d3fe4f",
-      "title": "Longform House Teams",
-      "date": "2027-08-05T19:00:00",
-      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
-      "description": "A showcase of ComedyWorx\u2019s own longform house teams with an occasional guest sprinkled in. Each team uses unique audience suggestions to inspire an improvised comedic journey.",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/longform-house-teams/113736/",
-      "latitude": 35.7939173,
-      "longitude": -78.6883692
-    },
-    {
-      "id": "b0e4d9276acf",
-      "title": "The Harry Show",
-      "date": "2027-08-06T19:00:00",
-      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
-      "description": "Looking for a fun and different night out? No two Harry Shows are ever the same. Our host chats with the crowd, discovers unexpected stories, and uses your suggestions to inspire fast-paced games, big",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/the-harry-show/113731/",
-      "latitude": 35.7939173,
-      "longitude": -78.6883692
-    },
-    {
-      "id": "c595ec743065",
-      "title": "The ComedyWorx Show",
-      "date": "2027-08-06T19:00:00",
-      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
-      "description": "Competitive improvisational comedy! Two teams of players square off, creating scenes based on audience suggestions, and compete for points and your laughs! You are guaranteed a one-of-a-kind show! Wan",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/the-comedyworx-show/113726/",
-      "latitude": 35.7939173,
-      "longitude": -78.6883692
-    },
-    {
       "id": "d54e94aa3db7",
       "title": "August Craft Coven Craft Club - Book Chandelier",
       "date": "2027-08-10T19:00:00",
@@ -11529,17 +11265,6 @@
       "longitude": -78.9023017
     },
     {
-      "id": "3f42c98349cb",
-      "title": "Longform House Teams",
-      "date": "2027-10-07T19:00:00",
-      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
-      "description": "A showcase of ComedyWorx\u2019s own longform house teams with an occasional guest sprinkled in. Each team uses unique audience suggestions to inspire an improvised comedic journey.",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/longform-house-teams/113737/",
-      "latitude": 35.7939173,
-      "longitude": -78.6883692
-    },
-    {
       "id": "2fbaf2f77abb",
       "title": "October Craft Coven Craft Club - Mini Apothecary Shelf",
       "date": "2027-10-12T19:00:00",
@@ -11584,17 +11309,6 @@
       "longitude": -78.8504515
     },
     {
-      "id": "3ff6c95bc710",
-      "title": "The ComedyWorx Show",
-      "date": "2027-11-05T19:00:00",
-      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
-      "description": "Competitive improvisational comedy! Two teams of players square off, creating scenes based on audience suggestions, and compete for points and your laughs! You are guaranteed a one-of-a-kind show! Wan",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/the-comedyworx-show/113727/",
-      "latitude": 35.7939173,
-      "longitude": -78.6883692
-    },
-    {
       "id": "100207fe9e33",
       "title": "NC Comicon",
       "date": "2027-11-06T10:00:00",
@@ -11604,17 +11318,6 @@
       "url": "https://www.discoverdurham.com/events/nc-comicon1-2/",
       "latitude": 35.9975142,
       "longitude": -78.9023468
-    },
-    {
-      "id": "c46086210443",
-      "title": "Longform House Teams",
-      "date": "2027-11-18T19:00:00",
-      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
-      "description": "A showcase of ComedyWorx\u2019s own longform house teams with an occasional guest sprinkled in. Each team uses unique audience suggestions to inspire an improvised comedic journey.",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/longform-house-teams/113738/",
-      "latitude": 35.7939173,
-      "longitude": -78.6883692
     },
     {
       "id": "538136869e7b",
@@ -11639,8 +11342,8 @@
       "longitude": -78.851067
     }
   ],
-  "last_updated": "2026-12-31T17:20:09.324533",
-  "total_events": 1058,
+  "last_updated": "2026-12-31T17:28:01.433579",
+  "total_events": 1031,
   "sources": [
     "Manual Events",
     "Visit Raleigh",
@@ -11665,7 +11368,7 @@
   ],
   "source_counts": {
     "Manual Events": 0,
-    "Visit Raleigh": 351,
+    "Visit Raleigh": 404,
     "Indy Week": 1,
     "Visit Durham": 255,
     "DPAC": 49,
@@ -11706,5 +11409,238 @@
     "Carolina Hurricanes": 0,
     "Booth Amphitheatre": 0,
     "Red Hat Amphitheater": 0
-  }
+  },
+  "trimmed_events": [
+    {
+      "id": "e9a94beaab4b",
+      "title": "Sewing Level 1: Machine Sewing for Absolute Beginners",
+      "date": "2027-01-12T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "This new class is for absolute beginners in the machine sewing world and those that do not own their own machines (yet). In this two-hour class, you'll learn to set up & thread the machine, change the",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/sewing-level-1%3a-machine-sewing-for-absolute-beginners/113464/",
+      "latitude": 35.8020468,
+      "longitude": -78.5885185
+    },
+    {
+      "id": "a4f21feff3d9",
+      "title": "Teacher Workday Camp: Craft Sampler K-3rd Grade",
+      "date": "2027-01-19T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Give your K-3rd grader a creative spin on their school break! Our single-day camp sessions are a perfect blend of unique crafts, fun games, and imaginative play. Each day features a new project that k",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/teacher-workday-camp%3a-craft-sampler-k-3rd-grade/113475/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "a3683afeeab8",
+      "title": "Sewing Level 1: Machine Sewing for Absolute Beginners",
+      "date": "2027-01-22T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr., Ste. 101, Raleigh",
+      "description": "This new class is for absolute beginners in the machine sewing world and those that do not own their own machines (yet). In this two-hour class, you'll learn to set up & thread the machine, change the",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/sewing-level-1%3a-machine-sewing-for-absolute-beginners/113481/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "5f52e5f20a46",
+      "title": "Crochet Level 1: Square Coaster",
+      "date": "2027-01-24T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Join Craft Habit's Amy Stagner for this two-part beginner crochet series in our new project based format. You do not have to take both square and round coaster classes but we recommend you do for a mo",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/crochet-level-1%3a-square-coaster/113486/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "34137efffbac",
+      "title": "Sewing Level 1: Machine Sewing for Absolute Beginners",
+      "date": "2027-01-26T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr., Ste. 101, Raleigh",
+      "description": "This new class is for absolute beginners in the machine sewing world and those that do not own their own machines (yet). In this two-hour class, you'll learn to set up & thread the machine, change the",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/sewing-level-1%3a-machine-sewing-for-absolute-beginners/113489/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "2cbb5c1cf8a9",
+      "title": "Sewing Level 1: Machine Sewing for Absolute Beginners",
+      "date": "2027-01-31T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr., Ste. 101, Raleigh",
+      "description": "This new class is for absolute beginners in the machine sewing world and those that do not own their own machines (yet). In this two-hour class, you'll learn to set up & thread the machine, change the",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/sewing-level-1%3a-machine-sewing-for-absolute-beginners/113494/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "ea569b9dd7c0",
+      "title": "Crochet Level 2: Round Coaster - Spring 2027",
+      "date": "2027-02-13T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "This Round Coaster class teaches techniques of crochet which can be used for projects like amigurumi, rugs, and blankets. In this class, you will learn the Magic Ring technique/crocheting in the round",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/crochet-level-2%3a-round-coaster-spring-2027/113544/",
+      "latitude": 35.8020468,
+      "longitude": -78.5885185
+    },
+    {
+      "id": "d53bcba9dd52",
+      "title": "Crochet Level 1: Square Coaster",
+      "date": "2027-02-13T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Join Craft Habit's Amy Stagner for this two-part beginner crochet series in our new project based format. You do not have to take both square and round coaster classes but we recommend you do for a mo",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/crochet-level-1%3a-square-coaster/113543/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "5e889ae2b651",
+      "title": "Teacher Workday Camp: Sewing Explorations 2nd-8th Grade",
+      "date": "2027-02-15T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Ready for a sewing challenge? This one-day camp is for students who are comfortable using a sewing machine, have completed some basic projects like making a tote bag or pillow, and are ready to try so",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/teacher-workday-camp%3a-sewing-explorations-2nd-8th-grade/113549/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "291ba5ba739b",
+      "title": "Teacher Workday Camp: Makers' Studio 4th-8th Grade",
+      "date": "2027-02-15T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Ready to level up your creativity? Makers' Studio is a dynamic, one-day craft camp designed specifically for 4th through 8th graders. We're diving deep into exciting art forms, focusing on detailed te",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/teacher-workday-camp%3a-makers-studio-4th-8th-grade/113548/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "21c061363a68",
+      "title": "Youth Crochet Level 1: Intro to Crochet",
+      "date": "2027-02-20T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Join us and learn the basics of crochet over two 90 minute sessions and make a square coaster! When students finish this two part class, they will be ready to move up to Youth Crochet - Level 2 and le",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/youth-crochet-level-1%3a-intro-to-crochet/113552/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "58e59c4dbb55",
+      "title": "Youth Sewing Level 1: Intro to Sewing Machines",
+      "date": "2027-02-20T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Do you have a young person in your life who has been asking for a sewing machine or how to use one? This class is perfect to help beginners get started on their sewing journey! Over the course of two ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/youth-sewing-level-1%3a-intro-to-sewing-machines/113551/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "f1d82b2608c1",
+      "title": "Crochet Level 2: Round Coaster - Spring 2027",
+      "date": "2027-02-28T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "This Round Coaster class teaches techniques of crochet which can be used for projects like amigurumi, rugs, and blankets. In this class, you will learn the Magic Ring technique/crocheting in the round",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/crochet-level-2%3a-round-coaster-spring-2027/113555/",
+      "latitude": 35.8020468,
+      "longitude": -78.5885185
+    },
+    {
+      "id": "cafe7a8f0f92",
+      "title": "Crochet Level 1: Square Coaster",
+      "date": "2027-02-28T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Join Craft Habit's Amy Stagner for this two-part beginner crochet series in our new project based format. You do not have to take both square and round coaster classes but we recommend you do for a mo",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/crochet-level-1%3a-square-coaster/113554/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "890cd626e9c6",
+      "title": "The Harry Show",
+      "date": "2027-05-07T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "Looking for a fun and different night out? No two Harry Shows are ever the same. Our host chats with the crowd, discovers unexpected stories, and uses your suggestions to inspire fast-paced games, big",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/the-harry-show/113730/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
+    },
+    {
+      "id": "b64bf9d3fe4f",
+      "title": "Longform House Teams",
+      "date": "2027-08-05T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "A showcase of ComedyWorx\u2019s own longform house teams with an occasional guest sprinkled in. Each team uses unique audience suggestions to inspire an improvised comedic journey.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/longform-house-teams/113736/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
+    },
+    {
+      "id": "b0e4d9276acf",
+      "title": "The Harry Show",
+      "date": "2027-08-06T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "Looking for a fun and different night out? No two Harry Shows are ever the same. Our host chats with the crowd, discovers unexpected stories, and uses your suggestions to inspire fast-paced games, big",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/the-harry-show/113731/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
+    },
+    {
+      "id": "c595ec743065",
+      "title": "The ComedyWorx Show",
+      "date": "2027-08-06T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "Competitive improvisational comedy! Two teams of players square off, creating scenes based on audience suggestions, and compete for points and your laughs! You are guaranteed a one-of-a-kind show! Wan",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/the-comedyworx-show/113726/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
+    },
+    {
+      "id": "3f42c98349cb",
+      "title": "Longform House Teams",
+      "date": "2027-10-07T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "A showcase of ComedyWorx\u2019s own longform house teams with an occasional guest sprinkled in. Each team uses unique audience suggestions to inspire an improvised comedic journey.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/longform-house-teams/113737/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
+    },
+    {
+      "id": "3ff6c95bc710",
+      "title": "The ComedyWorx Show",
+      "date": "2027-11-05T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "Competitive improvisational comedy! Two teams of players square off, creating scenes based on audience suggestions, and compete for points and your laughs! You are guaranteed a one-of-a-kind show! Wan",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/the-comedyworx-show/113727/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
+    },
+    {
+      "id": "c46086210443",
+      "title": "Longform House Teams",
+      "date": "2027-11-18T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "A showcase of ComedyWorx\u2019s own longform house teams with an occasional guest sprinkled in. Each team uses unique audience suggestions to inspire an improvised comedic journey.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/longform-house-teams/113738/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
+    }
+  ]
 }
