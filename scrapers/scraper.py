@@ -1180,6 +1180,53 @@ async def scrape_unc_events(session: aiohttp.ClientSession) -> List[Dict]:
     return events
 
 
+async def _fetch_tribe_rest(session: aiohttp.ClientSession, base_url: str, source_name: str,
+                            default_location: str, lat: float, lon: float, limit: int = 30) -> List[Dict]:
+    """Next `limit` events from The Events Calendar's JSON feed. Unlike the site's iCal export,
+    which only covers the current month, this doesn't run dry at the end of each month."""
+    now = datetime.now()
+    raw = await fetch_url(
+        f"{base_url}/wp-json/tribe/events/v1/events?per_page=50"
+        f"&start_date={now:%Y-%m-%d}&end_date={now + timedelta(days=60):%Y-%m-%d}", session)
+    if not raw:
+        return []
+    try:
+        items = json.loads(raw).get("events", [])
+    except Exception as e:
+        log_warn(f"{source_name}: couldn't read the events feed: {e}")
+        return []
+    events, seen = [], set()
+    for item in items:
+        try:
+            title = clean_text(BeautifulSoup(item.get("title", ""), "html.parser").get_text())
+            event_date = datetime.strptime(item["start_date"], "%Y-%m-%d %H:%M:%S")
+        except Exception:
+            continue
+        if item.get("all_day"):
+            event_date = event_date.replace(hour=19, minute=0, second=0)  # same as parse_ical_feed
+        key = f"{title.lower()}_{event_date.date()}"
+        if not title or event_date < now - timedelta(hours=2) or key in seen:
+            continue
+        if "birthday party" in title.lower():   # private party bookings, not public events
+            continue
+        seen.add(key)
+        description = BeautifulSoup(item.get("description") or "", "html.parser").get_text(" ")
+        events.append({
+            "id": create_event_id(title, event_date.isoformat(), source_name),
+            "title": title,
+            "date": event_date.isoformat(),
+            "location": default_location[:100],
+            "description": clean_text(description)[:200],
+            "source": source_name,
+            "url": item.get("url") or f"{base_url}/events/",
+            "latitude": lat,
+            "longitude": lon,
+        })
+        if len(events) >= limit:
+            break
+    return events
+
+
 async def scrape_marbles_kids_museum(session: aiohttp.ClientSession) -> List[Dict]:
     """marbleskidsmuseum.org — Marbles Kids Museum, Raleigh."""
     log_info("Scraping Marbles Kids Museum...")
@@ -1187,6 +1234,10 @@ async def scrape_marbles_kids_museum(session: aiohttp.ClientSession) -> List[Dic
     source_name = "Marbles Kids Museum"
     base_url = "https://www.marbleskidsmuseum.org"
     try:
+        events = await _fetch_tribe_rest(session, base_url, source_name, "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC", 35.7760, -78.6350)
+        if events:
+            log_info(f"  ✓ Found {len(events)} events via events feed")
+            return events
         for path in ["/events/", "/calendar/", "/"]:
             ical_raw = await fetch_url(f"{base_url}{path}?ical=1", session)
             if ical_raw and 'BEGIN:VCALENDAR' in ical_raw:
@@ -1220,6 +1271,10 @@ async def scrape_morehead_planetarium(session: aiohttp.ClientSession) -> List[Di
     source_name = "Morehead Planetarium"
     base_url = "https://moreheadplanetarium.org"
     try:
+        events = await _fetch_tribe_rest(session, base_url, source_name, "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC", 35.9133, -79.0521)
+        if events:
+            log_info(f"  ✓ Found {len(events)} events via events feed")
+            return events
         for path in ["/events/", "/shows/", "/calendar/"]:
             ical_raw = await fetch_url(f"{base_url}{path}?ical=1", session)
             if ical_raw and 'BEGIN:VCALENDAR' in ical_raw:
@@ -2115,7 +2170,8 @@ async def main():
     current_strikes: Dict[str, int] = {}
     for name, _ in scrapers:
         count = source_counts.get(name, 0)
-        if count == 0 and prev_counts.get(name, 0) >= 3:
+        # Keep counting once a source is down (its previous count is 0 from then on).
+        if count == 0 and (prev_counts.get(name, 0) >= 3 or zero_strikes.get(name, 0) > 0):
             current_strikes[name] = zero_strikes.get(name, 0) + 1
         else:
             current_strikes[name] = 0
@@ -2151,8 +2207,10 @@ async def main():
         strike = current_strikes.get(name, 0)
         if prev is None:
             status = "NEW"
-        elif count == 0 and strike >= 2 and name not in exempt:
-            # Only alert after 2 consecutive zero runs (avoids single-run network blips)
+        elif count == 0 and strike > 2 and name not in exempt:
+            status = f"🔴 STILL DOWN ({strike} runs)"   # already alerted; don't fail every run
+        elif count == 0 and strike == 2 and name not in exempt:
+            # Alert once, after 2 consecutive zero runs (avoids single-run network blips)
             status = "🔴 BROKEN"
             regressions.append((name, prev))
         elif count == 0 and strike == 1 and name not in exempt:
@@ -2182,7 +2240,9 @@ async def main():
                 strike = current_strikes.get(name, 0)
                 prev_str = str(prev) if prev is not None else "—"
                 if name in [r[0] for r in regressions]:
-                    status = "🔴 BROKEN"
+                    status = "🔴 BROKEN" if count == 0 else "🟠 Low"
+                elif strike > 2:
+                    status = "🔴 Still down"
                 elif strike == 1:
                     status = "🟡 Warning"
                 elif count == 0:
@@ -2193,13 +2253,14 @@ async def main():
             if regressions:
                 sf.write(f"\n### ⚠️ {len(regressions)} broken source(s)\n\n")
                 for name, prev in regressions:
-                    sf.write(f"- **{name}** had {prev} events last run, now 0\n")
+                    sf.write(f"- **{name}** had {prev} events last run, now {source_counts.get(name, 0)}\n" if source_counts.get(name, 0)
+                             else f"- **{name}** has returned 0 events for 2 runs in a row\n")
 
     if regressions:
         print("\n" + "=" * 60)
-        print(f"ERROR: {len(regressions)} scraper(s) stopped working:")
+        print(f"ERROR: {len(regressions)} scraper(s) need a look:")
         for name, prev in regressions:
-            print(f"  • {name} — had {prev} events, now 0")
+            print(f"  • {name} — now {source_counts.get(name, 0)} events ({prev} last run)")
         print("=" * 60)
         import sys
         sys.exit(1)
