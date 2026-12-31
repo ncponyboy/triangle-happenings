@@ -941,29 +941,72 @@ async def scrape_duke_events(session: aiohttp.ClientSession) -> List[Dict]:
     return events
 
 
-async def scrape_unc_events(session: aiohttp.ClientSession) -> List[Dict]:
-    """calendar.unc.edu — UNC Chapel Hill public events."""
-    log_info("Scraping UNC Chapel Hill events...")
+CAMPUS_SKIP = {"Academic Calendar", "Career Development", "Student Recruitment and Admissions",
+               "Information Session", "Workshops and Training", "Meetings and Conferences"}
+
+
+async def _scrape_campus_calendar(session: aiohttp.ClientSession, source_name: str, base_url: str,
+                                  campus: str, default_lat: float, default_lon: float) -> List[Dict]:
+    """University calendars on Localist, from the public API: the next 120 days of in-person
+    events open to the public (most listings are deadlines, staff training or student-only)."""
+    log_info(f"Scraping {source_name}...")
     events = []
-    source_name = "UNC Events"
-    base_url = "https://calendar.unc.edu"
+    cutoff = datetime.now() - timedelta(hours=2)
     try:
-        ical_url = f"{base_url}/feed/ical/"
-        raw = await fetch_url(ical_url, session)
-        if raw and 'BEGIN:VCALENDAR' in raw:
-            events = parse_ical_feed(raw, source_name, "UNC Chapel Hill, Chapel Hill, NC", 35.9132, -79.0558, base_url)
-            if events:
-                log_info(f"  ✓ Found {len(events)} events via iCal")
-                return events
-        html = await fetch_url(f"{base_url}/", session)
-        if not html:
-            return events
-        soup = BeautifulSoup(html, 'html.parser')
-        events = _parse_tribe_events(soup, source_name, f"{base_url}/", "UNC Chapel Hill, Chapel Hill, NC", 35.9132, -79.0558, base_url)
+        for page in range(1, 9):
+            if page > 1:
+                await asyncio.sleep(1)   # their robots.txt Crawl-delay
+            raw = await fetch_url(f"{base_url}/api/2/events?days=120&pp=100&distinct=true&page={page}",
+                                  session, HONEST_HEADERS)
+            if not raw:
+                break
+            data = json.loads(raw)
+            for item in (x["event"] for x in data.get("events", [])):
+                filters = item.get("filters") or {}
+                audience = {x["name"] for x in filters.get("event_target_audience") or []}
+                tags = {x["name"] for key in ("event_topic", "event_types") for x in filters.get(key) or []}
+                if item.get("experience") == "virtual" or item.get("private") or item.get("status") != "live":
+                    continue
+                if tags & CAMPUS_SKIP or (audience and not audience & {"General Public", "Open to all"}):
+                    continue
+                title = clean_text(item.get("title") or "")
+                if not title or not item.get("event_instances") or re.match(r"(faculty|staff)\b", title, re.I):
+                    continue
+                instance = item["event_instances"][0]["event_instance"]
+                event_date = datetime.strptime(instance["start"][:16], "%Y-%m-%dT%H:%M")   # local time
+                if instance.get("all_day"):
+                    event_date = event_date.replace(hour=19, minute=0)
+                if event_date < cutoff:
+                    continue
+                geo = item.get("geo") or {}
+                place = clean_text(item.get("location_name") or item.get("location") or "")
+                if geo.get("city") and geo["city"].lower() not in place.lower():   # some are off campus
+                    place = f"{place}, {geo['city']}, NC" if place else ""
+                elif place and not geo.get("city") and "," not in place:
+                    place = f"{place}, {campus}"
+                events.append({
+                    "id": create_event_id(title, event_date.isoformat(), source_name),
+                    "title": title,
+                    "date": event_date.isoformat(),
+                    "location": place[:100] or campus,
+                    "description": clean_text(item.get("description_text") or "")[:200],
+                    "source": source_name,
+                    "url": item.get("localist_url") or base_url,
+                    "latitude": float(geo.get("latitude") or default_lat),
+                    "longitude": float(geo.get("longitude") or default_lon),
+                })
+            if page >= (data.get("page") or {}).get("total", 1):
+                break
         log_info(f"  ✓ Found {len(events)} events")
     except Exception as e:
-        log_error(f"  ✗ UNC Events error: {e}")
+        log_error(f"  ✗ {source_name} error: {e}")
     return events
+
+
+async def scrape_unc_events(session: aiohttp.ClientSession) -> List[Dict]:
+    """calendar.unc.edu — UNC Chapel Hill public events."""
+    return await _scrape_campus_calendar(session, "UNC Events", "https://calendar.unc.edu",
+                                         "UNC Chapel Hill, Chapel Hill, NC", 35.9132, -79.0558)
 
 
 async def _fetch_tribe_rest(session: aiohttp.ClientSession, base_url: str, source_name: str,
@@ -1089,27 +1132,8 @@ async def scrape_morehead_planetarium(session: aiohttp.ClientSession) -> List[Di
 
 async def scrape_nc_state_events(session: aiohttp.ClientSession) -> List[Dict]:
     """calendar.ncsu.edu — NC State University public events."""
-    log_info("Scraping NC State events...")
-    events = []
-    source_name = "NC State Events"
-    base_url = "https://calendar.ncsu.edu"
-    try:
-        ical_url = f"{base_url}/feed/ical/"
-        raw = await fetch_url(ical_url, session)
-        if raw and 'BEGIN:VCALENDAR' in raw:
-            events = parse_ical_feed(raw, source_name, "NC State University, Raleigh, NC", 35.7847, -78.6821, base_url)
-            if events:
-                log_info(f"  ✓ Found {len(events)} events via iCal")
-                return events
-        html = await fetch_url(f"{base_url}/", session)
-        if not html:
-            return events
-        soup = BeautifulSoup(html, 'html.parser')
-        events = _parse_tribe_events(soup, source_name, f"{base_url}/", "NC State University, Raleigh, NC", 35.7847, -78.6821, base_url)
-        log_info(f"  ✓ Found {len(events)} events")
-    except Exception as e:
-        log_error(f"  ✗ NC State Events error: {e}")
-    return events
+    return await _scrape_campus_calendar(session, "NC State Events", "https://calendar.ncsu.edu",
+                                         "NC State University, Raleigh, NC", 35.7847, -78.6821)
 
 
 async def scrape_eventbrite_triangle(session: aiohttp.ClientSession) -> List[Dict]:
