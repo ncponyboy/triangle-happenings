@@ -773,115 +773,6 @@ async def scrape_visit_durham(session: aiohttp.ClientSession) -> List[Dict]:
     return events
 
 
-async def scrape_chapelboro(session: aiohttp.ClientSession) -> List[Dict]:
-    """chapelboro.com — Chapel Hill/Carrboro community events (WCHL)."""
-    log_info("Scraping Chapelboro events...")
-    events = []
-    source_name = "Chapelboro"
-    base_url = "https://chapelboro.com"
-    try:
-        # Try iCal
-        ical_raw = await fetch_url(f"{base_url}/events/?ical=1", session)
-        if ical_raw and 'BEGIN:VCALENDAR' in ical_raw:
-            events = parse_ical_feed(ical_raw, source_name, "Chapel Hill, NC", 35.9132, -79.0558, f"{base_url}/events/")
-            if events:
-                log_info(f"  ✓ Found {len(events)} events via iCal")
-                return events
-        # Try RSS
-        for rss_path in ["/events/feed/", "/feed/?post_type=tribe_events", "/events/?feed=rss2"]:
-            rss_raw = await fetch_url(f"{base_url}{rss_path}", session)
-            if rss_raw and '<item>' in rss_raw:
-                cutoff = datetime.now() - timedelta(hours=2)
-                seen = set()
-                title_re = re.compile(r'<title><!\[CDATA\[(.*?)\]\]></title>|<title>(.*?)</title>', re.DOTALL)
-                link_re  = re.compile(r'<link>(.*?)</link>', re.DOTALL)
-                date_re2 = re.compile(r'<pubDate>(.*?)</pubDate>|<startDate>(.*?)</startDate>', re.DOTALL)
-                items = re.split(r'<item>', rss_raw)[1:]
-                for item in items:
-                    tm = title_re.search(item)
-                    lm = link_re.search(item)
-                    dm = date_re2.search(item)
-                    if not tm or not dm:
-                        continue
-                    title_text = clean_text(tm.group(1) or tm.group(2) or "")
-                    link_url = (lm.group(1) or "").strip() if lm else f"{base_url}/events/"
-                    date_str = (dm.group(1) or dm.group(2) or "").strip()
-                    try:
-                        from email.utils import parsedate_to_datetime
-                        event_date = parsedate_to_datetime(date_str).replace(tzinfo=None)
-                    except Exception:
-                        continue
-                    if not title_text or event_date < cutoff:
-                        continue
-                    key = f"{title_text.lower()}_{event_date.date()}"
-                    if key in seen:
-                        continue
-                    seen.add(key)
-                    events.append({
-                        "id": create_event_id(title_text, event_date.isoformat(), source_name),
-                        "title": title_text,
-                        "date": event_date.isoformat(),
-                        "location": "Chapel Hill, NC",
-                        "description": "",
-                        "source": source_name,
-                        "url": link_url,
-                        "latitude": 35.9132,
-                        "longitude": -79.0558,
-                    })
-                if events:
-                    log_info(f"  ✓ Found {len(events)} events via RSS")
-                    return events
-        # HTML fallback
-        html = await fetch_url(f"{base_url}/events/", session)
-        if not html:
-            return events
-        soup = BeautifulSoup(html, 'html.parser')
-        # Try JSON-LD first
-        cutoff = datetime.now() - timedelta(hours=2)
-        seen = set()
-        for script in soup.find_all('script', type='application/ld+json'):
-            try:
-                data = json.loads(script.string or '')
-                items = data if isinstance(data, list) else [data]
-                for item in items:
-                    if 'Event' not in item.get('@type', ''):
-                        continue
-                    title_text = clean_text(item.get('name', ''))
-                    start_date = item.get('startDate', '')
-                    if not title_text or not start_date:
-                        continue
-                    try:
-                        dt_clean = re.sub(r'[+-]\d{2}:\d{2}$', '', start_date)
-                        event_date = datetime.strptime(dt_clean[:16], '%Y-%m-%dT%H:%M')
-                    except Exception:
-                        continue
-                    if event_date < cutoff:
-                        continue
-                    key = f"{title_text.lower()}_{event_date.date()}"
-                    if key in seen:
-                        continue
-                    seen.add(key)
-                    events.append({
-                        "id": create_event_id(title_text, event_date.isoformat(), source_name),
-                        "title": title_text,
-                        "date": event_date.isoformat(),
-                        "location": "Chapel Hill, NC",
-                        "description": clean_text(item.get('description', ''))[:200],
-                        "source": source_name,
-                        "url": item.get('url', f"{base_url}/events/"),
-                        "latitude": 35.9132,
-                        "longitude": -79.0558,
-                    })
-            except Exception:
-                continue
-        if not events:
-            events = _parse_tribe_events(soup, source_name, f"{base_url}/events/", "Chapel Hill, NC", 35.9132, -79.0558, base_url)
-        log_info(f"  ✓ Found {len(events)} events")
-    except Exception as e:
-        log_error(f"  ✗ Chapelboro error: {e}")
-    return events
-
-
 def _parse_dpac_list(html: str, seen: set) -> List[Dict]:
     """DPAC's event cards: one entry per show, dated its first (or next) performance day."""
     events = []
@@ -2190,7 +2081,6 @@ async def main():
         ("Visit Raleigh",           scrape_visit_raleigh),
         ("Indy Week",               scrape_indy_week),
         ("Visit Durham",            scrape_visit_durham),
-        ("Chapelboro",              scrape_chapelboro),
         ("DPAC",                    scrape_dpac),
         ("NC Museum of Art",        scrape_nc_museum_of_art),
         ("Cat's Cradle",            scrape_cats_cradle),
