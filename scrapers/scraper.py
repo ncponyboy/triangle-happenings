@@ -122,6 +122,9 @@ def deduplicate_events(events: List[Dict]) -> List[Dict]:
     return unique_events
 
 
+FETCH_ERRORS: Dict[str, str] = {}   # url -> why its last fetch failed
+
+
 async def fetch_url(url: str, session: aiohttp.ClientSession, extra_headers: dict = None) -> Optional[str]:
     headers = {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
@@ -137,9 +140,11 @@ async def fetch_url(url: str, session: aiohttp.ClientSession, extra_headers: dic
                 text = await response.text()
                 await response.release()
                 return text
+            FETCH_ERRORS[url] = f"status {response.status}"
             log_warn(f"Got status {response.status} for {url}")
             await response.release()
         except Exception as e:
+            FETCH_ERRORS[url] = f"{type(e).__name__} {e}".strip()
             if attempt == 1:
                 log_error(f"Error fetching {url}: {e}")
             else:
@@ -968,9 +973,15 @@ async def _scrape_campus_calendar(session: aiohttp.ClientSession, source_name: s
         for page in range(1, 9):
             if page > 1:
                 await asyncio.sleep(1)   # their robots.txt Crawl-delay
-            raw = await fetch_url(f"{base_url}/api/2/events?days=120&pp=100&distinct=true&page={page}",
-                                  session, HONEST_HEADERS)
+            url = f"{base_url}/api/2/events?days=120&pp=100&distinct=true&page={page}"
+            for wait in (0, 10, 30):   # ride out brief outages, but take a refusal as final
+                await asyncio.sleep(wait)
+                raw = await fetch_url(url, session, HONEST_HEADERS)
+                if raw or FETCH_ERRORS.get(url) in ("status 401", "status 403"):
+                    break
             if not raw:
+                # "::warning::" shows the reason on the GitHub run's summary page
+                print(f"::warning::{source_name} page {page} failed: {FETCH_ERRORS.get(url, 'empty reply')}", flush=True)
                 break
             data = json.loads(raw)
             for item in (x["event"] for x in data.get("events", [])):
