@@ -1,17 +1,6 @@
 {
   "events": [
     {
-      "id": "2ae9bcb38a36",
-      "title": "Dune: Part Three",
-      "date": "2026-12-31T14:00:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/47920/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
       "id": "f6b2e288b745",
       "title": "The Jug Drop: Nine Years Eve",
       "date": "2026-12-31T16:00:00",
@@ -23,6 +12,17 @@
       "longitude": -78.9018252
     },
     {
+      "id": "e318da08ac49",
+      "title": "New Year's Eve Dinner before the Ball Drop",
+      "date": "2026-12-31T16:00:00",
+      "location": "Flying Bull Restaurant and Brewery, 300 Morris Street, Durham",
+      "description": "New Year's Eve party plans? Eat first. Begin with a \"Champagne Problems\" toast, then enjoy your choice of three courses of Bullvarian steak and seafood",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/new-years-eve-dinner-before-the-ball-drop/",
+      "latitude": 35.9998354,
+      "longitude": -78.9032685
+    },
+    {
       "id": "adffa5bff8af",
       "title": "New Year\u2019s Eve Omakase",
       "date": "2026-12-31T17:00:00",
@@ -32,6 +32,17 @@
       "url": "https://www.discoverdurham.com/events/new-years-eve-omakase/",
       "latitude": 35.9970933,
       "longitude": -78.8992279
+    },
+    {
+      "id": "d75308b6cde9",
+      "title": "New Year\u2019s Eve Dinner at Washington Duke Inn & Golf Club",
+      "date": "2026-12-31T17:00:00",
+      "location": "Washington Duke Inn & Golf Club, 3001 Cameron Blvd, Durham",
+      "description": "Bid farewell to 2026 in style at the AAA Four Diamond Fairview Dining Room, where Area Executive Chef Troy Stauffer's four-course menu brings elegance and",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/new-years-eve-dinner-at-washington-duke-inn-golf-club/",
+      "latitude": 35.9928719,
+      "longitude": -78.946721
     },
     {
       "id": "3e1433d0a981",
@@ -56,6 +67,28 @@
       "longitude": -78.9003312
     },
     {
+      "id": "f09307643c11",
+      "title": "FestiBull of Lights",
+      "date": "2026-12-31T17:30:00",
+      "location": "Durham Bulls Athletic Park, 409 Blackwell St, Durham",
+      "description": "FestiBull of Lights transforms the Durham Bulls Athletic Park into a dazzling winter wonderland! Stroll through thousands of twinkling lights synchronized to",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/festibull-of-lights/",
+      "latitude": 35.9915488,
+      "longitude": -78.9044238
+    },
+    {
+      "id": "9573c6d21fa1",
+      "title": "First Night Friday",
+      "date": "2026-12-31T18:00:00",
+      "location": "City Plaza, Raleigh",
+      "description": "",
+      "source": "Indy Week",
+      "url": "https://www.artsplosure.org/events#tickets",
+      "latitude": 35.7796,
+      "longitude": -78.6382
+    },
+    {
       "id": "95888753ebc4",
       "title": "Thursdays at the Nasher",
       "date": "2026-12-31T18:00:00",
@@ -76,6 +109,28 @@
       "url": "https://www.discoverdurham.com/events/new-years-eve-pony-run-%EF%B8%8F/",
       "latitude": 35.9895936,
       "longitude": -78.8952565
+    },
+    {
+      "id": "d4f93e7aa040",
+      "title": "Latinos & Latinas Run Club",
+      "date": "2026-12-31T18:30:00",
+      "location": "Glass Jug Downtown, 545 Foster Street, Suite 10, Durham",
+      "description": "Come connect over a run! Hosted by Latinos Run and Latinas Run of Raleigh & Durham, all paces and people are welcome weekly starting at 6:30pm. Follow a",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/latinos-latinas-run-club-3/",
+      "latitude": 36.0014902,
+      "longitude": -78.9018252
+    },
+    {
+      "id": "c2b5c395e882",
+      "title": "Glow NYE 90-Minute Dance Fitness Party",
+      "date": "2026-12-31T18:30:00",
+      "location": "The 360 Approach, 404 Hunt St. Suite 135, Durham",
+      "description": "Join on New Year\u2019s Eve at 6:30 PM for a special 90-minute \"Glow\" dance fitness celebration designed to help you close out the year with joy and intention.",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/glow-nye-90-minute-dance-fitness-party/",
+      "latitude": 36.0003105,
+      "longitude": -78.9028939
     },
     {
       "id": "d0ec77a3ffce",
@@ -122,6 +177,17 @@
       "longitude": -78.6397472
     },
     {
+      "id": "43ddc6231718",
+      "title": "Soft Opening at Madeleine",
+      "date": "2026-12-31T19:00:00",
+      "location": "Madeleine, 421 N. Harrington St., Ste. 110, Raleigh",
+      "description": "Dear Raleigh It is with eagerness and earnest feelings I would like to personally invite each of you to the opening of our newest space built for you and the most important day in our history in Ralei",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/soft-opening-at-madeleine/113744/",
+      "latitude": 35.7866226,
+      "longitude": -78.6448738
+    },
+    {
       "id": "fdcbfd91d9cb",
       "title": "New Year\u2019s Eve Extravaganza at Ponysaurus Brewing Co. \ud83e\udea9\ud83c\udf89",
       "date": "2026-12-31T19:00:00",
@@ -140,6 +206,39 @@
       "description": "DJ Zay is taking over Sky Zone on New Year's Eve! Jump, dunk and dodge till 9, then go catch your countdown.$29, 7 to 9pm. Every attraction in the park is",
       "source": "Visit Durham",
       "url": "https://www.discoverdurham.com/events/new-year-party-with-dj-zay/",
+      "latitude": 36.0211686,
+      "longitude": -78.9131768
+    },
+    {
+      "id": "e389c7bf78a9",
+      "title": "Trivia: Hammered Trivia at Durham Beer Garden",
+      "date": "2026-12-31T19:00:00",
+      "location": "Durham Beer Garden, 812 N. Mangum St., Durham",
+      "description": "Why settle for one trivia night when you can have TWO? \ud83e\udde0\ud83c\udf7a Durham Beer Garden is bringing you Hammered Trivia twice a week with plenty of questions, cold beer,",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/trivia-hammered-trivia-at-durham-beer-garden/",
+      "latitude": 36.002013,
+      "longitude": -78.894902
+    },
+    {
+      "id": "8d5f4d88924b",
+      "title": "Tricycle Trivia",
+      "date": "2026-12-31T19:00:00",
+      "location": "Crank Arm Durham, 620 Fernway Ave, Durham",
+      "description": "Join in every Thursday night at Crank Arm DURHAM for a game that\u2019s more about glory than grit. Whether you\u2019re playing for the top prizes, the honor of the win,",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/tricycle-trivia/",
+      "latitude": 35.994,
+      "longitude": -78.8986
+    },
+    {
+      "id": "7bb905e81528",
+      "title": "New Year's Eve All Day Party: Countdowns Around the World",
+      "date": "2026-12-31T19:00:00",
+      "location": "Sky Zone Durham, 1720 Guess Rd, Suite 90, Durham",
+      "description": "It's always midnight somewhere! Sky Zone Durham is counting down with a new part of the world every hour from noon, so kids get their midnight moment and",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/new-years-eve-all-day-party-countdowns-around-the-world/",
       "latitude": 36.0211686,
       "longitude": -78.9131768
     },
@@ -175,6 +274,39 @@
       "url": "https://www.discoverdurham.com/events/new-years-sapphic-speakeasy/",
       "latitude": 35.9965255,
       "longitude": -78.9036678
+    },
+    {
+      "id": "7ee101cff450",
+      "title": "NYE Party",
+      "date": "2026-12-31T20:00:00",
+      "location": "Boxcar Bar + Arcade, 621 Foster St, Durham",
+      "description": "A fresh year deserves a proper send-off to the last one. Join Boxcar on December 31st from 8pm-2am for a fuss-free, fun-filled end to 2026: \ud83c\udfa7 DJ Drop spinning",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/nye-party/",
+      "latitude": 36.0032384,
+      "longitude": -78.9017232
+    },
+    {
+      "id": "12af7b63b6e0",
+      "title": "New Year's Eve at The Velvet Hippo",
+      "date": "2026-12-31T20:00:00",
+      "location": "The Velvet Hippo, 119 Orange Street, 3rd Floor, Durham",
+      "description": "It\u2019s almost that time! Join Velvet Hippo for their biggest party of the year on Thursday, December 31st. If you\u2019ve been in the past, you know the importance of",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/new-years-eve-at-the-velvet-hippo/",
+      "latitude": 35.9964307,
+      "longitude": -78.9004895
+    },
+    {
+      "id": "4300ab367f72",
+      "title": "New Year's Eve at Unscripted Durham",
+      "date": "2026-12-31T20:00:00",
+      "location": "Unscripted Hotel, 202 Corcoran St, Durham",
+      "description": "Get ready to ring in the new year in style at The Studio!Welcome to New Year's Eve at Unscripted! Get ready to ring in the 2027 in style at The Studio. Join us",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/new-years-eve-at-unscripted-durham/",
+      "latitude": 35.9964427,
+      "longitude": -78.9010638
     },
     {
       "id": "98b283ce1561",
@@ -243,6 +375,83 @@
       "longitude": -78.8956833
     },
     {
+      "id": "29b02d7c58c2",
+      "title": "New Year's Bull Drop",
+      "date": "2026-12-31T21:00:00",
+      "location": "The Rickhouse, 609 Foster St., Durham",
+      "description": "Be there when the BULL drops!Celebrate New Year\u2019s Eve with the Durham Parks Foundation. Join for an unforgettable night of music, dancing, food, and a",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/new-years-bull-drop/",
+      "latitude": 36.0027082,
+      "longitude": -78.9017097
+    },
+    {
+      "id": "819478ce3d1d",
+      "title": "QueerEoke (Karaoke)",
+      "date": "2026-12-31T21:00:00",
+      "location": "Club ERA, 305 S Dillard St, Durham",
+      "description": "SING FOR YOUR LIFE at the Club ERA's QueerEoke every Thursday in Durham's only basement bar and nightclub. Scan the QR Code on the TV screen ad yourself to the",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/queereoke-karaoke/",
+      "latitude": 35.9906486,
+      "longitude": -78.8966359
+    },
+    {
+      "id": "933d6aa99107",
+      "title": "New Year's Eve Party",
+      "date": "2026-12-31T21:00:00",
+      "location": "Primrose Bar & Lounge, 111 W Main Street, Durham",
+      "description": "Ring in 2027 at Primrose Bar & Lounge, a downtown Durham lounge hosting a New Year's Eve Party on Thursday, December 31, 2026. The celebration starts at",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/new-years-eve-party/",
+      "latitude": 35.995129,
+      "longitude": -78.9012738
+    },
+    {
+      "id": "e7cdb58febe1",
+      "title": "New Year's Eve at Top Golf",
+      "date": "2026-12-31T21:00:00",
+      "location": "Topgolf Durham, 4901 Topgolf Way, Durham",
+      "description": "New year. Same crew. Better plans. Swing into 2027 with 4 hours of Topgolf game play, a chef-curated buffet, a live DJ & more!SWING IN THE NEW YEAR at",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/new-years-eve-at-top-golf/",
+      "latitude": 35.879604,
+      "longitude": -78.8342888
+    },
+    {
+      "id": "23ea7d257e49",
+      "title": "New Year's Eve Block Party",
+      "date": "2026-12-31T21:30:00",
+      "location": "Saint Mars and Bar Virgile, 105 South Magnum Street, Durham",
+      "description": "Come celebrate with us for the 3rd year in a row! We will have lots of fun things planned to ring in 2027.We\u2019re bringing back the block party for the third",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/new-years-eve-block-party/",
+      "latitude": 35.9947144,
+      "longitude": -78.9007814
+    },
+    {
+      "id": "616653a56ade",
+      "title": "Proxy \u2014 the debut \u2014 NYE at Shadowbox",
+      "date": "2026-12-31T22:00:00",
+      "location": "Shadowbox Studio, 2200-D Dominion Street, Durham",
+      "description": "Proxy makes its debut on New Year's Eve at Shadowbox Studio, with long-form sets from Nile Ashton and mutait exploring Detroit-rooted electro, breaks and",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/proxy-the-debut-nye-at-shadowbox/",
+      "latitude": 36.020871,
+      "longitude": -78.8795915
+    },
+    {
+      "id": "1475c0cf5191",
+      "title": "New Year\u2019s Day Brunch",
+      "date": "2027-01-01T10:30:00",
+      "location": "The Durham, 315 E Chapel Hill St, Durham",
+      "description": "Welcome 2027 with Brunch at The Durham Ease into the new year with a cozy New Year\u2019s Day Brunch in the Coffee Bar. Join in on Friday, January 1, from 10:30 am",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/new-years-day-brunch/",
+      "latitude": 35.9970287,
+      "longitude": -78.901021
+    },
+    {
       "id": "76b9245a0a43",
       "title": "Pathology Grand Rounds",
       "date": "2027-01-01T12:00:00",
@@ -252,6 +461,28 @@
       "url": "https://calendar.duke.edu",
       "latitude": 35.994,
       "longitude": -78.8986
+    },
+    {
+      "id": "f6fb8d9186be",
+      "title": "Pints at the Playground",
+      "date": "2027-01-01T14:00:00",
+      "location": "Glass Jug, 545 Foster St, Ste 10, Durham",
+      "description": "Days off school can be crazy, so grab the family and a pint to go and head to Mt. Merrill for funsies for everyone. Thanks to the Bullpen social district you",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/pints-at-the-playground-2/",
+      "latitude": 36.0014902,
+      "longitude": -78.9018252
+    },
+    {
+      "id": "b9e3d7313537",
+      "title": "First Day Hike",
+      "date": "2027-01-01T14:00:00",
+      "location": "Eno River State Park - Fews Ford Access, 6131 Cole Mill Rd, Durham",
+      "description": "Beginning in 1971, the Eno River Association hosted this fun-filled afternoon at Eno River State Park offering two hike options: a short (1.5-2.5 miles) or",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/first-day-hike/",
+      "latitude": 36.0754938,
+      "longitude": -79.0064772
     },
     {
       "id": "0ead22f41aa3",
@@ -276,6 +507,50 @@
       "longitude": -78.636884
     },
     {
+      "id": "ccfc9914b6e6",
+      "title": "The Harry Show",
+      "date": "2027-01-01T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "Looking for a fun and different night out? No two Harry Shows are ever the same. Our host chats with the crowd, discovers unexpected stories, and uses your suggestions to inspire fast-paced games, big",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/the-harry-show/113728/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
+    },
+    {
+      "id": "d98c506a30f7",
+      "title": "The ComedyWorx Show",
+      "date": "2027-01-01T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "Competitive improvisational comedy! Two teams of players square off, creating scenes based on audience suggestions, and compete for points and your laughs! You are guaranteed a one-of-a-kind show! Wan",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/the-comedyworx-show/113724/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
+    },
+    {
+      "id": "5c436059e00f",
+      "title": "Daikaiju // Night!Night! // Memoria",
+      "date": "2027-01-01T19:00:00",
+      "location": "Neptunes Parlour, 14 W. Martin St., Raleigh",
+      "description": "Come see Daikaiju, Night!Night!, and Memoria live!",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/daikaiju-night!night!-memoria/113721/",
+      "latitude": 35.7771353,
+      "longitude": -78.6398083
+    },
+    {
+      "id": "fb9240f1370a",
+      "title": "Dark Dama",
+      "date": "2027-01-01T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "Dark Dama kicks off the New Year with a high-energy set of Latin rock hits from the \u201980s and \u201990s, celebrating the iconic sounds of bands like Rata Blanca. Featuring a DJ set by RL Music, the night br",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/dark-dama/113695/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
+    },
+    {
       "id": "5dea6338c4d0",
       "title": "Zero Proof January",
       "date": "2027-01-01T19:00:00",
@@ -296,6 +571,17 @@
       "url": "https://www.discoverdurham.com/events/kwanzaa-fest/",
       "latitude": 35.9978248,
       "longitude": -78.901466
+    },
+    {
+      "id": "a28dbbcc9f73",
+      "title": "Queer Goth Night!",
+      "date": "2027-01-01T22:00:00",
+      "location": "Club ERA, 305 S Dillard St, Durham",
+      "description": "Dark vibez and music for all your emotions!Join Club ERA every 1st Friday as the Goths takeover!Hosted by: Dj Arachne and a new guest DJ every month18+",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/queer-goth-night/",
+      "latitude": 35.9906486,
+      "longitude": -78.8966359
     },
     {
       "id": "31cb8975d79e",
@@ -329,6 +615,28 @@
       "url": "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-322/",
       "latitude": 35.9133,
       "longitude": -79.0521
+    },
+    {
+      "id": "a643807be691",
+      "title": "POETea",
+      "date": "2027-01-02T11:00:00",
+      "location": "Nomadas Coffee, 1103 S Roxboro St, Durham",
+      "description": "A collaboration between Nomadas Coffee and Chime In Open Mic, POETea is a monthly tea ceremony, poetry reading, and open mic. All are welcome to come and drink",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/poetea/",
+      "latitude": 35.9832447,
+      "longitude": -78.9025416
+    },
+    {
+      "id": "526aef68a166",
+      "title": "Drop-in Make Your Own Body Fragrance Saturdays",
+      "date": "2027-01-02T11:00:00",
+      "location": "Bright Black, 2020 Chapel Hill Rd #24, Durham",
+      "description": "Every Saturday from 11a-5p at Bright Black, design a signature body fragrance blended and bottled as a 10ml rollerball. Sessions are $45 per person and last",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/drop-in-make-your-own-body-fragrance-saturdays1/",
+      "latitude": 35.988826,
+      "longitude": -78.9278795
     },
     {
       "id": "2d7075b1aa93",
@@ -386,6 +694,50 @@
       "longitude": -78.636884
     },
     {
+      "id": "ee7af6cf4137",
+      "title": "Longform Night",
+      "date": "2027-01-02T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "Four separate teams take the stage and create something wonderful based off of one audience suggestion. Longform improv is a wonderfully silly way to let the comedic mind wander into dimensions that w",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/longform-night/113733/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
+    },
+    {
+      "id": "fdd5abbd2753",
+      "title": "The ComedyWorx Matinee",
+      "date": "2027-01-02T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "Competitive improvisational comedy! Two teams of players square off, creating scenes based on audience suggestions, and compete for points and your laughs! You are guaranteed a one-of-a-kind show! A s",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/the-comedyworx-matinee/113732/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
+    },
+    {
+      "id": "08b96e5d22bb",
+      "title": "GLITTER WINNERS 2026 | The Grand Finale",
+      "date": "2027-01-02T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "Ruby Liqueur hosts the grand finale of Glitter Hour, bringing together the monthly winners of 2026 for an exciting drag competition featuring a $1,000 grand prize and the title of Glitter Winner 2026.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/glitter-winners-2026-%7c-the-grand-finale/113697/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
+    },
+    {
+      "id": "215c70bf054e",
+      "title": "Weekly Yoga & Pilates",
+      "date": "2027-01-02T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "Metal Yoga and Mat Pilates offer two 45-minute fitness sessions set to a high-energy metal and alternative playlist. Participants can choose one class or both, with each session limited to 25 people f",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/weekly-yoga-%26-pilates/113696/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
+    },
+    {
       "id": "d1fe5b14e215",
       "title": "Downtown Durham Food Tour with Taste Carolina",
       "date": "2027-01-02T19:00:00",
@@ -395,6 +747,28 @@
       "url": "https://www.discoverdurham.com/events/downtown-durham-food-tour-with-taste-carolina1/",
       "latitude": 35.9961717,
       "longitude": -78.9021209
+    },
+    {
+      "id": "d38cf308f0dc",
+      "title": "Crank Arm Karaoke",
+      "date": "2027-01-02T19:00:00",
+      "location": "Crank Arm Brewing Company Durham, 620 Fernway Ave, Durham",
+      "description": "Sing your favorite songs! Free to attend. If your song is in the Karafun catalogue, then you'll be able to sing it! Scheduled every Saturday, 7-10pm so even",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/crank-arm-karaoke/",
+      "latitude": 35.9999917,
+      "longitude": -78.905025
+    },
+    {
+      "id": "14b7a54c9455",
+      "title": "Saturday Karaoke",
+      "date": "2027-01-02T19:00:00",
+      "location": "Crank Arm Brewing Company Durham, 620 Fernway Ave, Durham",
+      "description": "Karaoke every Saturday at 7 p.m. at Crank Arm Brewing in Durham, in the Beckon Building at 620 Fernway Ave. Grab a craft beer, cider or cocktail, sing your",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/saturday-karaoke/",
+      "latitude": 35.9999917,
+      "longitude": -78.905025
     },
     {
       "id": "6436ce2bf5a4",
@@ -430,9 +804,20 @@
       "longitude": -78.7228
     },
     {
-      "id": "230d266cc44b",
+      "id": "c4a91f98effd",
+      "title": "Girl Code: An all girl and femme queer dance party!",
+      "date": "2027-01-02T22:00:00",
+      "location": "Club ERA, 305 S Dillard St, Durham",
+      "description": "Calling all Girls, Femmes, and Dolls to the floor!Join Club ERA for an all girlie takeover every 1st Saturday of the month.All femme staff, Drag show with Drag",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/girl-code-an-all-girl-and-femme-queer-dance-party/",
+      "latitude": 35.9906486,
+      "longitude": -78.8966359
+    },
+    {
+      "id": "40646cb2193b",
       "title": "A THRILL OF HOPE -All Church Advent Program - 9:45am",
-      "date": "2027-01-03T09:45:00",
+      "date": "2027-01-03T10:00:00",
       "location": "Divinity School",
       "description": "Adults, youth, and children are invited join us to share in A Thrill of Hope! Advent begins in a weary world, fractured by division and despair. Yet across generations, humanity has clung to the hope ",
       "source": "Duke Events",
@@ -485,6 +870,17 @@
       "longitude": -79.0521
     },
     {
+      "id": "a02529d25d8c",
+      "title": "Artspace Open Studio (free)",
+      "date": "2027-01-03T13:30:00",
+      "location": "Artspace, 201 E Davie St, Raleigh, NC",
+      "description": "",
+      "source": "Artspace Raleigh",
+      "url": "https://www.eventbrite.com/e/artspace-open-studio-tickets-1115849950239?aff=oddtdtcreator",
+      "latitude": 35.7773,
+      "longitude": -78.6358
+    },
+    {
       "id": "95f433e53f19",
       "title": "The Longest Night: A Winter\u2019s Tale",
       "date": "2027-01-03T15:00:00",
@@ -496,6 +892,17 @@
       "longitude": -79.0521
     },
     {
+      "id": "05ff5afa585c",
+      "title": "Trivia: Hammered Trivia at Durham Beer Garden",
+      "date": "2027-01-03T16:00:00",
+      "location": "Durham Beer Garden, 812 N. Mangum St., Durham",
+      "description": "Why settle for one trivia night when you can have TWO? \ud83e\udde0\ud83c\udf7a Durham Beer Garden is bringing you Hammered Trivia twice a week with plenty of questions, cold beer,",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/trivia-hammered-trivia-at-durham-beer-garden-2/",
+      "latitude": 36.002013,
+      "longitude": -78.894902
+    },
+    {
       "id": "e8f6c68e9a18",
       "title": "Carolina Skies",
       "date": "2027-01-03T16:30:00",
@@ -505,6 +912,17 @@
       "url": "https://moreheadplanetarium.org/calendar/carolina-skies-559/",
       "latitude": 35.9133,
       "longitude": -79.0521
+    },
+    {
+      "id": "c7e945ab3a7d",
+      "title": "Phone Free Fun",
+      "date": "2027-01-03T19:00:00",
+      "location": "Glass Jug Downtown, 545 Foster Street, Suite 10, Durham",
+      "description": "Want to escape the screens? Need desperately to put your phone down but find it too challenging? Take this opportunity to bond with your friends while everyone",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/phone-free-fun-2/",
+      "latitude": 36.0014902,
+      "longitude": -78.9018252
     },
     {
       "id": "db0105fac1d3",
@@ -628,6 +1046,17 @@
       "longitude": -78.8997983
     },
     {
+      "id": "59470fcfb9d3",
+      "title": "Music Bingo Monday @ Hi-Wire Taproom",
+      "date": "2027-01-04T19:00:00",
+      "location": "Hi-Wire Brewing, 800 Taylor St. #9-150, Durham",
+      "description": "Music Bingo is hosted by Hammered Trivia, and it goes a little something like this: each round lasts about 20 minutes, the winner picks the next theme, and you",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/music-bingo-monday-hi-wire-taproom/",
+      "latitude": 35.9916802,
+      "longitude": -78.8904517
+    },
+    {
       "id": "823d028957c8",
       "title": "Museum Admission",
       "date": "2027-01-04T19:00:00",
@@ -637,6 +1066,17 @@
       "url": "https://marbleskidsmuseum.org/event/48875/",
       "latitude": 35.776,
       "longitude": -78.635
+    },
+    {
+      "id": "502195c14807",
+      "title": "Monday Moans",
+      "date": "2027-01-04T19:30:00",
+      "location": "West End Social, 601 W. Main St., Durham",
+      "description": "Monday Moans, presented by The Most Open, is a weekly variety open-mic experience. Both artists and patrons are encouraged to show up however they see fit.",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/monday-moans/",
+      "latitude": 35.9976093,
+      "longitude": -78.906369
     },
     {
       "id": "35c547fd23e0",
@@ -804,6 +1244,17 @@
       "longitude": -79.0521
     },
     {
+      "id": "a31fb4a890c6",
+      "title": "Craft & Draft",
+      "date": "2027-01-05T18:30:00",
+      "location": "Crank Arm Brewing, 20 Fernway Ave, Durham",
+      "description": "Cozy creative night for crafters of all kinds.",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/craft-draft/",
+      "latitude": 36.0001469,
+      "longitude": -78.9054884
+    },
+    {
       "id": "13bc603c58e1",
       "title": "Trivia in Apex",
       "date": "2027-01-05T19:00:00",
@@ -837,15 +1288,37 @@
       "longitude": -78.8464769
     },
     {
+      "id": "21250430fa40",
+      "title": "Open Decks: DJ Networking + Dancing",
+      "date": "2027-01-05T19:00:00",
+      "location": "Neptunes Parlour, 14 W. Martin St., Raleigh",
+      "description": "Come to the Open Decks: DJ Networking + Dancing event!",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/open-decks%3a-dj-networking-%2b-dancing/113723/",
+      "latitude": 35.7771353,
+      "longitude": -78.6398083
+    },
+    {
       "id": "4f7a16ee80a7",
-      "title": "Trivia Night",
+      "title": "Trivia Night @ DSSOLVR (FREE & Dog Friendly!)",
       "date": "2027-01-05T19:00:00",
       "location": "The Glass Jug Downtown, 545 Foster Street, Suite 10, Durham",
-      "description": "Test your knowledge against other Jug drinkers Tuesdays at Glass Jug Downtown for our FREE weekly trivia night. Bring a team of your smartest friends to win",
+      "description": "Every Tuesday at DSSOLVR, starting @ 7 pm. Free to play, no team limits, prizes for top 3 teams. $6 IPAs & $1 Jell-o Shots. Dog friendly! Join every",
       "source": "Visit Durham",
       "url": "https://www.discoverdurham.com/events/trivia-night/",
       "latitude": 36.0014902,
       "longitude": -78.9018252
+    },
+    {
+      "id": "45a70f690755",
+      "title": "D.E.B.S. presented by Two Beer Cinema Club",
+      "date": "2027-01-05T19:00:00",
+      "location": "Shadowbox Studio, 2200-D Dominion St., Durham",
+      "description": "Join for the first film in our January \"You Aughts to Know\" program \ud83c\udfac--Recruited by the U.S. government for their unique ability to lie, cheat, and fight, Amy,",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/debs-presented-by-two-beer-cinema-club/",
+      "latitude": 36.020871,
+      "longitude": -78.8795915
     },
     {
       "id": "7ed4ef7db53c",
@@ -879,6 +1352,17 @@
       "url": "https://www.nhl.com/hurricanes/schedule",
       "latitude": 35.8033,
       "longitude": -78.7228
+    },
+    {
+      "id": "3b7d2069077c",
+      "title": "BEERthoven: The Balourdet Quartet",
+      "date": "2027-01-05T19:30:00",
+      "location": "Atomic Clock Brewing Co., 501 Washington St # A, Durham",
+      "description": "Gather 'round, weary travelers! The Balourdet Quartet is serving up a fresh round of chamber music at Atomic Clock Brewing Co. with special guest clarinetist",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/beerthoven-the-balourdet-quartet-2/",
+      "latitude": 36.0028267,
+      "longitude": -78.9040771
     },
     {
       "id": "8d915b2f058d",
@@ -1156,6 +1640,17 @@
       "longitude": -78.8952565
     },
     {
+      "id": "2ed777a0c985",
+      "title": "Rigged Trivia at DFH",
+      "date": "2027-01-06T19:00:00",
+      "location": "Durham Food Hall, 530 Foster St Ste 1, Durham",
+      "description": "Join in every Wednesday at 7pm for Rigged Trivia at the Durham Food Hall! This general knowledge trivia features hidden-themed rounds, gift card prizes, and",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/rigged-trivia-at-dfh/",
+      "latitude": 36.0012244,
+      "longitude": -78.9013436
+    },
+    {
       "id": "c92b0393043e",
       "title": "Created Equal",
       "date": "2027-01-06T19:00:00",
@@ -1222,6 +1717,50 @@
       "longitude": -78.635
     },
     {
+      "id": "5175fa18c5cc",
+      "title": "Critical Care Grand Rounds",
+      "date": "2027-01-07T12:00:00",
+      "location": "None",
+      "description": "Critical Care Grand Rounds occurs via Zoom on Thursdays from 12 - 1 pm EST. | In support of improving patient care, the Duke University Health System Department of Clinical Education and Professional ",
+      "source": "Duke Events",
+      "url": "https://calendar.duke.edu",
+      "latitude": 35.994,
+      "longitude": -78.8986
+    },
+    {
+      "id": "d6273cafde1d",
+      "title": "Government Relations Information Session",
+      "date": "2027-01-07T12:00:00",
+      "location": "Online",
+      "description": "Government relations information session for 2026",
+      "source": "Duke Events",
+      "url": "https://calendar.duke.edu",
+      "latitude": 35.994,
+      "longitude": -78.8986
+    },
+    {
+      "id": "3253039889eb",
+      "title": "Infectious Diseases Case Conference",
+      "date": "2027-01-07T12:00:00",
+      "location": "Hanes House 160",
+      "description": "In this weekly clinical conference, fellows present cases from the inpatient consult services followed by a review of literature supporting key clinical questions raised in the case. This is a highly ",
+      "source": "Duke Events",
+      "url": "https://calendar.duke.edu",
+      "latitude": 35.994,
+      "longitude": -78.8986
+    },
+    {
+      "id": "2ef12e6da593",
+      "title": "Secrets of Great Salt Lake",
+      "date": "2027-01-07T12:15:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49323/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
       "id": "1b249d285736",
       "title": "Public Tour",
       "date": "2027-01-07T13:00:00",
@@ -1231,6 +1770,39 @@
       "url": "https://ncartmuseum.org/event/public-tour-3/2027-01-07/",
       "latitude": 35.8027,
       "longitude": -78.6893
+    },
+    {
+      "id": "5a12b32310f4",
+      "title": "Organ Demonstration",
+      "date": "2027-01-07T13:00:00",
+      "location": "Duke Chapel",
+      "description": "This organ demonstration is an opportunity to stop in to hear a Duke Chapel organ or B\u00f6sendorfer grand piano played in the informal atmosphere of an open rehearsal. These demonstrations are typically ",
+      "source": "Duke Events",
+      "url": "https://calendar.duke.edu",
+      "latitude": 35.994,
+      "longitude": -78.8986
+    },
+    {
+      "id": "dbe56d780ce0",
+      "title": "Weekday Carillon Recital",
+      "date": "2027-01-07T17:00:00",
+      "location": "None",
+      "description": "Each weekday at 5:00 p.m., a Duke Chapel carillonneur plays a fifteen-minute recital on the bells in the Duke Chapel tower. The recital begins with an opening excerpt of music, then a bell tolls five ",
+      "source": "Duke Events",
+      "url": "https://calendar.duke.edu",
+      "latitude": 35.994,
+      "longitude": -78.8986
+    },
+    {
+      "id": "dae68344f5cb",
+      "title": "Silent Book Club Every 1st & 3rd Thursday @ DSSOLVR",
+      "date": "2027-01-07T18:30:00",
+      "location": "DSSOLVR, 630 Rigsbee Ave, DURHAM",
+      "description": "Silent Book Club \u2013 Durham Join an evening of literary camaraderie at DSSOLVR\u2019s Durham taproom! Every 1st & 3rd Thursday Monthly, starting @ 6:30 pm, the",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/silent-book-club-every-1st-3rd-thursday-dssolvr/",
+      "latitude": 36.0018623,
+      "longitude": -78.8997983
     },
     {
       "id": "668d302beeed",
@@ -1264,6 +1836,28 @@
       "url": "https://www.visitraleigh.com/event/shindig-w-satanic-war-machine-glass-and-crooked-cult/113814/",
       "latitude": 35.777175,
       "longitude": -78.636884
+    },
+    {
+      "id": "bb09a4131377",
+      "title": "The Improv Jam",
+      "date": "2027-01-07T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "The Improv Jam invites audiences to become part of the show, offering a welcoming, supportive space for anyone to get on stage and try improv. Hosted by house teams, the event is perfect for newcomers",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/the-improv-jam/113739/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
+    },
+    {
+      "id": "4dfd9a3cf49b",
+      "title": "Longform House Teams",
+      "date": "2027-01-07T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "A showcase of ComedyWorx\u2019s own longform house teams with an occasional guest sprinkled in. Each team uses unique audience suggestions to inspire an improvised comedic journey.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/longform-house-teams/113734/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
     },
     {
       "id": "f1bb195e8525",
@@ -1354,6 +1948,17 @@
       "longitude": -78.8980574
     },
     {
+      "id": "3c8c4ffd0c1b",
+      "title": "Duke Arts Create: Felting Workshop",
+      "date": "2027-01-08T18:00:00",
+      "location": "The Arts Annex, 404 Gattis Street, Durham",
+      "description": "Create a colorful piece of handmade felt from dyed wool, using a Stone Age technique. You will first make a felt \u201cgeode,\u201d then cut that up to provide",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/duke-arts-create-felting-workshop/",
+      "latitude": 35.9997181,
+      "longitude": -78.918706
+    },
+    {
       "id": "2af9b018469d",
       "title": "Sisters Circle: Preparing for a New Season",
       "date": "2027-01-08T18:30:00",
@@ -1396,6 +2001,28 @@
       "url": "https://www.visitraleigh.com/event/ray-martin/113851/",
       "latitude": 35.7706294,
       "longitude": -78.8069823
+    },
+    {
+      "id": "a7e6e606004a",
+      "title": "Necromancy Goth Night w/ Modele, DJ Vampoison, & DJ Dr Martin",
+      "date": "2027-01-08T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "Necromancy Goth Night returns with special guests Modele, a Toronto post-punk duo blending deep baritone vocals, atmospheric guitars, driving rhythms, and gothic soundscapes. DJs Vampoison and Dr Mart",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/necromancy-goth-night-w-modele-dj-vampoison-%26-dj-dr-martin/113698/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
+    },
+    {
+      "id": "60f4cee2f8ce",
+      "title": "Butthole Surfers: The Hole Truth and Nothing Butt + Zoom Q&A with director Tom Stern",
+      "date": "2027-01-08T19:30:00",
+      "location": "Skin and Bones Theater, 118 W Parrish St, Durham",
+      "description": "Director Tom Stern started documenting the Butthole Surfers in 1986 at CBGB\u2019s as an NYU film student, and has been collaborating with the legendary Texas",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/butthole-surfers-the-hole-truth-and-nothing-butt-zoom-q-a-with-director-tom-stern/",
+      "latitude": 35.9961854,
+      "longitude": -78.9008665
     },
     {
       "id": "26c5d942a4c6",
@@ -1541,6 +2168,17 @@
       "longitude": -79.0521
     },
     {
+      "id": "7821c1c616a7",
+      "title": "Koo Koo",
+      "date": "2027-01-09T13:00:00",
+      "location": "Motorco Music Hall, 723 Rigsbee Ave., Durham",
+      "description": "Camp Spork is a new live show experience from Koo Koo! It features all the songs you know and love presented in an interactive story format. Welcoming you to",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/koo-koo/",
+      "latitude": 36.0035224,
+      "longitude": -78.9003041
+    },
+    {
       "id": "91d2e1fd9c69",
       "title": "Public Tour",
       "date": "2027-01-09T13:00:00",
@@ -1585,6 +2223,17 @@
       "longitude": -79.0521
     },
     {
+      "id": "2784b147f009",
+      "title": "Not Entirely Strauss *Kids edition",
+      "date": "2027-01-09T15:30:00",
+      "location": "Bay 7 at American Tobacco, 324 Blackwell St #700, Durham",
+      "description": "Just for kids & their families! Vienna comes to Durham with a special kids edition of our New Years Concert, featuring works by Strauss, Bernstein, and",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/not-entirely-strauss-kids-edition/",
+      "latitude": 35.9934627,
+      "longitude": -78.9052607
+    },
+    {
       "id": "319f6578f7c9",
       "title": "Carolina Skies",
       "date": "2027-01-09T16:30:00",
@@ -1616,6 +2265,39 @@
       "url": "https://www.visitraleigh.com/event/martini-stained-glass-workshop-at-wine-%26-design-apex/113805/",
       "latitude": 35.7366695,
       "longitude": -78.86464950000001
+    },
+    {
+      "id": "755e994db232",
+      "title": "Off the Cuff",
+      "date": "2027-01-09T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St. Ste 121, Raleigh",
+      "description": "Off the Cuff is the ONLY improv game show! Three players are pitted head-to-head-to-head in a series of games and scenes stemming from prompts they\u2019ve never seen before in an attempt to win your adora",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/off-the-cuff/113741/",
+      "latitude": 35.7940937,
+      "longitude": -78.6882849
+    },
+    {
+      "id": "bf2dad76902f",
+      "title": "Capital City Culture Club",
+      "date": "2027-01-09T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Ste. 123, Raleigh",
+      "description": "A one-of-a-kind show that combines storytelling with improv. We invite local celebrities to tell true stories about their lives, careers, families, and so much more. Then our cast takes details from t",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/capital-city-culture-club/113740/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
+    },
+    {
+      "id": "c6cd9d73a30a",
+      "title": "Electronic Night: UNVEILING OF THE HUMANOID HORSE w/ GATERROR, MEOW2, HUMANOID HORSE LOVER, DRALETIKA, & SPUD",
+      "date": "2027-01-09T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "Chapel of Bones hosts a night of intense, boundary-pushing electronic music featuring Philly\u2019s Gaterror, HumanoidHorseLover\u2019s live unveiling of The Lurid Humanoid Horse, MEOW2 debuting new material, D",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/electronic-night%3a-unveiling-of-the-humanoid-horse-w-gaterror-meow2-humanoid-horse-lover-draletika-%26-spud/113699/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
     },
     {
       "id": "3115008f419c",
@@ -1706,6 +2388,17 @@
       "longitude": -78.6893
     },
     {
+      "id": "d34c5c33c3da",
+      "title": "Tongue & Groove Open Mic (free)",
+      "date": "2027-01-10T13:00:00",
+      "location": "Artspace, 201 E Davie St, Raleigh, NC",
+      "description": "",
+      "source": "Artspace Raleigh",
+      "url": "https://annaweaver.net/tongue-groove-open-mic/",
+      "latitude": 35.7773,
+      "longitude": -78.6358
+    },
+    {
       "id": "1c3f04006e10",
       "title": "Mars: The Ultimate Voyage",
       "date": "2027-01-10T13:30:00",
@@ -1715,6 +2408,17 @@
       "url": "https://moreheadplanetarium.org/calendar/mars-the-ultimate-voyage-232/",
       "latitude": 35.9133,
       "longitude": -79.0521
+    },
+    {
+      "id": "21522540d3ec",
+      "title": "Artspace Open Studio (free)",
+      "date": "2027-01-10T13:30:00",
+      "location": "Artspace, 201 E Davie St, Raleigh, NC",
+      "description": "",
+      "source": "Artspace Raleigh",
+      "url": "https://www.eventbrite.com/e/artspace-open-studio-tickets-1115849950239?aff=oddtdtcreator",
+      "latitude": 35.7773,
+      "longitude": -78.6358
     },
     {
       "id": "cdd22df50ddc",
@@ -1794,6 +2498,39 @@
       "longitude": -78.8283432
     },
     {
+      "id": "4ff662b0af3f",
+      "title": "Serving Brunch: Animated Drag & Burlesque Show",
+      "date": "2027-01-10T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "Brunch returns with an animated twist, as a lineup of performers takes the stage dressed as some of your favorite characters. Hosted by Boom-Boom Bathory, the show features an eclectic cast of drag an",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/serving-brunch%3a-animated-drag-%26-burlesque-show/113701/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
+    },
+    {
+      "id": "674b3e318c8b",
+      "title": "Metal Yoga: Nu Year Nu Metal",
+      "date": "2027-01-10T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "Ring in the New Year with Metal Yoga\u2019s annual Nu Metal class, featuring a high-energy soundtrack inspired by the genre\u2019s biggest hits. This all-levels session offers plenty of options for every experi",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/metal-yoga%3a-nu-year-nu-metal/113700/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
+    },
+    {
+      "id": "b9e47451df0f",
+      "title": "Pacifica Quartet",
+      "date": "2027-01-10T19:00:00",
+      "location": "Baldwin Auditorium, 1336 Campus Dr, Durham",
+      "description": "Praised for their \u201cunmistakable and apt ferocity\u201d (Chicago Tribune), the Pacifica Quartet carved out a reputation as a champion of contemporary American music",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/pacifica-quartet/",
+      "latitude": 36.0090569,
+      "longitude": -78.9146542
+    },
+    {
       "id": "30c95dc1facf",
       "title": "Damn That Television: A Tribute to Stop Making Sense",
       "date": "2027-01-10T20:00:00",
@@ -1803,6 +2540,28 @@
       "url": "https://catscradle.com/event/damn-that-television-a-tribute-to-stop-making-sense/cats-cradle-back-room/carrboro-north-carolina/",
       "latitude": 35.9094,
       "longitude": -79.0758
+    },
+    {
+      "id": "837333e26dcb",
+      "title": "Class: Vision Board with the CEO",
+      "date": "2027-01-11T18:00:00",
+      "location": "Artspace, 201 E Davie St, Raleigh, NC",
+      "description": "",
+      "source": "Artspace Raleigh",
+      "url": "https://artspace.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F70276",
+      "latitude": 35.7773,
+      "longitude": -78.6358
+    },
+    {
+      "id": "18ba1a3970fe",
+      "title": "Silent Book Club",
+      "date": "2027-01-12T18:00:00",
+      "location": "Letters Community Bookshop, 116 W Main St, Durham",
+      "description": "Silent Book Club at Letters usually meets the second Tuesday and fourth Thursday of the month at 6p.Bring a book of your choice to read, or find one at the",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/silent-book-club-2/",
+      "latitude": 35.9954774,
+      "longitude": -78.9010599
     },
     {
       "id": "6d930487e306",
@@ -1816,6 +2575,28 @@
       "longitude": -78.64735680000001
     },
     {
+      "id": "f145de5e29f7",
+      "title": "Lars and the Real Girl presented by Two Beer Cinema Club",
+      "date": "2027-01-12T19:00:00",
+      "location": "Shadowbox Studio, 2200-D Dominion St., Durham",
+      "description": "Join for the second film in our January \"You Aughts to Know\" program \ud83c\udfac--Extremely shy Lars finds it impossible to make friends or socialize. His brother and",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/lars-and-the-real-girl-presented-by-two-beer-cinema-club/",
+      "latitude": 36.020871,
+      "longitude": -78.8795915
+    },
+    {
+      "id": "98f8b44095c1",
+      "title": "Duke Arts Create: Contact Improvisation Workshop",
+      "date": "2027-01-13T18:00:00",
+      "location": "The Ark Dance Studio, 14 Epworth Dorm Lane, Durham",
+      "description": "In this workshop, you will practice foundational skills of Contact Improvisation, a dance form that engages with the natural laws of gravity, momentum, and",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/duke-arts-create-contact-improvisation-workshop/",
+      "latitude": 36.0071536,
+      "longitude": -78.913533
+    },
+    {
       "id": "c9d0d28b50b2",
       "title": "Haunt3d w/ jelly diver, murphy",
       "date": "2027-01-13T19:00:00",
@@ -1827,6 +2608,17 @@
       "longitude": -78.636884
     },
     {
+      "id": "8d6c134a1139",
+      "title": "Dot Dot Curve / Lil Reign Drop / Samii Sykes / NunAfterHours / 2DeadCrew",
+      "date": "2027-01-13T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "MySpace nostalgia meets the next generation of underground alternative music as Dot Dot Curve takes over Chapel of Bones with Lil Reign Drop, Samii Sykes, Nunafterhours, and 2DeadCrew. Scene-era energ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/dot-dot-curve-lil-reign-drop-samii-sykes-nunafterhours-2deadcrew/113702/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
+    },
+    {
       "id": "5f31d8f7913a",
       "title": "Adam del Monte - Echoes of Andalusia",
       "date": "2027-01-13T19:30:00",
@@ -1836,6 +2628,17 @@
       "url": "https://www.discoverdurham.com/events/adam-del-monte-echoes-of-andalusia/",
       "latitude": 35.9955098,
       "longitude": -78.8985674
+    },
+    {
+      "id": "6b4ebff87fec",
+      "title": "A/V Geeks presents: When Film Talks About Itself",
+      "date": "2027-01-13T19:30:00",
+      "location": "Skin and Bones Theater, 118 W Parrish St, Durham",
+      "description": "Join Raleigh's legendary film archivists A/V Geeks for a night where 16mm films talk about how great film is and how you can make your own films. Expect the",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/a-v-geeks-presents-when-film-talks-about-itself/",
+      "latitude": 35.9961854,
+      "longitude": -78.9008665
     },
     {
       "id": "53c047931828",
@@ -1902,6 +2705,39 @@
       "url": "https://www.visitraleigh.com/event/blacklight-pottery-painting-with-cozy-panda/113786/",
       "latitude": 35.8664682,
       "longitude": -78.5862745
+    },
+    {
+      "id": "523039bf880c",
+      "title": "Birds of North America",
+      "date": "2027-01-14T19:00:00",
+      "location": "Mettlesome Theater, 800 Taylor St., Suite 9-156, Durham",
+      "description": "Watching the sky is easy. Seeing each other takes a decade. Over the course of ten years, father and daughter John and Caitlyn spend their autumns scanning the",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/birds-of-north-america/",
+      "latitude": 35.9915856,
+      "longitude": -78.8900607
+    },
+    {
+      "id": "07aa3d8ce455",
+      "title": "Freedy Johnston",
+      "date": "2027-01-14T19:30:00",
+      "location": "The Pinhook, 117 West Main Street, Durham",
+      "description": "Freedy Johnston brings literate, melody-driven songwriting to the stage, blending folk-rock and pop with country and alternative-rock touches. His sharply",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/freedy-johnston/",
+      "latitude": 35.9952546,
+      "longitude": -78.9014949
+    },
+    {
+      "id": "cf45e44aa2f4",
+      "title": "An Evening with Sutton Foster | with special guest Megan McGinnis",
+      "date": "2027-01-14T19:30:00",
+      "location": "Page Auditorium, 402 Chapel Dr, Durham",
+      "description": "Tony Award\u2013winning star Sutton Foster comes to Duke with special guest Megan McGinnis for a concert celebrating the music and stories of Broadway. Foster,",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/an-evening-with-sutton-foster-with-special-guest-megan-mcginnis/",
+      "latitude": 36.0007281,
+      "longitude": -78.9396256
     },
     {
       "id": "1528cc261d3c",
@@ -2102,6 +2938,17 @@
       "longitude": -79.0521
     },
     {
+      "id": "30047293c94c",
+      "title": "Girl Scout Cookie & Beer Pairing",
+      "date": "2027-01-16T11:00:00",
+      "location": "The Glass Jug RTP, 5410 NC-55, Suite V, Durham",
+      "description": "Come out and see what delicious one-of-a-kind pairings they make with the famous delicious Girl Scout cookies and tasty Glass Jug beers. The exact cookie and",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/girl-scout-cookie-beer-pairing-2/",
+      "latitude": 35.8901639,
+      "longitude": -78.8981917
+    },
+    {
       "id": "51a937f985de",
       "title": "Earthquakes, Volcanoes, and Tsunamis",
       "date": "2027-01-16T12:00:00",
@@ -2212,6 +3059,17 @@
       "longitude": -78.6383319
     },
     {
+      "id": "7d67d75b9d3d",
+      "title": "Trh\u00e4 / Saidan / Cloak / Barbelith",
+      "date": "2027-01-16T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "Trh\u00e4 and Barbelith share the stage at Chapel of Bones in Raleigh following their 2025 atmospheric black metal split. Nashville\u2019s Saidan brings horror-driven black metal, Atlanta\u2019s Cloak brings gothic ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/trh%c3%a4-saidan-cloak-barbelith/113703/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
+    },
+    {
       "id": "48930d37b82e",
       "title": "Film Trivia",
       "date": "2027-01-16T19:00:00",
@@ -2267,6 +3125,17 @@
       "longitude": -78.6893
     },
     {
+      "id": "51080c19a29a",
+      "title": "Sip + Stitch Artist Meet Up (free)",
+      "date": "2027-01-17T11:00:00",
+      "location": "Artspace, 201 E Davie St, Raleigh, NC",
+      "description": "",
+      "source": "Artspace Raleigh",
+      "url": "https://www.eventbrite.com/e/sip-stitch-tickets-449712761977?aff=oddtdtcreator",
+      "latitude": 35.7773,
+      "longitude": -78.6358
+    },
+    {
       "id": "1ada9833ce67",
       "title": "Dungeons & Drafts",
       "date": "2027-01-17T12:00:00",
@@ -2298,6 +3167,17 @@
       "url": "https://moreheadplanetarium.org/calendar/mars-the-ultimate-voyage-233/",
       "latitude": 35.9133,
       "longitude": -79.0521
+    },
+    {
+      "id": "0696c00b024b",
+      "title": "Artspace Open Studio (free)",
+      "date": "2027-01-17T13:30:00",
+      "location": "Artspace, 201 E Davie St, Raleigh, NC",
+      "description": "",
+      "source": "Artspace Raleigh",
+      "url": "https://www.eventbrite.com/e/artspace-open-studio-tickets-1115849950239?aff=oddtdtcreator",
+      "latitude": 35.7773,
+      "longitude": -78.6358
     },
     {
       "id": "cb501b8cc78e",
@@ -2432,6 +3312,28 @@
       "longitude": -78.9014949
     },
     {
+      "id": "684ecdd4ff0d",
+      "title": "Teacher Workday Art Camp",
+      "date": "2027-01-19T09:00:00",
+      "location": "Artspace, 201 E Davie St, Raleigh, NC",
+      "description": "",
+      "source": "Artspace Raleigh",
+      "url": "https://artspace.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F68703",
+      "latitude": 35.7773,
+      "longitude": -78.6358
+    },
+    {
+      "id": "600a50cdbb35",
+      "title": "MAGNET: \"Body\"",
+      "date": "2027-01-19T19:00:00",
+      "location": "American Tobacco Campus Bay 7, 324 Blackwell St #700, Durham, NC 27701, Durham",
+      "description": "MAGNET is a malleable platform for experimental performance, installation, and time-based art in Durham, North Carolina, shaped by the work it presents and the",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/magnet-body/",
+      "latitude": 35.9934627,
+      "longitude": -78.9052607
+    },
+    {
       "id": "02b7055e5ed0",
       "title": "THE CALIFORNIA HONEYDROPS \u2013 WINTER 2027 TOUR",
       "date": "2027-01-19T20:00:00",
@@ -2496,6 +3398,39 @@
       "url": "https://raleighlittletheatre.org/shows/inside-out-and-backwards/",
       "latitude": 35.786,
       "longitude": -78.658
+    },
+    {
+      "id": "426aadb6737d",
+      "title": "Morbikon / Disenthralled / Aterra / Bathym",
+      "date": "2027-01-21T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "Morbikon brings its venomous blend of melodic black and death metal to Chapel of Bones. Featuring members of Municipal Waste and Finntroll, Morbikon channels the frostbitten melodies and ferocity of \u2019",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/morbikon-disenthralled-aterra-bathym/113704/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
+    },
+    {
+      "id": "41ce7a44971d",
+      "title": "Peter Antoniou",
+      "date": "2027-01-21T19:00:00",
+      "location": "Carolina Theatre - Fletcher, 309 West Morgan Street, Durham",
+      "description": "Peter Antoniou combines mind-reading moments with sharp comedy, storytelling and improvisational humor. His performances bring comedy and audience connection",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/peter-antoniou/",
+      "latitude": 35.9977171,
+      "longitude": -78.9029223
+    },
+    {
+      "id": "5fb9d84d43e7",
+      "title": "Charlotte Ballet II: \"Art Inspired by Art\"",
+      "date": "2027-01-21T19:30:00",
+      "location": "American Tobacco Campus Bay 7, 324 Blackwell St #700, Durham, NC 27701, Durham",
+      "description": "Charlotte Ballet II is an ensemble of eight young professional artists that perform repertoire for elementary, secondary and post-secondary students, as well",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/charlotte-ballet-ii-art-inspired-by-art/",
+      "latitude": 35.9934627,
+      "longitude": -78.9052607
     },
     {
       "id": "868026be24fd",
@@ -2586,6 +3521,17 @@
       "longitude": -78.6376
     },
     {
+      "id": "13d0ac0a88c5",
+      "title": "Winter Tea Gathering: Blend and Sip Together",
+      "date": "2027-01-23T11:00:00",
+      "location": "The Birch Center, 3326 Durham-Chapel Hill Blvd Building A, Suite 230 A, Durham",
+      "description": "Come in from the cold and spend a cozy morning with herbs. In this hands-on class, you'll blend a warming winter tea together with cardamom, cinnamon, ginger,",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/winter-tea-gathering-blend-and-sip-together/",
+      "latitude": 35.9723235,
+      "longitude": -78.9461545
+    },
+    {
       "id": "cfba74c348ce",
       "title": "Southern Seasonal: Winter Night Dinner Party",
       "date": "2027-01-23T18:00:00",
@@ -2617,6 +3563,17 @@
       "url": "https://www.visitraleigh.com/event/lie-heavy-w-the-temp-agency!-archaos/113822/",
       "latitude": 35.777175,
       "longitude": -78.636884
+    },
+    {
+      "id": "dcc330b5004a",
+      "title": "House of Heavy - NuMetal & Metalcore Night",
+      "date": "2027-01-23T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "House of Heavy brings a high-energy night of nu metal, metalcore, emo, and alternative metal anthems to Raleigh. Featuring a nonstop nostalgic soundtrack of legendary heavy acts and modern favorites, ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/house-of-heavy-numetal-%26-metalcore-night/113705/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
     },
     {
       "id": "a53a0dadeb6e",
@@ -2652,15 +3609,26 @@
       "longitude": -78.9014949
     },
     {
-      "id": "25638cea7417",
-      "title": "Deon Cole",
+      "id": "9d11d2301903",
+      "title": "A Taste of Ireland",
       "date": "2027-01-23T19:30:00",
-      "location": "DPAC, 123 Vivian St, Durham, NC",
-      "description": "",
-      "source": "DPAC",
-      "url": "https://www.dpacnc.com/events/detail/deon_cole2027",
-      "latitude": 35.9942,
-      "longitude": -78.903
+      "location": "Carolina Theatre - Fletcher, 309 West Morgan Street, Durham",
+      "description": "A Taste of Ireland brings together modern Irish dance, live singing, live musicians and storytelling in a celebration of Irish music and culture. The",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/a-taste-of-ireland/",
+      "latitude": 35.9977171,
+      "longitude": -78.9029223
+    },
+    {
+      "id": "84168030d8a5",
+      "title": "Deon Cole",
+      "date": "2027-01-23T20:00:00",
+      "location": "DPAC, 123 William V Bill Bell way, Durham",
+      "description": "Deon Cole is a comedian, writer, and actor, who can be seen in the title role of BET+\u2019s dark comedy series, AVERAGE JOE, from McG, which has garnered",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/deon-cole/",
+      "latitude": 35.9933667,
+      "longitude": -78.9023017
     },
     {
       "id": "061b7ea2475f",
@@ -2685,6 +3653,17 @@
       "longitude": -78.6376
     },
     {
+      "id": "3b0aea2d6b87",
+      "title": "Artspace Open Studio (free)",
+      "date": "2027-01-24T13:30:00",
+      "location": "Artspace, 201 E Davie St, Raleigh, NC",
+      "description": "",
+      "source": "Artspace Raleigh",
+      "url": "https://www.eventbrite.com/e/artspace-open-studio-tickets-1115849950239?aff=oddtdtcreator",
+      "latitude": 35.7773,
+      "longitude": -78.6358
+    },
+    {
       "id": "95820616c45b",
       "title": "SPAZI and The Low Tide Losers, Early Exit, Proton & The Hare Brothers Band",
       "date": "2027-01-24T19:00:00",
@@ -2705,6 +3684,50 @@
       "url": "https://www.discoverdurham.com/events/in-conversation-with-chris-fleming/",
       "latitude": 35.9977171,
       "longitude": -78.9029223
+    },
+    {
+      "id": "96758acd3db4",
+      "title": "Artspace x VAE Artist Critique (free)",
+      "date": "2027-01-25T18:00:00",
+      "location": "Artspace, 201 E Davie St, Raleigh, NC",
+      "description": "",
+      "source": "Artspace Raleigh",
+      "url": "https://artspacenc.org/events/critique-night-vae-spr27/",
+      "latitude": 35.7773,
+      "longitude": -78.6358
+    },
+    {
+      "id": "1fd355a2d0c0",
+      "title": "Our Common Home",
+      "date": "2027-01-25T19:00:00",
+      "location": "Our Common Home, Our Common Home",
+      "description": "Our Common Home is a large-scale interactive exhibition that fuses art and technology to inspire reflection on climate action. Audiences are invited to engage",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/our-common-home/",
+      "latitude": 35.994,
+      "longitude": -78.8986
+    },
+    {
+      "id": "30e71cdcc154",
+      "title": "Duke Arts Create: Belly Dancing Workshop",
+      "date": "2027-01-26T18:00:00",
+      "location": "The Rubenstein Arts Center, Room #124, 2020 Campus Drive, Durham",
+      "description": "An all-level workshop that focuses on choreography combining elements of belly dancing.",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/duke-arts-create-belly-dancing-workshop/",
+      "latitude": 36.0003136,
+      "longitude": -78.9294594
+    },
+    {
+      "id": "2b08d63236ba",
+      "title": "The Shipwreck Hunters",
+      "date": "2027-01-26T19:00:00",
+      "location": "Fullsteam Theater at ATC, Durham, 320 Blackwell St., Suite 100, Durham NC, 27701, Durham",
+      "description": "Photographer and ocean explorer Marley Parker on stories from those who find and study shipwrecks around the world. Doors open at 6:30pm and the talk starts at",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/the-shipwreck-hunters/",
+      "latitude": 35.993651,
+      "longitude": -78.904575
     },
     {
       "id": "d4a0996c7c84",
@@ -2771,6 +3794,17 @@
       "url": "https://www.visitraleigh.com/event/doc-meets-world/113793/",
       "latitude": 35.8030683,
       "longitude": -78.6455669
+    },
+    {
+      "id": "2b95489bbd8a",
+      "title": "Harry Potter and the Prisoner of Azkaban\u2122 in Concert",
+      "date": "2027-01-28T19:30:00",
+      "location": "DPAC, Durham Performing Arts Center, 123 William V Bill Bell Way, Durham",
+      "description": "Relive the magic of your favorite wizard in Harry Potter and the Prisoner of Azkaban\u2122 in Concert. Based on the third installment of the classic saga, the",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/harry-potter-and-the-prisoner-of-azkaban-in-concert/",
+      "latitude": 35.9933667,
+      "longitude": -78.9023017
     },
     {
       "id": "d2bc277dc737",
@@ -2861,6 +3895,17 @@
       "longitude": -78.6455669
     },
     {
+      "id": "bc5395c3d69d",
+      "title": "Emo Night Brooklyn: An Emo & Pop Punk Party",
+      "date": "2027-01-29T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "Emo Night Brooklyn brings a nostalgic celebration of emo and pop punk to Raleigh, featuring back-to-back anthems from the bands that defined a generation. With over 11 years of experience entertaining",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/emo-night-brooklyn%3a-an-emo-%26-pop-punk-party/113706/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
+    },
+    {
       "id": "98fba6b39eb5",
       "title": "TREES | Directed & Performed by Sam Green",
       "date": "2027-01-29T19:30:00",
@@ -2892,6 +3937,17 @@
       "url": "https://www.dpacnc.com/events/detail/harry_potter_in_concert2027",
       "latitude": 35.9942,
       "longitude": -78.903
+    },
+    {
+      "id": "ce144563c853",
+      "title": "The Rare & Vintage Beer Tasting",
+      "date": "2027-01-30T15:00:00",
+      "location": "Historic Durham Athletic Park, 500 West Corporation Street, Durham",
+      "description": "The Rare & Vintage Beer Tasting offers an intimate space to enjoy the rarest beers and engage with the brewers that make them. 3 hours, over 50 breweries",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/the-rare-vintage-beer-tasting/",
+      "latitude": 36.0022994,
+      "longitude": -78.9031621
     },
     {
       "id": "4680cefd853f",
@@ -2927,6 +3983,17 @@
       "longitude": -79.0758
     },
     {
+      "id": "471e06612809",
+      "title": "Artspace Open Studio (free)",
+      "date": "2027-01-31T13:30:00",
+      "location": "Artspace, 201 E Davie St, Raleigh, NC",
+      "description": "",
+      "source": "Artspace Raleigh",
+      "url": "https://www.eventbrite.com/e/artspace-open-studio-tickets-1115849950239?aff=oddtdtcreator",
+      "latitude": 35.7773,
+      "longitude": -78.6358
+    },
+    {
       "id": "405a1f127a1b",
       "title": "Jay Leno",
       "date": "2027-01-31T19:00:00",
@@ -2936,6 +4003,28 @@
       "url": "https://www.discoverdurham.com/events/jay-leno/",
       "latitude": 35.9933667,
       "longitude": -78.9023017
+    },
+    {
+      "id": "35937bb1b4cf",
+      "title": "Escher Quartet with pianist, David Fung",
+      "date": "2027-01-31T19:00:00",
+      "location": "Baldwin Auditorium, 1336 Campus Dr, Durham",
+      "description": "\u201cIn short: it\u2019s not \u2018Mozart as usual.\u2019\u201d The renowned Escher Quartet joins pianist David Fung, fresh off an all-Mozart recording, for music by Mozart and",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/escher-quartet-with-pianist-david-fung/",
+      "latitude": 36.0090569,
+      "longitude": -78.9146542
+    },
+    {
+      "id": "275943467313",
+      "title": "Bedroom Division",
+      "date": "2027-01-31T20:00:00",
+      "location": "The Pinhook, 117 West Main Street, Durham",
+      "description": "Bedroom Division brings dreamy indie songwriting to the stage, drawing on reverb-heavy guitars, punchy drums and nostalgic synths alongside polished pop",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/bedroom-division/",
+      "latitude": 35.9952546,
+      "longitude": -78.9014949
     },
     {
       "id": "e5e9b26a5a6d",
@@ -3048,6 +4137,17 @@
       "longitude": -78.9023017
     },
     {
+      "id": "5a35e63ef298",
+      "title": "Johnnyswim",
+      "date": "2027-02-04T20:00:00",
+      "location": "Carolina Theatre - Fletcher, 309 West Morgan Street, Durham",
+      "description": "JOHNNYSWIM brings folk, rock, blues and pop together in soulful songs shaped by the close vocal interplay and candid songwriting of Abner Ramirez and Amanda",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/johnnyswim/",
+      "latitude": 35.9977171,
+      "longitude": -78.9029223
+    },
+    {
       "id": "85f38618b037",
       "title": "Snocaps",
       "date": "2027-02-04T20:00:00",
@@ -3057,6 +4157,39 @@
       "url": "https://catscradle.com/event/snocaps/cats-cradle-presents-at-107-brewer-lane/carrboro-north-carolina/",
       "latitude": 35.9094,
       "longitude": -79.0758
+    },
+    {
+      "id": "8c5d98e81002",
+      "title": "Candlelight: Tribute to Michael Jackson",
+      "date": "2027-02-04T20:30:00",
+      "location": "Durham Convention Center, 301 West Morgan Street, Durham",
+      "description": "Candlelight concerts bring the magic of a live, multi-sensory musical experience to awe-inspiring locations like never seen before in Durham",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/candlelight-tribute-to-michael-jackson/",
+      "latitude": 35.9975142,
+      "longitude": -78.9023468
+    },
+    {
+      "id": "dbc64bd41461",
+      "title": "The Harry Show",
+      "date": "2027-02-05T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "Looking for a fun and different night out? No two Harry Shows are ever the same. Our host chats with the crowd, discovers unexpected stories, and uses your suggestions to inspire fast-paced games, big",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/the-harry-show/113729/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
+    },
+    {
+      "id": "6129389892d9",
+      "title": "Total Maniac, Hagstorm, Doltz, Valleta",
+      "date": "2027-02-05T19:00:00",
+      "location": "Neptunes Parlour, 14 W. Martin St., Raleigh",
+      "description": "Come see Total Maniac, Hagstorm, Doltz, and Valleta live!",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/total-maniac-hagstorm-doltz-valleta/113722/",
+      "latitude": 35.7771353,
+      "longitude": -78.6398083
     },
     {
       "id": "8d2f247d8097",
@@ -3103,6 +4236,17 @@
       "longitude": -78.9052607
     },
     {
+      "id": "9d8a0514f1b9",
+      "title": "First Friday Latin Nights",
+      "date": "2027-02-05T20:00:00",
+      "location": "The Velvet Hippo, 119 Orange Street, 3rd Floor, Durham",
+      "description": "Head out to your favorite tropical escape in Downtown Durham for Latin Night every First Friday -- now starting at 8pm! Join in as DJ Synko heats up the dance",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/first-friday-latin-nights-2/",
+      "latitude": 35.9964307,
+      "longitude": -78.9004895
+    },
+    {
       "id": "af6e87889fcb",
       "title": "Penelope Road",
       "date": "2027-02-05T20:00:00",
@@ -3125,6 +4269,17 @@
       "longitude": -79.0758
     },
     {
+      "id": "39d2438f2958",
+      "title": "Be My B-Side Record Show",
+      "date": "2027-02-06T12:00:00",
+      "location": "The Glass Jug RTP, 5410 NC-55, Suite V, Durham",
+      "description": "Love collecting vinyl and drinking tasty beverages? Then grab your favorite Glass Jug beer and check out tons of vinyl to take home at our pop-up Valentines",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/be-my-b-side-record-show/",
+      "latitude": 35.8901639,
+      "longitude": -78.8981917
+    },
+    {
       "id": "d4083ff018db",
       "title": "27th Annual Bob Marley Bash",
       "date": "2027-02-06T20:00:00",
@@ -3134,6 +4289,28 @@
       "url": "https://catscradle.com/event/27th-annual-bob-marley-bash/cats-cradle/carrboro-north-carolina/",
       "latitude": 35.9094,
       "longitude": -79.0758
+    },
+    {
+      "id": "b58f370a1fe0",
+      "title": "National Geographic Live: Incredible Animal Athletes | Lucy Hawkes",
+      "date": "2027-02-07T14:00:00",
+      "location": "Reynolds Industries Theater, 125 Science Dr, Durham",
+      "description": "Every year, billions of animals migrate in search of food, water, or a mate. In Incredible Animal Athletes, ecologist and National Geographic Explorer Lucy",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/national-geographic-live-incredible-animal-athletes-lucy-hawkes/",
+      "latitude": 36.001617,
+      "longitude": -78.9424039
+    },
+    {
+      "id": "53d8c5cdf6f9",
+      "title": "Steven Rogers",
+      "date": "2027-02-07T19:00:00",
+      "location": "Raleigh Improv, 1224 Parkside Main St., Cary",
+      "description": "Steven Rogers delivers sharp observational humor through relatable mishaps, personal struggles, and heartfelt storytelling. His second stand-up special, Half of We, produced by Nate Bargatze and Brian",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/steven-rogers/113681/",
+      "latitude": 35.8490879,
+      "longitude": -78.8909509
     },
     {
       "id": "86dd4050f2b0",
@@ -3180,15 +4357,15 @@
       "longitude": -78.7228
     },
     {
-      "id": "0f812658a4f3",
+      "id": "72884ff2d21e",
       "title": "Twilight in Concert",
       "date": "2027-02-11T19:30:00",
-      "location": "DPAC, 123 Vivian St, Durham, NC",
-      "description": "",
-      "source": "DPAC",
-      "url": "https://www.dpacnc.com/events/detail/twilightinconcert2027",
-      "latitude": 35.9942,
-      "longitude": -78.903
+      "location": "DPAC, 123 William V Bill Bell way, Durham",
+      "description": "Step into the world of Twilight (2008) like never before with Twilight in Concert, a cinematic live-to-film event that brings the beloved saga to life through",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/twilight-in-concert/",
+      "latitude": 35.9933667,
+      "longitude": -78.9023017
     },
     {
       "id": "34f6beb5711f",
@@ -3233,6 +4410,17 @@
       "url": "https://catscradle.com/event/the-back-alley-back-at-home-tour-2027/cats-cradle-back-room/carrboro-north-carolina/",
       "latitude": 35.9094,
       "longitude": -79.0758
+    },
+    {
+      "id": "a360a020495e",
+      "title": "Kids Exchange Consignment Sale",
+      "date": "2027-02-12T19:00:00",
+      "location": "Jim Graham Building at North Carolina State Fairgrounds, 1025 Blue Ridge Road, Raleigh",
+      "description": "Shop for all your kids' needs at rock bottom prices at the Kids Exchange Consignment Sale, the largest children's consignment sale in North Carolina! Over a mile of clothing racks and 600 tables of ki",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/kids-exchange-consignment-sale/113691/",
+      "latitude": 35.7951997,
+      "longitude": -78.7069772
     },
     {
       "id": "b08a691dac2a",
@@ -3378,6 +4566,28 @@
       "longitude": -78.8504403
     },
     {
+      "id": "c66c7c0e8b36",
+      "title": "Galentine's Day Brunch",
+      "date": "2027-02-13T19:00:00",
+      "location": "The Brass Tap Raleigh, 16 N. West St., Raleigh",
+      "description": "Gather your favorite gals and kick off Valentine\u2019s weekend early at Galentine\u2019s Day Brunch at The Brass Tap Raleigh! Join us on Saturday, February 13, from 11 a.m. to 3 p.m. for an afternoon of great ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/galentines-day-brunch/113745/",
+      "latitude": 35.7811893,
+      "longitude": -78.6455896
+    },
+    {
+      "id": "dddb9c715935",
+      "title": "Knoll / Mo'ynoq / Nganga",
+      "date": "2027-02-13T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "KNOLL returns to Raleigh, joined by North Carolina's MOYNOQ and NGANGA for a night of extreme underground metal at Chapel of Bones. Spanning deathgrind, black metal, doom, and experimental noise, the ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/knoll-moynoq-nganga/113707/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
+    },
+    {
       "id": "da0504ec6228",
       "title": "Carolina Hurricanes vs. Buffalo",
       "date": "2027-02-13T19:00:00",
@@ -3422,6 +4632,17 @@
       "longitude": -78.6376
     },
     {
+      "id": "699c5d4dc14c",
+      "title": "The Lemonheads",
+      "date": "2027-02-13T20:30:00",
+      "location": "Motorco Music Hall, 723 Rigsbee Avenue, Durham",
+      "description": "The Lemonheads bring melodic alternative rock to the stage, combining punk rock\u2019s energetic simplicity with bright, melodic hooks. Evan Dando\u2019s broader musical",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/the-lemonheads/",
+      "latitude": 36.0035224,
+      "longitude": -78.9003041
+    },
+    {
       "id": "f0d1792c95a8",
       "title": "Taiki Nulight",
       "date": "2027-02-13T21:00:00",
@@ -3431,6 +4652,17 @@
       "url": "https://www.discoverdurham.com/events/taiki-nulight/",
       "latitude": 35.9906486,
       "longitude": -78.8966359
+    },
+    {
+      "id": "ab59c71b81de",
+      "title": "I Set My Friends on Fire / Callmepretty / Infinxty",
+      "date": "2027-02-14T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "I Set My Friends On Fire comes to Chapel of Bones, bringing their signature blend of experimental post-hardcore, electronic chaos, and MySpace-era scene nostalgia to Raleigh. Joined by CALLMEPRETTY an",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/i-set-my-friends-on-fire-callmepretty-infinxty/113708/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
     },
     {
       "id": "3e094f8e29cf",
@@ -3675,6 +4907,17 @@
       "longitude": -78.8469666
     },
     {
+      "id": "60f5056336fc",
+      "title": "Laya",
+      "date": "2027-02-20T20:00:00",
+      "location": "Motorco Music Hall, 723 Rigsbee Ave, Durham",
+      "description": "Get ready for an unforgettable night as Laya takes the stage at the iconic Motorco Music Hall in Durham, North Carolina! Known for her soulful voice and",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/laya/",
+      "latitude": 36.0035224,
+      "longitude": -78.9003041
+    },
+    {
       "id": "425645f2ce6d",
       "title": "Amelia Day",
       "date": "2027-02-20T20:00:00",
@@ -3695,6 +4938,17 @@
       "url": "https://lincolntheatre.com/event/jupiter-coyote-w-opaline/lincoln-theatre/raleigh-north-carolina/",
       "latitude": 35.774,
       "longitude": -78.6376
+    },
+    {
+      "id": "e4b5990f6b86",
+      "title": "ELY OAKS",
+      "date": "2027-02-20T21:00:00",
+      "location": "Durham Fruit Company, 305 S Dillard St, Durham",
+      "description": "Morning Choir presents Austrian-born, Berlin-based producer ELY OAKS for a night of melody-driven dance music and high-energy Euro house innovation.",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/ely-oaks/",
+      "latitude": 35.9906486,
+      "longitude": -78.8966359
     },
     {
       "id": "7fd24b2495c3",
@@ -3728,6 +4982,17 @@
       "url": "https://www.visitraleigh.com/event/ronobir%3a-no-sleep-til-raleigh-tour/113844/",
       "latitude": 35.8106412,
       "longitude": -78.6188405
+    },
+    {
+      "id": "afc4d17d7542",
+      "title": "Onslaught / Profanatica / Void",
+      "date": "2027-02-21T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "UK thrash metal legends Onslaught make their way to Chapel of Bones alongside American black metal pioneers Profanatica and thrash metal maniacs Void. Three generations of extreme metal.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/onslaught-profanatica-void/113709/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
     },
     {
       "id": "fcaaa62d3168",
@@ -3873,6 +5138,17 @@
       "longitude": -78.9003041
     },
     {
+      "id": "f40721f80b96",
+      "title": "Bluey's Big Play",
+      "date": "2027-02-26T19:00:00",
+      "location": "DPAC, Durham Performing Arts Center, 123 William V Bill Bell Way, Durham",
+      "description": "This is Bluey\u2019s Big Play, For Real Life. When Dad feels like a little bit of time out, Bluey and Bingo have other plans! Join them as they pull out all of the",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/blueys-big-play/",
+      "latitude": 35.9933667,
+      "longitude": -78.9023017
+    },
+    {
       "id": "df5285bcdd94",
       "title": "Jeremy Denk",
       "date": "2027-02-26T19:30:00",
@@ -3884,15 +5160,15 @@
       "longitude": -78.9146542
     },
     {
-      "id": "7a8a078f962a",
-      "title": "Bluey's Big Play",
-      "date": "2027-02-26T19:30:00",
-      "location": "DPAC, 123 Vivian St, Durham, NC",
-      "description": "",
-      "source": "DPAC",
-      "url": "https://www.dpacnc.com/events/detail/blueysbigplay2027",
-      "latitude": 35.9942,
-      "longitude": -78.903
+      "id": "b8f20949e32c",
+      "title": "Christian Kuria",
+      "date": "2027-02-26T20:00:00",
+      "location": "Motorco Music Hall, 723 Rigsbee Avenue, Durham",
+      "description": "Christian Kuria brings alternative R&B shaped by indie and alternative sounds, smooth vocals and passionate guitar work. The San Francisco Bay Area",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/christian-kuria/",
+      "latitude": 36.0035224,
+      "longitude": -78.9003041
     },
     {
       "id": "5aa45ce585d6",
@@ -4016,6 +5292,28 @@
       "longitude": -78.8464769
     },
     {
+      "id": "6a2712395f4f",
+      "title": "Beyond Creation / Decrepit Birth / Vulvodynia / Krosis / Celaris",
+      "date": "2027-03-02T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "Beyond Creation, Decrepit Birth, Vulvodynia, Krosis, and Celaris hit Chapel of Bones in Raleigh. Fretless bass, relentless blast beats, and some downright nasty breakdowns. Come early and catch the wh",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/beyond-creation-decrepit-birth-vulvodynia-krosis-celaris/113710/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
+    },
+    {
+      "id": "de2fc9dff5e2",
+      "title": "Tenebrae | A Prayer for Deliverance",
+      "date": "2027-03-02T19:30:00",
+      "location": "Duke Chapel, 401 Chapel Dr, Durham",
+      "description": "The award-winning British choir Tenebrae, directed by Nigel Short, is internationally renowned for performances of extraordinary clarity and emotional depth.",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/tenebrae-a-prayer-for-deliverance/",
+      "latitude": 36.00187349999999,
+      "longitude": -78.94024399999999
+    },
+    {
       "id": "717aca6a100a",
       "title": "Wild Pink",
       "date": "2027-03-02T20:00:00",
@@ -4027,15 +5325,15 @@
       "longitude": -79.0758
     },
     {
-      "id": "9a92b5d3851e",
+      "id": "f19a28bc6801",
       "title": "Jeff Dunham",
-      "date": "2027-03-03T19:30:00",
-      "location": "DPAC, 123 Vivian St, Durham, NC",
-      "description": "",
-      "source": "DPAC",
-      "url": "https://www.dpacnc.com/events/detail/jeff_dunham2027",
-      "latitude": 35.9942,
-      "longitude": -78.903
+      "date": "2027-03-03T19:00:00",
+      "location": "DPAC, 123 William V Bill Bell way, Durham",
+      "description": "A quick glance of Jeff Dunham\u2019s childhood photos reveals the milestones of youth\u2014birthdays, graduations, awkward first dates\u2026 very awkward first dates. Nothing",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/jeff-dunham/",
+      "latitude": 35.9933667,
+      "longitude": -78.9023017
     },
     {
       "id": "c1e88d4e1ee4",
@@ -4093,6 +5391,39 @@
       "longitude": -78.6376
     },
     {
+      "id": "2329e8804568",
+      "title": "Ismo",
+      "date": "2027-03-05T19:00:00",
+      "location": "Raleigh Improv, 1224 Parkside Main St., Cary",
+      "description": "ISMO is an internationally acclaimed Finnish comedian known for his clever wordplay and hilarious observations about language, culture, and everyday life. His viral Conan appearance has garnered over ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/ismo/113682/",
+      "latitude": 35.8490879,
+      "longitude": -78.8909509
+    },
+    {
+      "id": "aa75d7105577",
+      "title": "Ret-Con",
+      "date": "2027-03-05T19:00:00",
+      "location": "Doubletree Hotel Raleigh-Durham Airport at Research Triangle Park, 4810 Page Creek Ln, Durham",
+      "description": "Research Triangle Speculative Fiction and Fandom Convention, Inc presents Ret-Con - an annual convention for all things literary, science fiction, fantasy,",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/ret-con/",
+      "latitude": 35.8840361,
+      "longitude": -78.8440726
+    },
+    {
+      "id": "de2466cb0d87",
+      "title": "Brentano Quartet",
+      "date": "2027-03-05T19:30:00",
+      "location": "Baldwin Auditorium, 1336 Campus Dr, Durham",
+      "description": "Praised by The New York Times for their \u201cluxuriously warm sound\u201d and \u201cyearning lyricism,\u201d the Brentano Quartet brings more than three decades of shared",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/brentano-quartet/",
+      "latitude": 36.0090569,
+      "longitude": -78.9146542
+    },
+    {
       "id": "1e24ce96704c",
       "title": "Hadestown",
       "date": "2027-03-05T19:30:00",
@@ -4146,6 +5477,28 @@
       "url": "https://www.nhl.com/hurricanes/schedule",
       "latitude": 35.8033,
       "longitude": -78.7228
+    },
+    {
+      "id": "ec104dd4ebcc",
+      "title": "Johanna Warren",
+      "date": "2027-03-06T19:00:00",
+      "location": "The Pinhook, 117 West Main Street, Durham",
+      "description": "Johanna Warren brings intricately arranged, emotionally candid songwriting to the stage, moving between intimate folk and forceful indie-rock textures. Her",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/johanna-warren/",
+      "latitude": 35.9952546,
+      "longitude": -78.9014949
+    },
+    {
+      "id": "e9aec4cfb09a",
+      "title": "Hadestown",
+      "date": "2027-03-06T19:00:00",
+      "location": "DPAC Presented by First Horizon, 123 William V Bill Bell Way, Durham",
+      "description": "COME SEE HOW THE WORLD COULD BE. Welcome to HADESTOWN, where a song can change your fate. Winner of eight 2019 Tony Awards\u00ae including Best Musical and the 2020",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/hadestown/",
+      "latitude": 35.9933667,
+      "longitude": -78.9023017
     },
     {
       "id": "323be3d40a6c",
@@ -4225,6 +5578,28 @@
       "longitude": -78.64556689999999
     },
     {
+      "id": "178a0890b668",
+      "title": "Bulldozer / Bastard Cr\u00f6ss / Demiser",
+      "date": "2027-03-10T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "An international lineup of extreme metal takes the stage, featuring Italy\u2019s Bulldozer with their classic blackened speed metal, Philadelphia\u2019s Bastard Cr\u00f6ss delivering horror-soaked blackened thrash, ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/bulldozer-bastard-cr%c3%b6ss-demiser/113711/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
+    },
+    {
+      "id": "d36936c79bce",
+      "title": "VNV Nation",
+      "date": "2027-03-10T20:00:00",
+      "location": "Motorco Music Hall, 723 Rigsbee Avenue, Durham",
+      "description": "VNV Nation, the alternative electronic project led by singer, songwriter and producer Ronan Harris, moves between melodic dance beats, indie-electronic",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/vnv-nation/",
+      "latitude": 36.0035224,
+      "longitude": -78.9003041
+    },
+    {
       "id": "8dc3af2110e5",
       "title": "Missio",
       "date": "2027-03-10T20:00:00",
@@ -4258,15 +5633,15 @@
       "longitude": -78.6455669
     },
     {
-      "id": "8159b033bb6e",
+      "id": "7150bfcae29c",
       "title": "Bianca Del Rio",
-      "date": "2027-03-11T19:30:00",
-      "location": "DPAC, 123 Vivian St, Durham, NC",
-      "description": "",
-      "source": "DPAC",
-      "url": "https://www.dpacnc.com/events/detail/bianca_del_rio2027",
-      "latitude": 35.9942,
-      "longitude": -78.903
+      "date": "2027-03-11T20:00:00",
+      "location": "DPAC, 123 William V Bill Bell way, Durham",
+      "description": "Get ready to swallow a jagged pill of truth because the \"Clown in a Gown\" is back and meaner than ever. Bianca Del Rio returns to the global stage with her",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/bianca-del-rio/",
+      "latitude": 35.9933667,
+      "longitude": -78.9023017
     },
     {
       "id": "6fc36591fe14",
@@ -4445,6 +5820,17 @@
       "longitude": -78.9107859
     },
     {
+      "id": "3976ddf2267c",
+      "title": "hed (p.e) / Primer 55 / Silent Civilian / Skrapegoat",
+      "date": "2027-03-16T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "(hed) p.e., Primer 55, Silent Civilian, and Skrapegoat come together at Chapel of Bones for a night spanning nu-metal, rap-metal, industrial metal, and metalcore. Featuring artists who helped shape th",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/hed-(p-e)-primer-55-silent-civilian-skrapegoat/113712/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
+    },
+    {
       "id": "9033a1a90087",
       "title": "Sonic Live In Concert",
       "date": "2027-03-19T19:30:00",
@@ -4509,6 +5895,17 @@
       "url": "https://www.visitraleigh.com/event/knightdale-centennial-celebration/113764/",
       "latitude": 35.7957839,
       "longitude": -78.4745353
+    },
+    {
+      "id": "4a81567ed66f",
+      "title": "HopeBoykinDance: Troubled No More",
+      "date": "2027-03-20T19:30:00",
+      "location": "HopeBoykinDance: Troubled No More, HopeBoykinDance: Troubled No More",
+      "description": "Two years after a sold-out performance, Durham native and former Alvin Ailey dancer Hope Boykin returns to Duke Arts with a trio of acclaimed American dance",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/hopeboykindance-troubled-no-more/",
+      "latitude": 35.994,
+      "longitude": -78.8986
     },
     {
       "id": "f02afbe916d5",
@@ -4621,15 +6018,26 @@
       "longitude": -79.0758
     },
     {
-      "id": "d02bddccaa21",
+      "id": "3a585b02c19f",
+      "title": "Now Clap! Bob the Drag Queen",
+      "date": "2027-03-26T19:00:00",
+      "location": "Carolina Theatre - Fletcher, 309 West Morgan Street, Durham",
+      "description": "Bob the Drag Queen brings Now Clap! to the stage with new material performed in drag. Her official biography calls the show a \u201cstate of the union address,\u201d",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/now-clap-bob-the-drag-queen/",
+      "latitude": 35.9977171,
+      "longitude": -78.9029223
+    },
+    {
+      "id": "4cadab2da8e0",
       "title": "Brit Floyd",
-      "date": "2027-03-26T19:30:00",
-      "location": "DPAC, 123 Vivian St, Durham, NC",
-      "description": "",
-      "source": "DPAC",
-      "url": "https://www.dpacnc.com/events/detail/brit_floyd2027",
-      "latitude": 35.9942,
-      "longitude": -78.903
+      "date": "2027-03-26T20:00:00",
+      "location": "DPAC, 123 William V Bill Bell Way, Durham",
+      "description": "Brit Floyd returns in 2027 with Animals 50, a spectacular new production celebrating the 50th anniversary of one of Pink Floyd\u2019s most powerful and enduring",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/brit-floyd/",
+      "latitude": 35.9933667,
+      "longitude": -78.9023017
     },
     {
       "id": "c5c4c6430671",
@@ -4643,6 +6051,17 @@
       "longitude": -78.8986
     },
     {
+      "id": "eea4d8d2f9fa",
+      "title": "Iliza Shlesinger",
+      "date": "2027-03-27T19:00:00",
+      "location": "DPAC, 123 William V Bill Bell way, Durham",
+      "description": "Iliza Shlesinger has cemented herself as one of the world\u2019s premiere stand-up comedians. In March 2025, Shlesinger released her 7th special, Iliza Shlesinger:",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/iliza-shlesinger/",
+      "latitude": 35.9933667,
+      "longitude": -78.9023017
+    },
+    {
       "id": "96dc09c3d367",
       "title": "Slow Crush",
       "date": "2027-03-27T19:30:00",
@@ -4652,17 +6071,6 @@
       "url": "https://www.discoverdurham.com/events/slow-crush/",
       "latitude": 36.0006751,
       "longitude": -78.9107859
-    },
-    {
-      "id": "d033bc437eca",
-      "title": "Iliza Shlesinger",
-      "date": "2027-03-27T19:30:00",
-      "location": "DPAC, 123 Vivian St, Durham, NC",
-      "description": "",
-      "source": "DPAC",
-      "url": "https://www.dpacnc.com/events/detail/iliza_shlesinger2027",
-      "latitude": 35.9942,
-      "longitude": -78.903
     },
     {
       "id": "1961c77d46b6",
@@ -4808,6 +6216,17 @@
       "longitude": -78.8986
     },
     {
+      "id": "b8d8432f263e",
+      "title": "My New Band Believe",
+      "date": "2027-04-02T20:00:00",
+      "location": "Motorco Music Hall, 723 Rigsbee Avenue, Durham",
+      "description": "My New Band Believe brings songwriter Cameron Picton\u2019s personal lyrics to a broadly acoustic sound with spacious arrangements and sudden shifts in mood and",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/my-new-band-believe/",
+      "latitude": 36.0035224,
+      "longitude": -78.9003041
+    },
+    {
       "id": "e26d41680124",
       "title": "Almost Monday",
       "date": "2027-04-02T20:00:00",
@@ -4850,6 +6269,17 @@
       "url": "https://www.visitraleigh.com/event/sound-system-seven/113840/",
       "latitude": 35.7906777,
       "longitude": -78.7676894
+    },
+    {
+      "id": "0dca98bcb226",
+      "title": "An Evening With Aurelio Voltaire w/ Mr. Fang & The Darktones",
+      "date": "2027-04-03T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "Aurelio Voltaire brings his signature blend of dark cabaret, macabre humor, and theatrical storytelling on the Music For Monsters tour. Featuring songs from The Grim Adventures of Billy & Mandy and ot",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/an-evening-with-aurelio-voltaire-w-mr-fang-%26-the-darktones/113714/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
     },
     {
       "id": "87cd9b3486ee",
@@ -4960,6 +6390,17 @@
       "url": "https://www.visitraleigh.com/event/new-translations-ode-to-being-good-tour/113829/",
       "latitude": 35.777175,
       "longitude": -78.636884
+    },
+    {
+      "id": "4e7e4e0be0a1",
+      "title": "Tyr / Dynazty / Dominum / Edge of Paradise",
+      "date": "2027-04-07T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "T\u00fdr brings their Faroese folk metal to Chapel of Bones in Raleigh with Dynazty, Dominum, and Edge of Paradise. From T\u00fdr\u2019s Norse-inspired anthems to Dynazty\u2019s melodic hooks, Dominum\u2019s theatrical power ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/tyr-dynazty-dominum-edge-of-paradise/113715/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
     },
     {
       "id": "df9a58fdbd6a",
@@ -5127,6 +6568,17 @@
       "longitude": -78.8986
     },
     {
+      "id": "81ca01a11db8",
+      "title": "International Trails Summit",
+      "date": "2027-04-13T19:00:00",
+      "location": "Durham Convention Center, 301 W Morgan St, Durham",
+      "description": "Concurrent sessions, roundtable discussions, and plenary sessions on broad themes, case studies, and technical trainingNetworking opportunities with 800+",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/international-trails-summit/",
+      "latitude": 35.9975142,
+      "longitude": -78.9023468
+    },
+    {
       "id": "05efa0da0063",
       "title": "John Splithoff",
       "date": "2027-04-13T20:00:00",
@@ -5147,6 +6599,28 @@
       "url": "https://www.discoverdurham.com/events/rio-romeo/",
       "latitude": 36.0006751,
       "longitude": -78.9107859
+    },
+    {
+      "id": "4bb6f94e316b",
+      "title": "Korpiklaani / Trollfest / Nine Treasures",
+      "date": "2027-04-14T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "Finnish folk metal pioneers Korpiklaani come to Chapel of Bones alongside Norway's Trollfest and Chinese folk metal outfit Nine Treasures.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/korpiklaani-trollfest-nine-treasures/113716/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
+    },
+    {
+      "id": "bc03af18ef9c",
+      "title": "Vincent Lima",
+      "date": "2027-04-14T19:30:00",
+      "location": "Motorco Music Hall, 723 Rigsbee Avenue, Durham",
+      "description": "Vincent Lima brings folk-rooted singer-songwriter music shaped by blues-inflected vocals and cinematic production. His songs pair intimate, vulnerable",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/vincent-lima/",
+      "latitude": 36.0035224,
+      "longitude": -78.9003041
     },
     {
       "id": "b8176c45f091",
@@ -5336,6 +6810,17 @@
       "longitude": -78.8986
     },
     {
+      "id": "f7a060566213",
+      "title": "Juleps & Smashes: Cocktail Class",
+      "date": "2027-04-18T15:00:00",
+      "location": "Durham Distillery, 711 Washington Street, DURHAM",
+      "description": "Every class begins with a taste.It might be a sip of their house Martini, mint lemonade fragrant with fresh herbs, or the same pineapple punch poured two ways.",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/juleps-smashes-cocktail-class/",
+      "latitude": 36.0042952,
+      "longitude": -78.9030268
+    },
+    {
       "id": "0b9356124684",
       "title": "Durham Bulls vs. Norfolk Tides",
       "date": "2027-04-18T17:05:00",
@@ -5367,6 +6852,17 @@
       "url": "https://catscradle.com/event/humbird/cats-cradle-back-room/carrboro-north-carolina/",
       "latitude": 35.9094,
       "longitude": -79.0758
+    },
+    {
+      "id": "21803e123dd2",
+      "title": "Mystery Science Theater 3000",
+      "date": "2027-04-20T19:30:00",
+      "location": "Durham Performing Arts Center, 123 Vivian St, Durham",
+      "description": "Mystery Science Theater 3000 turns the screening of a cheesy B-movie into a live comedy performance, with a hapless host and wisecracking robots firing off",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/mystery-science-theater-3000/",
+      "latitude": 35.9981205,
+      "longitude": -78.8920444
     },
     {
       "id": "f9eea61b71a9",
@@ -5411,6 +6907,17 @@
       "url": "https://www.visitraleigh.com/event/the-free-label/113831/",
       "latitude": 35.777175,
       "longitude": -78.636884
+    },
+    {
+      "id": "d213724c0466",
+      "title": "Don McMillan: The Venn Master",
+      "date": "2027-04-21T19:00:00",
+      "location": "Raleigh Improv, 1224 Parkside Main St., Cary",
+      "description": "Don McMillan brings engineering precision and comedic creativity together in his hilarious PowerPoint comedy, featuring clever Venn diagrams, graphs, and charts about relationships, technology, and ev",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/don-mcmillan%3a-the-venn-master/113683/",
+      "latitude": 35.8490879,
+      "longitude": -78.8909509
     },
     {
       "id": "e6bebf0f1a3a",
@@ -5468,6 +6975,17 @@
       "longitude": -79.0758
     },
     {
+      "id": "f22377aefb2b",
+      "title": "Unto Others / Pallbearer / Wayfarer",
+      "date": "2027-04-24T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "UNTO OTHERS, PALLBEARER, and WAYFARER share the stage at Chapel of Bones for a night of heavy music rooted in atmosphere and melody. UNTO OTHERS bring their signature blend of gothic rock and classic ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/unto-others-pallbearer-wayfarer/113717/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
+    },
+    {
       "id": "89ede24084e0",
       "title": "Earth Day Festival for the Eno",
       "date": "2027-04-24T19:00:00",
@@ -5479,15 +6997,15 @@
       "longitude": -78.900887
     },
     {
-      "id": "6174401d2dd6",
-      "title": "Jeff Arcuri",
-      "date": "2027-04-24T19:30:00",
-      "location": "DPAC, 123 Vivian St, Durham, NC",
-      "description": "",
-      "source": "DPAC",
-      "url": "https://www.dpacnc.com/events/detail/jeff_arcuri2027",
-      "latitude": 35.9942,
-      "longitude": -78.903
+      "id": "e1c12208625c",
+      "title": "Jeff Arcuri: The Road Trip Tour",
+      "date": "2027-04-24T19:00:00",
+      "location": "DPAC Presented by First Horizon, 123 William V Bill Bell Way, Durham",
+      "description": "The Viral Stand-Up Star As seen on The Late Show with Stephen Colbert. Arcuri will soon bring his stand-up to audiences worldwide with the premiere of his",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/jeff-arcuri-the-road-trip-tour/",
+      "latitude": 35.9933667,
+      "longitude": -78.9023017
     },
     {
       "id": "17dd9412ae05",
@@ -5523,15 +7041,15 @@
       "longitude": -78.903
     },
     {
-      "id": "1500d0032456",
+      "id": "6b95ed558617",
       "title": "Racing Mount Pleasant",
       "date": "2027-04-25T20:00:00",
-      "location": "Cat's Cradle, 300 E Main St, Carrboro, NC",
-      "description": "",
-      "source": "Cat's Cradle",
-      "url": "https://catscradle.com/event/racing-mount-pleasant/motorco-music-hall/durham-north-carolina/",
-      "latitude": 35.9094,
-      "longitude": -79.0758
+      "location": "Motorco Music Hall, 723 Rigsbee Avenue, Durham",
+      "description": "Racing Mount Pleasant brings indie folk and chamber-pop songwriting together with the scale and tension of art rock and post-rock. The Michigan-bred",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/racing-mount-pleasant/",
+      "latitude": 36.0035224,
+      "longitude": -78.9003041
     },
     {
       "id": "56d7431f7196",
@@ -5567,6 +7085,17 @@
       "longitude": -78.9014949
     },
     {
+      "id": "d47d919a5ba9",
+      "title": "Kunal Kamra: Standing Up (Show is performed in Hindi)",
+      "date": "2027-04-28T19:00:00",
+      "location": "Raleigh Improv, 1224 Parkside Main St., Cary",
+      "description": "Kunal Kamra is one of India\u2019s most fearless stand-up comedians \u2014 a satirist who\u2019s built his career turning politics, media spin, and hyper-nationalism into some of the most-shared comedy clips online.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/kunal-kamra%3a-standing-up-(show-is-performed-in-hindi)/113684/",
+      "latitude": 35.8490879,
+      "longitude": -78.8909509
+    },
+    {
       "id": "62109030dbf0",
       "title": "Temples",
       "date": "2027-04-28T20:00:00",
@@ -5600,6 +7129,17 @@
       "longitude": -78.612032
     },
     {
+      "id": "0c74dda7bce7",
+      "title": "Rickey Smiley",
+      "date": "2027-04-29T19:00:00",
+      "location": "Raleigh Improv, 1224 Parkside Main St., Cary",
+      "description": "Rickey Smiley is an award-winning comedian, actor, author, and nationally syndicated radio host with more than 30 years in comedy. Known for beloved characters like Mrs. Bernice Jenkins and Lil\u2019 Daryl",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/rickey-smiley/113685/",
+      "latitude": 35.8490879,
+      "longitude": -78.8909509
+    },
+    {
       "id": "2b89ebe72ff7",
       "title": "Beth Hart",
       "date": "2027-04-29T20:00:00",
@@ -5620,6 +7160,17 @@
       "url": "https://www.milb.com/durham",
       "latitude": 35.9883,
       "longitude": -78.8986
+    },
+    {
+      "id": "60becc9a462a",
+      "title": "Seven Spires / \u00c6ther Realm / Lords of the Trident / Mortal Man",
+      "date": "2027-04-30T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "Seven Spires, \u00c6ther Realm, Lords of the Trident, and Mortal Man descend upon Chapel of Bones for an evening of symphonic, melodic death, and power metal. Expect massive melodies, soaring vocals, crush",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/seven-spires-%c3%86ther-realm-lords-of-the-trident-mortal-man/113718/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
     },
     {
       "id": "2302160e67fc",
@@ -5644,6 +7195,39 @@
       "longitude": -78.903
     },
     {
+      "id": "727cbe30fc4d",
+      "title": "Earth, Wind and Fire",
+      "date": "2027-05-01T20:00:00",
+      "location": "DPAC, 123 William V Bill Bell way, Durham",
+      "description": "Earth, Wind & Fire is a music institution whose extraordinary legacy continues through longtime principals and original members Philip Bailey, Verdine",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/earth-wind-and-fire/",
+      "latitude": 35.9933667,
+      "longitude": -78.9023017
+    },
+    {
+      "id": "15a0f24177d6",
+      "title": "Graham Barham - Durham",
+      "date": "2027-05-01T20:00:00",
+      "location": "Stanczyks, 1007 W Main St, Durham",
+      "description": "Come on out for an unforgettable evening at \"\"Graham Barham - Durham,\"\" where the soulful sounds of country and folk music will fill the air at Stanczyks in",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/graham-barham-durham/",
+      "latitude": 36.0006751,
+      "longitude": -78.9107859
+    },
+    {
+      "id": "596e53ed5189",
+      "title": "Cursive",
+      "date": "2027-05-01T20:00:00",
+      "location": "Motorco Music Hall, 723 Rigsbee Avenue, Durham",
+      "description": "Cursive brings its intense blend of indie rock and post-hardcore to the stage, combining deep melody with discordant sounds. The Omaha band is known for",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/cursive/",
+      "latitude": 36.0035224,
+      "longitude": -78.9003041
+    },
+    {
       "id": "54e377c56778",
       "title": "Chamber Orchestra of the Triangle - Music of Masks",
       "date": "2027-05-02T15:30:00",
@@ -5653,6 +7237,17 @@
       "url": "https://www.discoverdurham.com/events/chamber-orchestra-of-the-triangle-music-of-masks/",
       "latitude": 35.9977171,
       "longitude": -78.9029223
+    },
+    {
+      "id": "b0c3a0db65f1",
+      "title": "Peel Dream Magazine",
+      "date": "2027-05-03T20:00:00",
+      "location": "The Pinhook, 117 West Main Street, Durham",
+      "description": "Peel Dream Magazine brings its hazy, melodic indie pop to the stage, drawing on shoegaze, \u201990s alternative and motorik drone rock. Fronted by",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/peel-dream-magazine/",
+      "latitude": 35.9952546,
+      "longitude": -78.9014949
     },
     {
       "id": "399340c03955",
@@ -5677,15 +7272,15 @@
       "longitude": -78.9107859
     },
     {
-      "id": "36f54e984f67",
+      "id": "15666c5e7b58",
       "title": "Hudson Freeman",
       "date": "2027-05-05T20:00:00",
-      "location": "Cat's Cradle, 300 E Main St, Carrboro, NC",
-      "description": "",
-      "source": "Cat's Cradle",
-      "url": "https://catscradle.com/event/hudson-freeman-2/motorco-music-hall/durham-north-carolina/",
-      "latitude": 35.9094,
-      "longitude": -79.0758
+      "location": "Motorco Music Hall, 723 Rigsbee Avenue, Durham",
+      "description": "Hudson Freeman brings folk songwriting shaped by acoustic guitar and the rougher edge of alternative rock. His songs explore sincerity, displacement, faith and",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/hudson-freeman/",
+      "latitude": 36.0035224,
+      "longitude": -78.9003041
     },
     {
       "id": "673e486a2678",
@@ -5697,6 +7292,17 @@
       "url": "https://www.visitraleigh.com/event/yacht-rock-revue/113790/",
       "latitude": 35.8362188,
       "longitude": -78.6365826
+    },
+    {
+      "id": "9f7652ddfbc2",
+      "title": "Longform House Teams",
+      "date": "2027-05-06T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "A showcase of ComedyWorx\u2019s own longform house teams with an occasional guest sprinkled in. Each team uses unique audience suggestions to inspire an improvised comedic journey.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/longform-house-teams/113735/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
     },
     {
       "id": "67a137dfcc3a",
@@ -5730,6 +7336,39 @@
       "url": "https://www.visitraleigh.com/event/steel-pulse-reggae-against-racism-tour/113791/",
       "latitude": 35.7738728,
       "longitude": -78.6374357
+    },
+    {
+      "id": "890cd626e9c6",
+      "title": "The Harry Show",
+      "date": "2027-05-07T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "Looking for a fun and different night out? No two Harry Shows are ever the same. Our host chats with the crowd, discovers unexpected stories, and uses your suggestions to inspire fast-paced games, big",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/the-harry-show/113730/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
+    },
+    {
+      "id": "ea183ce03520",
+      "title": "The ComedyWorx Show",
+      "date": "2027-05-07T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "Competitive improvisational comedy! Two teams of players square off, creating scenes based on audience suggestions, and compete for points and your laughs! You are guaranteed a one-of-a-kind show! Wan",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/the-comedyworx-show/113725/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
+    },
+    {
+      "id": "c1c91b8c838f",
+      "title": "Tracy Morgan",
+      "date": "2027-05-07T19:00:00",
+      "location": "Raleigh Improv, 1224 Parkside Main St., Cary",
+      "description": "Tracy Morgan is an Emmy-nominated comedian and actor best known for his seven seasons on Saturday Night Live and his memorable role as Tracy Jordan on 30 Rock. His extensive career spans television, f",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/tracy-morgan/113686/",
+      "latitude": 35.8490879,
+      "longitude": -78.8909509
     },
     {
       "id": "0845547b3604",
@@ -5776,6 +7415,17 @@
       "longitude": -78.903
     },
     {
+      "id": "85aca9b01403",
+      "title": "Operation Mincemeat",
+      "date": "2027-05-12T19:00:00",
+      "location": "DPAC Presented by First Horizon, 123 William V Bill Bell Way, Durham",
+      "description": "Ranked the #1 Broadway Show of 2025 by Entertainment Weekly How did a dead body, a fake love letter, and \u2014 of all people \u2014 Ian Fleming turn the tide of WWII?",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/operation-mincemeat/",
+      "latitude": 35.9933667,
+      "longitude": -78.9023017
+    },
+    {
       "id": "59ffda50637f",
       "title": "Baby Shark",
       "date": "2027-05-12T19:30:00",
@@ -5796,6 +7446,17 @@
       "url": "https://www.visitraleigh.com/event/joshua-slone/113807/",
       "latitude": 35.8161648,
       "longitude": -78.6203233
+    },
+    {
+      "id": "e131aab62d54",
+      "title": "Phil Hanley",
+      "date": "2027-05-14T19:00:00",
+      "location": "Raleigh Improv, 1224 Parkside Main St., Cary",
+      "description": "Phil Hanley is a Canadian-born stand-up comedian and regular performer at New York City\u2019s renowned Comedy Cellar, known for his sharp humor and engaging storytelling. He has appeared on The Tonight Sh",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/phil-hanley/113687/",
+      "latitude": 35.8490879,
+      "longitude": -78.8909509
     },
     {
       "id": "6cba6f059346",
@@ -5864,15 +7525,15 @@
       "longitude": -78.6203233
     },
     {
-      "id": "5a886cb54c26",
+      "id": "be6ce6cd5e84",
       "title": "STYX",
       "date": "2027-05-19T19:30:00",
-      "location": "DPAC, 123 Vivian St, Durham, NC",
-      "description": "",
-      "source": "DPAC",
-      "url": "https://www.dpacnc.com/events/detail/styx_2027",
-      "latitude": 35.9942,
-      "longitude": -78.903
+      "location": "DPAC, 123 Vivian St / William V. \"Bill\" Bell Way Durham NC, 27701, Durham",
+      "description": "One of America\u2019s Greatest Rock BandsThe seven men comprising Styx--James \u201cJY\u201d Young (lead vocals, guitars), Tommy Shaw (lead vocals, guitars), Chuck Panozzo",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/styx/",
+      "latitude": 35.9939816,
+      "longitude": -78.9026312
     },
     {
       "id": "0437de05e171",
@@ -5919,6 +7580,17 @@
       "longitude": -78.4745353
     },
     {
+      "id": "66995dab7457",
+      "title": "Marsh",
+      "date": "2027-05-22T19:00:00",
+      "location": "The Fruit - Durham, 305 S Dillard St, Durham, NC 27701, United States, Durham",
+      "description": "\"Get ready to immerse yourself in an unforgettable night of pulsating beats and electrifying energy at \"\"Marsh - Durham\"\"! Join us at The Fruit - Durham, a",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/marsh/",
+      "latitude": 35.9906486,
+      "longitude": -78.8966359
+    },
+    {
       "id": "096808e04a5e",
       "title": "Chuwi \u2013 Libertad World Tour",
       "date": "2027-05-22T20:00:00",
@@ -5941,15 +7613,15 @@
       "longitude": -79.0758
     },
     {
-      "id": "b157ff989581",
+      "id": "b437be521857",
       "title": "Phantom of the Opera",
       "date": "2027-05-26T19:30:00",
-      "location": "DPAC, 123 Vivian St, Durham, NC",
-      "description": "Broadway at DPAC",
-      "source": "DPAC",
-      "url": "https://www.dpacnc.com/events/detail/the-phantom-of-the-opera-2027",
-      "latitude": 35.9942,
-      "longitude": -78.903
+      "location": "DPAC Presented by First Horizon, 123 Wiliam V Bill Bell Way, Durham",
+      "description": "The Brilliant Original Returns \"More Spectacular Than Ever\" -Sunday Express The Phantom is back to thrill audiences once again! Cameron Mackintosh presents a",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/phantom-of-the-opera/",
+      "latitude": 35.9933667,
+      "longitude": -78.9023017
     },
     {
       "id": "24a12c8985be",
@@ -5963,15 +7635,15 @@
       "longitude": -79.0758
     },
     {
-      "id": "fbae2342a68d",
+      "id": "8d0d71e1c013",
       "title": "Xana \u2013 Where Else Would I Go?",
       "date": "2027-05-29T20:00:00",
-      "location": "Cat's Cradle, 300 E Main St, Carrboro, NC",
+      "location": "Motorco Music Hall, 723 Rigsbee Avenue, Durham",
       "description": "",
-      "source": "Cat's Cradle",
-      "url": "https://catscradle.com/event/xana-where-else-would-i-go/motorco-music-hall/durham-north-carolina/",
-      "latitude": 35.9094,
-      "longitude": -79.0758
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/xana/",
+      "latitude": 36.0035224,
+      "longitude": -78.9003041
     },
     {
       "id": "ac6b5b5f21ae",
@@ -6018,6 +7690,17 @@
       "longitude": -78.658
     },
     {
+      "id": "736aad057ac3",
+      "title": "Dry Kill Logic",
+      "date": "2027-06-05T19:00:00",
+      "location": "Chapel of Bones, 658 Maywood Ave., Ste. B 110, Raleigh",
+      "description": "Dry Kill Logic at Chapel of Bones in Raleigh, NC. With special guests: Valletta",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/dry-kill-logic/113719/",
+      "latitude": 35.7618224,
+      "longitude": -78.6577961
+    },
+    {
       "id": "f2cddf7d51fa",
       "title": "Dr. Neil deGrasse Tyson",
       "date": "2027-06-10T19:30:00",
@@ -6029,6 +7712,17 @@
       "longitude": -78.9023017
     },
     {
+      "id": "47cd59c18714",
+      "title": "Damon Wayans",
+      "date": "2027-06-11T19:00:00",
+      "location": "Raleigh Improv, 1224 Parkside Main St., Cary",
+      "description": "Damon Wayans is an acclaimed comedian, actor, writer, and producer best known for his work on the Emmy-winning In Living Color and the hit sitcom My Wife and Kids, which he co-created and starred in. ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/damon-wayans/113688/",
+      "latitude": 35.8490879,
+      "longitude": -78.8909509
+    },
+    {
       "id": "fde400507bf1",
       "title": "African American Festival",
       "date": "2027-06-12T19:00:00",
@@ -6038,6 +7732,28 @@
       "url": "https://www.visitraleigh.com/event/african-american-festival/113772/",
       "latitude": 35.7957839,
       "longitude": -78.4745353
+    },
+    {
+      "id": "0657b420afb7",
+      "title": "High Balls, Collinses & Fizzes: Cocktail Class",
+      "date": "2027-06-13T15:00:00",
+      "location": "Durham Distillery, 711 Washington Street, DURHAM",
+      "description": "Every class begins with a taste.It might be a sip of their house Martini, mint lemonade fragrant with fresh herbs, or the same pineapple punch poured two ways.",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/high-balls-collinses-fizzes-cocktail-class/",
+      "latitude": 36.0042952,
+      "longitude": -78.9030268
+    },
+    {
+      "id": "0dcde614eb09",
+      "title": "JJFROMTHESIPP",
+      "date": "2027-06-18T19:00:00",
+      "location": "Raleigh Improv, 1224 Parkside Main St., Cary",
+      "description": "Jeremiah \u201cJ.J.\u201d Williamson is a rising comedian and actor known for his energetic performances, relatable humor, and distinctive catchphrases. He has shared the stage with comedy greats including Chri",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/jjfromthesipp/113689/",
+      "latitude": 35.8490879,
+      "longitude": -78.8909509
     },
     {
       "id": "d4ffdec10d12",
@@ -6062,15 +7778,15 @@
       "longitude": -78.4745353
     },
     {
-      "id": "acbaa362a829",
+      "id": "543338e9637e",
       "title": "Brian Regan",
-      "date": "2027-06-26T19:30:00",
-      "location": "DPAC, 123 Vivian St, Durham, NC",
-      "description": "",
-      "source": "DPAC",
-      "url": "https://www.dpacnc.com/events/detail/brianregan2027",
-      "latitude": 35.9942,
-      "longitude": -78.903
+      "date": "2027-06-26T20:00:00",
+      "location": "DPAC, 123 Vivian Street / William V., Durham",
+      "description": "Hilarious for All GenerationsCritics, fans and fellow comedians agree: Brian Regan is one of the most respected comedians in the country with Vanity Fair",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/brian-regan/",
+      "latitude": 35.99338,
+      "longitude": -78.9023016
     },
     {
       "id": "fc7fa97fb525",
@@ -6106,6 +7822,17 @@
       "longitude": -78.9023017
     },
     {
+      "id": "efda5d7a90a1",
+      "title": "Southern Seasonal: Summer Soiree",
+      "date": "2027-07-17T18:00:00",
+      "location": "The Kitchen Specialist, 3407 University Dr, Durham",
+      "description": "Southern Seasonal brings former instructors and managers of The Cooking School at Southern Season back together for a series of four seasonal demonstration",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/southern-seasonal-summer-soiree/",
+      "latitude": 35.9670096,
+      "longitude": -78.9447301
+    },
+    {
       "id": "b521faef1c79",
       "title": "Cemetery Stories: Discoveries From The Friends of Geer Cemetery",
       "date": "2027-07-22T18:00:00",
@@ -6128,26 +7855,59 @@
       "longitude": -78.9023017
     },
     {
-      "id": "7599b31a308d",
-      "title": "Mary Chapin Carpenter",
-      "date": "2027-08-11T19:30:00",
-      "location": "DPAC, 123 Vivian St, Durham, NC",
-      "description": "With Special Guest Kathleen Edwards",
-      "source": "DPAC",
-      "url": "https://www.dpacnc.com/events/detail/marychapincarpenter2027",
-      "latitude": 35.9942,
-      "longitude": -78.903
+      "id": "b64bf9d3fe4f",
+      "title": "Longform House Teams",
+      "date": "2027-08-05T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "A showcase of ComedyWorx\u2019s own longform house teams with an occasional guest sprinkled in. Each team uses unique audience suggestions to inspire an improvised comedic journey.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/longform-house-teams/113736/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
     },
     {
-      "id": "9b0f9aa6f38b",
+      "id": "b0e4d9276acf",
+      "title": "The Harry Show",
+      "date": "2027-08-06T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "Looking for a fun and different night out? No two Harry Shows are ever the same. Our host chats with the crowd, discovers unexpected stories, and uses your suggestions to inspire fast-paced games, big",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/the-harry-show/113731/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
+    },
+    {
+      "id": "c595ec743065",
+      "title": "The ComedyWorx Show",
+      "date": "2027-08-06T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "Competitive improvisational comedy! Two teams of players square off, creating scenes based on audience suggestions, and compete for points and your laughs! You are guaranteed a one-of-a-kind show! Wan",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/the-comedyworx-show/113726/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
+    },
+    {
+      "id": "3445bd354f9e",
+      "title": "Mary Chapin Carpenter",
+      "date": "2027-08-11T19:30:00",
+      "location": "DPAC, 123 Vivian St / William V. \"Bill\" Bell Way Durham NC, 27701, Durham",
+      "description": "Five-time Grammy Award-winning singer, songwriter, and performer Mary Chapin Carpenter will tour select US markets in the summer of 2027. The announcement",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/mary-chapin-carpenter/",
+      "latitude": 35.9939816,
+      "longitude": -78.9026312
+    },
+    {
+      "id": "7e8e8587b425",
       "title": "The Rocket Man Show",
-      "date": "2027-08-14T19:30:00",
-      "location": "DPAC, 123 Vivian St, Durham, NC",
-      "description": "",
-      "source": "DPAC",
-      "url": "https://www.dpacnc.com/events/detail/the_rocket_man2027",
-      "latitude": 35.9942,
-      "longitude": -78.903
+      "date": "2027-08-14T20:00:00",
+      "location": "DPAC, 123 William V Bill Bell way, Durham",
+      "description": "The year is 1974. Witness the meteoric rise of The Rocket Man with Scotsman Rus Anderson \u2013 Elton John\u2019s official stunt & body double as featured in the",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/the-rocket-man-show/",
+      "latitude": 35.9933667,
+      "longitude": -78.9023017
     },
     {
       "id": "84384818a0cd",
@@ -6205,6 +7965,17 @@
       "longitude": -78.470932
     },
     {
+      "id": "98ab5de799c0",
+      "title": "Jay Pharoah",
+      "date": "2027-10-01T19:00:00",
+      "location": "Raleigh Improv, 1224 Parkside Main St., Cary",
+      "description": "Jay Pharoah is a comedian, actor, and master impressionist best known for his six seasons on Saturday Night Live, where his spot-on celebrity impersonations made him a standout cast member. He has sta",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/jay-pharoah/113692/",
+      "latitude": 35.8490879,
+      "longitude": -78.8909509
+    },
+    {
       "id": "aab7a255ae61",
       "title": "Fall on First Avenue",
       "date": "2027-10-02T19:00:00",
@@ -6216,15 +7987,59 @@
       "longitude": -78.4745353
     },
     {
-      "id": "233531e0e568",
+      "id": "03bcd1e969a3",
       "title": "Jimmy Carr",
-      "date": "2027-10-05T19:30:00",
-      "location": "DPAC, 123 Vivian St, Durham, NC",
-      "description": "",
-      "source": "DPAC",
-      "url": "https://www.dpacnc.com/events/detail/jimmy_carr2027",
-      "latitude": 35.9942,
-      "longitude": -78.903
+      "date": "2027-10-05T19:00:00",
+      "location": "DPAC, 123 William V Bill Bell way, Durham",
+      "description": "In comedy, 'killing' is a good thing. Everywhere else, it's frowned upon. Jimmy has confirmed kills in over 50 countries and on 13 specials. Eyewitnesses",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/jimmy-carr/",
+      "latitude": 35.9933667,
+      "longitude": -78.9023017
+    },
+    {
+      "id": "3f42c98349cb",
+      "title": "Longform House Teams",
+      "date": "2027-10-07T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "A showcase of ComedyWorx\u2019s own longform house teams with an occasional guest sprinkled in. Each team uses unique audience suggestions to inspire an improvised comedic journey.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/longform-house-teams/113737/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
+    },
+    {
+      "id": "b766347fa41f",
+      "title": "Southern Seasonal: Fall Harvest",
+      "date": "2027-10-16T18:00:00",
+      "location": "The Kitchen Specialist, 3407 University Dr, Durham",
+      "description": "Southern Seasonal brings former instructors and managers of The Cooking School at Southern Season back together for a series of four seasonal demonstration",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/southern-seasonal-fall-harvest/",
+      "latitude": 35.9670096,
+      "longitude": -78.9447301
+    },
+    {
+      "id": "9453936d5441",
+      "title": "Nightcaps: Cocktail Class",
+      "date": "2027-10-17T15:00:00",
+      "location": "Durham Distillery, 711 Washington Street, DURHAM",
+      "description": "Every class begins with a taste.It might be a sip of their house Martini, mint lemonade fragrant with fresh herbs, or the same pineapple punch poured two ways.",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/nightcaps-cocktail-class/",
+      "latitude": 36.0042952,
+      "longitude": -78.9030268
+    },
+    {
+      "id": "3ff6c95bc710",
+      "title": "The ComedyWorx Show",
+      "date": "2027-11-05T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "Competitive improvisational comedy! Two teams of players square off, creating scenes based on audience suggestions, and compete for points and your laughs! You are guaranteed a one-of-a-kind show! Wan",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/the-comedyworx-show/113727/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
     },
     {
       "id": "100207fe9e33",
@@ -6238,6 +8053,17 @@
       "longitude": -78.9023468
     },
     {
+      "id": "c46086210443",
+      "title": "Longform House Teams",
+      "date": "2027-11-18T19:00:00",
+      "location": "ComedyWorx, 3801 Hillsborough St., Raleigh",
+      "description": "A showcase of ComedyWorx\u2019s own longform house teams with an occasional guest sprinkled in. Each team uses unique audience suggestions to inspire an improvised comedic journey.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/longform-house-teams/113738/",
+      "latitude": 35.7939173,
+      "longitude": -78.6883692
+    },
+    {
       "id": "538136869e7b",
       "title": "Champagne Cocktails: Cocktail Class",
       "date": "2027-12-05T15:00:00",
@@ -6249,8 +8075,8 @@
       "longitude": -78.9030268
     }
   ],
-  "last_updated": "2026-12-31T15:50:27.798068",
-  "total_events": 568,
+  "last_updated": "2026-12-31T16:31:03.574621",
+  "total_events": 734,
   "sources": [
     "Manual Events",
     "Visit Raleigh",
@@ -6260,7 +8086,6 @@
     "NC Museum of Art",
     "Cat's Cradle",
     "Lincoln Theatre",
-    "Raleigh Arts",
     "Duke Events",
     "UNC Events",
     "NC State Events",
@@ -6272,32 +8097,29 @@
     "Durham Bulls",
     "Carolina Hurricanes",
     "Booth Amphitheatre",
-    "Red Hat Amphitheater",
-    "The Ritz"
+    "Red Hat Amphitheater"
   ],
   "source_counts": {
     "Manual Events": 0,
-    "Visit Raleigh": 120,
-    "Indy Week": 0,
-    "Visit Durham": 144,
+    "Visit Raleigh": 179,
+    "Indy Week": 1,
+    "Visit Durham": 255,
     "DPAC": 49,
     "NC Museum of Art": 28,
     "Cat's Cradle": 86,
     "Lincoln Theatre": 38,
-    "Raleigh Arts": 0,
-    "Duke Events": 31,
+    "Duke Events": 36,
     "UNC Events": 0,
     "NC State Events": 0,
     "Marbles Kids Museum": 22,
     "Morehead Planetarium": 30,
     "Raleigh Little Theatre": 5,
     "PlayMakers Rep": 3,
-    "Artspace Raleigh": 0,
+    "Artspace Raleigh": 10,
     "Durham Bulls": 19,
     "Carolina Hurricanes": 23,
     "Booth Amphitheatre": 0,
-    "Red Hat Amphitheater": 0,
-    "The Ritz": 0
+    "Red Hat Amphitheater": 0
   },
   "zero_strikes": {
     "Manual Events": 0,
@@ -6308,7 +8130,6 @@
     "NC Museum of Art": 0,
     "Cat's Cradle": 0,
     "Lincoln Theatre": 0,
-    "Raleigh Arts": 0,
     "Duke Events": 0,
     "UNC Events": 0,
     "NC State Events": 0,
@@ -6320,7 +8141,6 @@
     "Durham Bulls": 0,
     "Carolina Hurricanes": 0,
     "Booth Amphitheatre": 0,
-    "Red Hat Amphitheater": 0,
-    "The Ritz": 0
+    "Red Hat Amphitheater": 0
   }
 }
