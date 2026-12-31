@@ -557,126 +557,67 @@ async def scrape_visit_raleigh(session: aiohttp.ClientSession) -> List[Dict]:
     return []
 
 
+def _parse_indy_time(text: str) -> tuple:
+    """(hour, minute) from '7 p.m.', '12-8 p.m.', '10 a.m.-2 p.m.' or 'noon'; 7 PM if none given."""
+    text = text.lower().replace(".", "").replace("–", "-").replace("—", "-")
+    if text.strip().startswith("noon"):
+        return 12, 0
+    m = re.search(r"(\d{1,2})(?::(\d{2}))?\s*(am|pm)?(?:\s*(?:-|to)\s*(\d{1,2})(?::\d{2})?\s*(am|pm))?", text)
+    if not m or not (m.group(3) or m.group(5)) or not 1 <= int(m.group(1)) <= 12:
+        return 19, 0
+    hour, half = int(m.group(1)) % 12, m.group(3)
+    if not half:   # '12-8 pm' starts in the same half of the day, '10-2 pm' in the morning
+        same = hour < int(m.group(4)) % 12
+        half = m.group(5) if same else ("am" if m.group(5) == "pm" else "pm")
+    return hour + (12 if half == "pm" else 0), int(m.group(2) or 0)
+
+
 async def scrape_indy_week(session: aiohttp.ClientSession) -> List[Dict]:
-    """indyweek.com — Triangle's independent arts & culture weekly."""
+    """indyweek.com — the INDY's short list of weekly picks (usually about five)."""
     log_info("Scraping Indy Week calendar...")
     events = []
     source_name = "Indy Week"
-    base_url = "https://indyweek.com"
-    urls = [
-        f"{base_url}/events/calendar/",
-        f"{base_url}/calendar/",
-        f"{base_url}/events/",
-    ]
+    url = "https://indyweek.com/calendar/"
+    cities = {"raleigh": (35.7796, -78.6382), "durham": (35.9940, -78.8986), "chapel hill": (35.9132, -79.0558),
+              "carrboro": (35.9101, -79.0753), "cary": (35.7915, -78.7811), "saxapahaw": (35.9474, -79.3220),
+              "hillsborough": (36.0754, -79.0997)}
     try:
-        cutoff = datetime.now() - timedelta(hours=2)
-        seen = set()
-        date_re = re.compile(
-            r'(January|February|March|April|May|June|July|August|September|October|November|December)'
-            r'\s+(\d{1,2})(?:,?\s+(\d{4}))?', re.IGNORECASE
-        )
-        time_re = re.compile(r'(\d{1,2}(?::\d{2})?\s*(?:am|pm))', re.IGNORECASE)
-        skip_titles = {'calendar', 'events', 'all events', 'upcoming', 'arts', 'music', 'food', 'nightlife', 'more'}
-        for url in urls:
-            html = await fetch_url(url, session)
-            if not html or len(html) < 1000:
+        html = await fetch_url(url, session, HONEST_HEADERS)
+        soup = BeautifulSoup(html or "", "html.parser")
+        now = datetime.now()
+        # Each pick is a box: a "SUNDAY, 12/27" heading before it, then title, "7 p.m. | Venue, City", link
+        for title_tag in soup.select("h4.uagb-ifb-title"):
+            box = title_tag.find_parent(class_="wp-block-uagb-info-box")
+            heading = title_tag.find_previous("h2")
+            when_where = box.select_one(".uagb-ifb-desc strong") if box else None
+            day = re.search(r"\b(\d{1,2})/(\d{1,2})\b", heading.get_text()) if heading else None
+            title = clean_text(title_tag.get_text(" "))
+            if not title or not day or not when_where:
                 continue
-            # Try JSON-LD first
-            soup = BeautifulSoup(html, 'html.parser')
-            found_jsonld = []
-            for script in soup.find_all('script', type='application/ld+json'):
-                try:
-                    data = json.loads(script.string or '')
-                    items = data if isinstance(data, list) else [data]
-                    for item in items:
-                        if 'Event' not in item.get('@type', ''):
-                            continue
-                        title_text = clean_text(item.get('name', ''))
-                        start_date = item.get('startDate', '')
-                        if not title_text or not start_date:
-                            continue
-                        try:
-                            dt_clean = re.sub(r'[+-]\d{2}:\d{2}$', '', start_date)
-                            event_date = datetime.strptime(dt_clean[:16], '%Y-%m-%dT%H:%M')
-                        except Exception:
-                            continue
-                        if event_date < cutoff:
-                            continue
-                        key = f"{title_text.lower()}_{event_date.date()}"
-                        if key in seen:
-                            continue
-                        seen.add(key)
-                        loc_obj = item.get('location', {})
-                        location = "Raleigh-Durham area, NC"
-                        if isinstance(loc_obj, dict):
-                            venue = clean_text(loc_obj.get('name', ''))
-                            addr = loc_obj.get('address', {})
-                            if isinstance(addr, dict):
-                                city = addr.get('addressLocality', '')
-                                if city:
-                                    location = f"{venue}, {city}" if venue else city
-                            elif venue:
-                                location = venue
-                        found_jsonld.append({
-                            "id": create_event_id(title_text, event_date.isoformat(), source_name),
-                            "title": title_text,
-                            "date": event_date.isoformat(),
-                            "location": location,
-                            "description": clean_text(item.get('description', ''))[:200],
-                            "source": source_name,
-                            "url": item.get('url', url),
-                            "latitude": 35.9940,
-                            "longitude": -78.8986,
-                        })
-                except Exception:
-                    continue
-            if found_jsonld:
-                events.extend(found_jsonld)
-                log_info(f"  ✓ Found {len(found_jsonld)} events via JSON-LD")
-                break
-            # HTML fallback
-            for heading in soup.find_all(['h2', 'h3', 'h4']):
-                link = heading.find('a')
-                if not link:
-                    continue
-                title_text = clean_text(link.get_text())
-                if not title_text or len(title_text) < 4 or title_text.lower() in skip_titles:
-                    continue
-                event_url = link.get('href', url)
-                if event_url.startswith('/'):
-                    event_url = base_url + event_url
-                container = heading.parent or heading
-                block_text = container.get_text()
-                dm = date_re.search(block_text)
-                if not dm:
-                    continue
-                month = dm.group(1).title()
-                day = dm.group(2)
-                year = int(dm.group(3)) if dm.group(3) else datetime.now().year
-                tm = time_re.search(block_text)
-                event_date = parse_date_time(month, day, year=year, time_str=tm.group(1) if tm else "7:00 pm")
-                if not event_date or event_date < cutoff:
-                    continue
-                key = f"{title_text.lower()}_{event_date.date()}"
-                if key in seen:
-                    continue
-                seen.add(key)
-                events.append({
-                    "id": create_event_id(title_text, event_date.isoformat(), source_name),
-                    "title": title_text,
-                    "date": event_date.isoformat(),
-                    "location": "Raleigh-Durham area, NC",
-                    "description": "",
-                    "source": source_name,
-                    "url": event_url,
-                    "latitude": 35.9940,
-                    "longitude": -78.8986,
-                })
-            if events:
-                log_info(f"  ✓ Found {len(events)} events via HTML")
-                break
-        if not events:
-            log_warn("  ⚠ Indy Week: no events found")
+            time_text, _, where = clean_text(when_where.get_text(" ")).partition("|")
+            hour, minute = _parse_indy_time(time_text)
+            try:   # no year is given, so use the one that puts the date closest to today
+                event_date = min((datetime(y, int(day.group(1)), int(day.group(2)), hour, minute)
+                                  for y in (now.year - 1, now.year, now.year + 1)), key=lambda d: abs(d - now))
+            except ValueError:
+                continue
+            if event_date < now - timedelta(hours=2):
+                continue
+            where = where.strip()
+            lat, lon = next((xy for city, xy in cities.items() if where.lower().endswith(city)), cities["durham"])
+            link = box.select_one("a.uagb-infobox-cta-link[href^=http]")
+            events.append({
+                "id": create_event_id(title, event_date.isoformat(), source_name),
+                "title": title,
+                "date": event_date.isoformat(),
+                "location": where[:100] or "Triangle, NC",
+                "description": "",
+                "source": source_name,
+                "url": link["href"] if link else url,
+                "latitude": lat,
+                "longitude": lon,
+            })
+        log_info(f"  ✓ Found {len(events)} Indy Week events")
     except Exception as e:
         log_error(f"  ✗ Indy Week error: {e}")
     return events
@@ -973,63 +914,6 @@ async def scrape_lincoln_theatre(session: aiohttp.ClientSession) -> List[Dict]:
         log_info(f"  ✓ Found {len(events)} Lincoln Theatre events")
     except Exception as e:
         log_error(f"  ✗ Lincoln Theatre error: {e}")
-    return events
-
-
-async def scrape_raleigh_arts(session: aiohttp.ClientSession) -> List[Dict]:
-    """raleighnc.gov/arts — City of Raleigh Arts Commission events."""
-    log_info("Scraping Raleigh Arts Commission...")
-    events = []
-    source_name = "Raleigh Arts"
-    try:
-        url = "https://raleighnc.gov/arts/events"
-        html = await fetch_url(url, session) or await fetch_with_geekflare(url, session)
-        if not html:
-            return events
-        soup = BeautifulSoup(html, 'html.parser')
-        events = _parse_tribe_events(soup, source_name, url, "Raleigh, NC", 35.7796, -78.6382, "https://raleighnc.gov")
-        # JSON-LD fallback
-        if not events:
-            cutoff = datetime.now() - timedelta(hours=2)
-            seen = set()
-            for script in soup.find_all('script', type='application/ld+json'):
-                try:
-                    data = json.loads(script.string or '')
-                    items = data if isinstance(data, list) else [data]
-                    for item in items:
-                        if 'Event' not in item.get('@type', ''):
-                            continue
-                        title_text = clean_text(item.get('name', ''))
-                        start_date = item.get('startDate', '')
-                        if not title_text or not start_date:
-                            continue
-                        try:
-                            dt_clean = re.sub(r'[+-]\d{2}:\d{2}$', '', start_date)
-                            event_date = datetime.strptime(dt_clean[:16], '%Y-%m-%dT%H:%M')
-                        except Exception:
-                            continue
-                        if event_date < cutoff:
-                            continue
-                        key = f"{title_text.lower()}_{event_date.date()}"
-                        if key in seen:
-                            continue
-                        seen.add(key)
-                        events.append({
-                            "id": create_event_id(title_text, event_date.isoformat(), source_name),
-                            "title": title_text,
-                            "date": event_date.isoformat(),
-                            "location": "Raleigh, NC",
-                            "description": clean_text(item.get('description', ''))[:200],
-                            "source": source_name,
-                            "url": item.get('url', url),
-                            "latitude": 35.7796,
-                            "longitude": -78.6382,
-                        })
-                except Exception:
-                    continue
-        log_info(f"  ✓ Found {len(events)} events")
-    except Exception as e:
-        log_error(f"  ✗ Raleigh Arts error: {e}")
     return events
 
 
@@ -1483,71 +1367,46 @@ async def scrape_playmakers_theatre(session: aiohttp.ClientSession) -> List[Dict
 
 
 async def scrape_artspace_raleigh(session: aiohttp.ClientSession) -> List[Dict]:
-    """artspacenc.org — Artspace visual arts center, downtown Raleigh."""
+    """artspacenc.org — Artspace, downtown Raleigh, from its events feed (always the next 10)."""
     log_info("Scraping Artspace Raleigh...")
     events = []
     source_name = "Artspace Raleigh"
-    base_url = "https://artspacenc.org"
-    location = "Artspace, 201 E Davie St, Raleigh, NC"
     try:
-        html = await fetch_url(f"{base_url}/events/", session)
-        if not html:
-            return events
-        soup = BeautifulSoup(html, 'html.parser')
+        feed = await fetch_url("https://artspacenc.org/events/feed/", session, HONEST_HEADERS)
         cutoff = datetime.now() - timedelta(hours=2)
-        seen = set()
-        # Artspace format: <h4><a href="...">Title</a></h4>  followed by "17 May | 11:00 am"
-        day_month_re = re.compile(
-            r'(\d{1,2})\s+(January|February|March|April|May|June|July|August|September|October|November|December)'
-            r'(?:\s+(\d{4}))?\s*\|?\s*(\d{1,2}(?::\d{2})?\s*(?:am|pm))?',
-            re.IGNORECASE
-        )
-        for h4 in soup.find_all('h4'):
-            link = h4.find('a')
-            if not link:
+        for item in re.findall(r"<item>(.*?)</item>", feed or "", re.S):
+            def field(tag):
+                m = re.search(rf"<{tag}>(.*?)</{tag}>", item, re.S)
+                text = re.sub(r"^\s*<!\[CDATA\[(.*)\]\]>\s*$", r"\1", m.group(1), flags=re.S) if m else ""
+                return html_unescape(text).strip()
+            title = clean_text(re.sub(r"<[^>]+>", " ", field("title")))
+            if not title or re.search(r"\bclosed\b", title, re.I):   # holiday closures are listed too
                 continue
-            title_text = clean_text(link.get_text())
-            if not title_text or len(title_text) < 4:
+            try:
+                event_date = datetime.strptime(field("mec:startDate"), "%Y-%m-%d")
+            except ValueError:
                 continue
-            event_url = link.get('href', f"{base_url}/events/")
-            if event_url.startswith('/'):
-                event_url = base_url + event_url
-            # Search parent/grandparent text for date (date appears above h4 as preceding sibling)
-            block = h4.parent or h4
-            block_text = block.get_text()
-            dm = day_month_re.search(block_text)
-            if not dm and block.parent:
-                block_text = block.parent.get_text()
-                dm = day_month_re.search(block_text)
-            if not dm:
+            try:
+                start = datetime.strptime(field("mec:startHour").upper(), "%I:%M %p")
+                event_date = event_date.replace(hour=start.hour, minute=start.minute)
+            except ValueError:   # all day
+                event_date = event_date.replace(hour=19)
+            if event_date < cutoff:
                 continue
-            day = dm.group(1)
-            month = dm.group(2).title()
-            year = int(dm.group(3)) if dm.group(3) else datetime.now().year
-            time_str = dm.group(4) if dm.group(4) else "11:00 am"
-            event_date = parse_date_time(month, day, year=year, time_str=time_str)
-            if not event_date or event_date < cutoff:
-                continue
-            key = f"{title_text.lower()}_{event_date.date()}"
-            if key in seen:
-                continue
-            seen.add(key)
             events.append({
-                "id": create_event_id(title_text, event_date.isoformat(), source_name),
-                "title": title_text,
+                "id": create_event_id(title, event_date.isoformat(), source_name),
+                "title": title,
                 "date": event_date.isoformat(),
-                "location": location,
+                "location": "Artspace, 201 E Davie St, Raleigh, NC",
                 "description": "",
                 "source": source_name,
-                "url": event_url,
-                "latitude": 35.7762,
-                "longitude": -78.6357,
+                "url": field("link") or "https://artspacenc.org/calendar/",
+                "latitude": 35.7773,
+                "longitude": -78.6358,
             })
-        if not events:
-            events = _parse_tribe_events(soup, source_name, f"{base_url}/events/", location, 35.7762, -78.6357, base_url)
         log_info(f"  ✓ Found {len(events)} Artspace events")
     except Exception as e:
-        log_error(f"  ✗ Artspace Raleigh error: {e}")
+        log_error(f"  ✗ Artspace error: {e}")
     return events
 
 
@@ -1972,7 +1831,6 @@ async def main():
         ("NC Museum of Art",        scrape_nc_museum_of_art),
         ("Cat's Cradle",            scrape_cats_cradle),
         ("Lincoln Theatre",         scrape_lincoln_theatre),
-        ("Raleigh Arts",            scrape_raleigh_arts),
         ("Duke Events",             scrape_duke_events),
         ("UNC Events",              scrape_unc_events),
         ("NC State Events",         scrape_nc_state_events),
@@ -2027,12 +1885,15 @@ async def main():
     ]
     print(f"  • Filtered to {len(all_events)} future events (next 365 days)")
 
+    # Sources that are exempt from regression alerts (expected to be 0 sometimes)
+    exempt = {"Manual Events", "Eventbrite Triangle", "Indy Week"}
+
     # Update consecutive-zero-strike counters
     current_strikes: Dict[str, int] = {}
     for name, _ in scrapers:
         count = source_counts.get(name, 0)
         # Keep counting once a source is down (its previous count is 0 from then on).
-        if count == 0 and (prev_counts.get(name, 0) >= 3 or zero_strikes.get(name, 0) > 0):
+        if count == 0 and name not in exempt and (prev_counts.get(name, 0) >= 3 or zero_strikes.get(name, 0) > 0):
             current_strikes[name] = zero_strikes.get(name, 0) + 1
         else:
             current_strikes[name] = 0
@@ -2053,9 +1914,6 @@ async def main():
     print(f"\n✓ Saved {len(all_events)} events → triangle_happenings.json")
 
     # ── Health report ─────────────────────────────────────────────
-    # Sources that are exempt from regression alerts (expected to be 0 sometimes)
-    exempt = {"Manual Events", "Eventbrite Triangle"}
-
     regressions = []
     print("\n" + "=" * 60)
     print("SCRAPER HEALTH REPORT")
