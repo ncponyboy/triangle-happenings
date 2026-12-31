@@ -31,6 +31,10 @@ GEEKFLARE_API_KEY = os.environ.get("GEEKFLARE_API_KEY", "")
 NPS_API_KEY       = os.environ.get("NPS_API_KEY", "")
 
 OUTPUT_FILE       = os.path.join(os.path.dirname(__file__), "..", "triangle_happenings.json")
+# Some sites reject requests that claim to be a browser but accept an honest client name.
+HONEST_HEADERS    = {"User-Agent": "TriangleHappenings/1.0 (event listings)"}
+VISIT_RALEIGH_MAX_PAGES = 60    # event pages read per run
+VISIT_RALEIGH_DELAY     = 2     # seconds between pages (their robots.txt Crawl-delay)
 MANUAL_EVENTS_FILE = os.path.join(os.path.dirname(__file__), "..", "manual_events.json")
 
 
@@ -463,59 +467,68 @@ def _parse_show_run_events(html: str, source_name: str, default_location: str,
 # ─────────────────────────────────────────────
 
 async def scrape_visit_raleigh(session: aiohttp.ClientSession) -> List[Dict]:
-    """visitraleigh.com — official Raleigh CVB events calendar."""
+    """visitraleigh.com — official Raleigh CVB events calendar.
+
+    The events page builds its list in the browser from a feed that refuses outside requests, so
+    this reads the published sitemap and the structured data on each event page instead. Events
+    found on earlier runs are kept while still listed; only the newest unseen pages are fetched."""
     log_info("Scraping Visit Raleigh...")
     events = []
     source_name = "Visit Raleigh"
     base_url = "https://www.visitraleigh.com"
-    ical_url = f"{base_url}/events/?ical=1"
     try:
-        raw = await fetch_url(ical_url, session)
-        if raw and 'BEGIN:VCALENDAR' in raw:
-            events = parse_ical_feed(raw, source_name, "Raleigh, NC", 35.7796, -78.6382, f"{base_url}/events/")
-            if events:
-                log_info(f"  ✓ Found {len(events)} events via iCal")
-                return events
-        # Fallback: scrape HTML events listing
-        html = await fetch_url(f"{base_url}/events/", session) or await fetch_with_geekflare(f"{base_url}/events/", session)
-        if not html:
+        sitemap = await fetch_url(f"{base_url}/sitemap.xml", session, HONEST_HEADERS)
+        listed = {}   # url -> event number (higher = added more recently)
+        for url, number in re.findall(r"<loc>\s*(https://www\.visitraleigh\.com/event/[^<\s]+?/(\d+)/)\s*</loc>", sitemap or ""):
+            listed[html_unescape(url)] = int(number)
+        if not listed:
+            log_warn("Visit Raleigh: no events in the sitemap")
             return events
-        soup = BeautifulSoup(html, 'html.parser')
-        events = _parse_tribe_events(soup, source_name, f"{base_url}/events/", "Raleigh, NC", 35.7796, -78.6382, base_url)
-        if not events:
-            # JSON-LD fallback
-            for script in soup.find_all('script', type='application/ld+json'):
+        now = datetime.now()
+        cutoff = now - timedelta(hours=2)
+        try:
+            with open(OUTPUT_FILE) as f:
+                previous = json.load(f).get("events", [])
+        except Exception:
+            previous = []
+        events = [e for e in previous if e.get("source") == source_name and e.get("url") in listed
+                  and datetime.fromisoformat(e["date"]) >= cutoff]
+        known = {e["url"] for e in events}
+        kept = len(events)
+        fresh = sorted((u for u in listed if u not in known), key=listed.get, reverse=True)
+        for n, url in enumerate(fresh[:VISIT_RALEIGH_MAX_PAGES]):
+            if n:
+                await asyncio.sleep(VISIT_RALEIGH_DELAY)
+            page = await fetch_url(url, session, HONEST_HEADERS)
+            for script in BeautifulSoup(page or "", "html.parser").find_all("script", type="application/ld+json"):
                 try:
-                    data = json.loads(script.string or '')
-                    items = data if isinstance(data, list) else [data]
-                    for item in items:
-                        if 'Event' not in item.get('@type', ''):
-                            continue
-                        title_text = clean_text(item.get('name', ''))
-                        start_date = item.get('startDate', '')
-                        if not title_text or not start_date:
-                            continue
-                        try:
-                            dt_clean = re.sub(r'[+-]\d{2}:\d{2}$', '', start_date)
-                            event_date = datetime.strptime(dt_clean[:16], '%Y-%m-%dT%H:%M')
-                        except Exception:
-                            continue
-                        if event_date < datetime.now() - timedelta(hours=2):
-                            continue
-                        events.append({
-                            "id": create_event_id(title_text, event_date.isoformat(), source_name),
-                            "title": title_text,
-                            "date": event_date.isoformat(),
-                            "location": "Raleigh, NC",
-                            "description": clean_text(item.get('description', ''))[:200],
-                            "source": source_name,
-                            "url": item.get('url', f"{base_url}/events/"),
-                            "latitude": 35.7796,
-                            "longitude": -78.6382,
-                        })
+                    data = json.loads(script.string or "")
+                    item = next(x for x in data.get("@graph", [data]) if x.get("@type") == "Event")
+                    # Only the day is published; 7 PM matches how other date-only events are stored.
+                    event_date = datetime.strptime(item["startDate"][:10], "%Y-%m-%d").replace(hour=19)
+                    title = clean_text(item["name"])
                 except Exception:
                     continue
-        log_info(f"  ✓ Found {len(events)} events")
+                if not title or event_date < cutoff or "Cancelled" in item.get("eventStatus", ""):
+                    continue
+                place = item.get("location") or {}
+                address = place.get("address") or {}
+                geo = place.get("geo") or {}
+                where = ", ".join(x for x in (place.get("name"), address.get("streetAddress"),
+                                              address.get("addressLocality")) if x)
+                events.append({
+                    "id": create_event_id(title, event_date.isoformat(), source_name),
+                    "title": title,
+                    "date": event_date.isoformat(),
+                    "location": clean_text(where)[:100] or "Raleigh, NC",
+                    "description": clean_text(item.get("description") or "")[:200],
+                    "source": source_name,
+                    "url": url,
+                    "latitude": float(geo.get("latitude") or 35.7796),
+                    "longitude": float(geo.get("longitude") or -78.6382),
+                })
+                break
+        log_info(f"  ✓ Found {len(events)} events ({kept} kept, {len(events) - kept} new)")
     except Exception as e:
         log_error(f"  ✗ Visit Raleigh error: {e}")
     return events
@@ -869,6 +882,53 @@ async def scrape_chapelboro(session: aiohttp.ClientSession) -> List[Dict]:
     return events
 
 
+def _parse_dpac_list(html: str, seen: set) -> List[Dict]:
+    """DPAC's event cards: one entry per show, dated its first (or next) performance day."""
+    events = []
+    now = datetime.now()
+    today = now.replace(hour=0, minute=0, second=0, microsecond=0)
+    for card in BeautifulSoup(html, "html.parser").select(".eventItem"):
+        link = card.select_one(".title a[href]")
+        date_el = card.select_one(".date")
+        if not link or not date_el:
+            continue
+        days = []
+        for part in date_el.select(".m-date__rangeFirst, .m-date__rangeLast, .m-date__singleDate") or [date_el]:
+            m = re.search(r"([A-Z][a-z]{2})[a-z]*\s+(\d{1,2})(?:\s*,\s*(\d{4}))?", part.get_text(" ", strip=True))
+            if m:
+                days.append(m.groups())
+        try:
+            last_year = int(days[-1][2])
+            end = datetime.strptime(f"{days[-1][0]} {days[-1][1]} {last_year}", "%b %d %Y")
+            start = datetime.strptime(f"{days[0][0]} {days[0][1]} {days[0][2] or last_year}", "%b %d %Y")
+        except Exception:
+            continue
+        if start > end:   # "Dec 30 — Jan 2, 2027"
+            start = start.replace(year=start.year - 1)
+        if end < today:
+            continue
+        # The list has no show times; 7:30 PM is DPAC's usual curtain.
+        event_date = max(start, today).replace(hour=19, minute=30)
+        title = clean_text(link.get_text())
+        url = link["href"]
+        if not title or url in seen:
+            continue
+        seen.add(url)
+        tagline = card.select_one(".tagline")
+        events.append({
+            "id": create_event_id(title, event_date.isoformat(), "DPAC"),
+            "title": title,
+            "date": event_date.isoformat(),
+            "location": "DPAC, 123 Vivian St, Durham, NC",
+            "description": clean_text(tagline.get_text())[:200] if tagline else "",
+            "source": "DPAC",
+            "url": url,
+            "latitude": 35.9942,
+            "longitude": -78.9030,
+        })
+    return events
+
+
 async def scrape_dpac(session: aiohttp.ClientSession) -> List[Dict]:
     """dpacnc.com — Durham Performing Arts Center."""
     log_info("Scraping DPAC (Durham PAC)...")
@@ -876,6 +936,30 @@ async def scrape_dpac(session: aiohttp.ClientSession) -> List[Dict]:
     source_name = "DPAC"
     base_url = "https://www.dpacnc.com"
     try:
+        listing = await fetch_url(f"{base_url}/events/", session, HONEST_HEADERS)
+        if listing:
+            urls: set = set()
+            events = _parse_dpac_list(listing, urls)
+            for offset in range(12, 121, 12):   # the page's "load more" batches
+                batch = []
+                for attempt in range(3):   # the site sometimes returns an empty batch by mistake
+                    if attempt:
+                        await asyncio.sleep(2)
+                    more = await fetch_url(f"{base_url}/events/events_ajax/{offset}?category=0&venue=0&team=0"
+                                           f"&exclude=&per_page=12&came_from_page=event-list-page",
+                                           session, HONEST_HEADERS)
+                    try:
+                        batch = _parse_dpac_list(json.loads(more), urls) if more else []
+                    except ValueError:
+                        batch = []
+                    if batch:
+                        break
+                if not batch:
+                    break
+                events.extend(batch)
+            if events:
+                log_info(f"  ✓ Found {len(events)} events via event list")
+                return events
         ical_raw = await fetch_url(f"{base_url}/events/?ical=1", session)
         if ical_raw and 'BEGIN:VCALENDAR' in ical_raw:
             events = parse_ical_feed(
