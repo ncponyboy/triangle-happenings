@@ -102,6 +102,22 @@ def parse_date_time(month: str, day: str, year: int = None, time_str: str = "7pm
         return None
 
 
+REPEATS_KEPT = 2   # upcoming dates shown for an event that repeats at the same place
+SPORTS = {"Durham Bulls", "Carolina Hurricanes"}   # same matchup, but every game is its own event
+
+
+def trim_repeats(events: List[Dict]) -> tuple:
+    """Split date-sorted events into (shown, trimmed), showing only the next few dates of tours,
+    classes and other listings that repeat. Later dates move up as earlier ones pass."""
+    shown, trimmed, seen = [], [], {}
+    for event in events:
+        key = tuple(re.sub(r"\W+", " ", event[k].lower()).strip() for k in ("title", "location"))
+        seen[key] = seen.get(key, 0) + 1
+        keep = event["source"] in SPORTS or seen[key] <= REPEATS_KEPT
+        (shown if keep else trimmed).append(event)
+    return shown, trimmed
+
+
 def deduplicate_events(events: List[Dict]) -> List[Dict]:
     if not events:
         return []
@@ -499,7 +515,8 @@ async def _scrape_event_pages(session: aiohttp.ClientSession, source_name: str, 
     cutoff = datetime.now() - timedelta(hours=2)
     try:
         with open(OUTPUT_FILE) as f:
-            previous = json.load(f).get("events", [])
+            saved = json.load(f)
+            previous = saved.get("events", []) + saved.get("trimmed_events", [])
     except Exception:
         previous = []
     urls = set(listed)
@@ -1849,6 +1866,8 @@ async def main():
         and datetime.fromisoformat(e["date"]) <= cutoff
     ]
     print(f"  • Filtered to {len(all_events)} future events (next 365 days)")
+    all_events, trimmed = trim_repeats(all_events)
+    print(f"  • Trimmed {len(trimmed)} later dates of repeating events")
 
     # Sources that are exempt from regression alerts (expected to be 0 sometimes)
     exempt = {"Manual Events", "Eventbrite Triangle", "Indy Week"}
@@ -1870,6 +1889,8 @@ async def main():
         "sources": [name for name, _ in scrapers],
         "source_counts": source_counts,
         "zero_strikes": current_strikes,
+        # Not shown in the app; saved so these pages aren't downloaded again every run
+        "trimmed_events": [e for e in trimmed if e["source"] in ("Visit Raleigh", "Visit Durham")],
     }
 
     os.makedirs(os.path.dirname(os.path.abspath(OUTPUT_FILE)), exist_ok=True)
