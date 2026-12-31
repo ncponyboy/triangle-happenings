@@ -19,7 +19,6 @@ import random
 import re
 from datetime import datetime, timedelta
 from typing import Dict, List, Optional
-from urllib.parse import urlencode
 
 import aiohttp
 from bs4 import BeautifulSoup
@@ -31,7 +30,6 @@ from html import unescape as html_unescape
 GEEKFLARE_API_URL = "https://api.geekflare.com/webscraping"
 GEEKFLARE_API_KEY = os.environ.get("GEEKFLARE_API_KEY", "")
 NPS_API_KEY       = os.environ.get("NPS_API_KEY", "")
-TICKETMASTER_API_KEY = os.environ.get("TICKETMASTER_API_KEY", "")
 
 OUTPUT_FILE       = os.path.join(os.path.dirname(__file__), "..", "triangle_happenings.json")
 # Some sites reject requests that claim to be a browser but accept an honest client name.
@@ -1610,66 +1608,6 @@ async def scrape_red_hat_amphitheater(session: aiohttp.ClientSession) -> List[Di
     return events
 
 
-async def scrape_the_ritz(session: aiohttp.ClientSession) -> List[Dict]:
-    """The Ritz, Raleigh music venue, from Ticketmaster's official Discovery API.
-
-    ritzraleigh.com blocks automated visitors, so this uses the ticket seller's public API.
-    Needs a free key from developer.ticketmaster.com in the TICKETMASTER_API_KEY secret."""
-    log_info("Scraping The Ritz (Raleigh)...")
-    events = []
-    source_name = "The Ritz"
-    api = "https://app.ticketmaster.com/discovery/v2"
-    if not TICKETMASTER_API_KEY:
-        log_warn("TICKETMASTER_API_KEY not set — skipping The Ritz")
-        return events
-
-    async def call(path: str, **params) -> Dict:
-        # Not fetch_url: it logs addresses, and this one contains the key.
-        response = await session.get(f"{api}/{path}?{urlencode({**params, 'apikey': TICKETMASTER_API_KEY})}",
-                                     headers=HONEST_HEADERS, timeout=aiohttp.ClientTimeout(total=20))
-        body = await response.text()
-        if response.status != 200:
-            raise RuntimeError(f"Ticketmaster returned {response.status}")
-        return json.loads(body).get("_embedded", {})
-
-    try:
-        venues = (await call("venues.json", keyword="Ritz", stateCode="NC", countryCode="US", size=50)).get("venues", [])
-        venue_ids = [v["id"] for v in venues if "ritz" in v.get("name", "").lower()
-                     and v.get("city", {}).get("name", "").lower() == "raleigh"]
-        if not venue_ids:
-            log_warn("The Ritz: venue not found on Ticketmaster")
-            return events
-        found = (await call("events.json", venueId=",".join(venue_ids), size=100, sort="date,asc")).get("events", [])
-        cutoff = datetime.now() - timedelta(hours=2)
-        seen = set()
-        for item in found:
-            dates = item.get("dates", {})
-            start = dates.get("start", {})
-            title = clean_text(item.get("name", ""))
-            if not title or not start.get("localDate") or dates.get("status", {}).get("code") == "cancelled":
-                continue
-            event_date = datetime.strptime(f"{start['localDate']} {(start.get('localTime') or '20:00')[:5]}", "%Y-%m-%d %H:%M")
-            key = f"{title.lower()}_{event_date.date()}"
-            if event_date < cutoff or key in seen:
-                continue
-            seen.add(key)
-            events.append({
-                "id": create_event_id(title, event_date.isoformat(), source_name),
-                "title": title,
-                "date": event_date.isoformat(),
-                "location": "The Ritz, 2820 Industrial Dr, Raleigh, NC",
-                "description": "",
-                "source": source_name,
-                "url": item.get("url") or "https://www.ritzraleigh.com",
-                "latitude": 35.8468,
-                "longitude": -78.6379,
-            })
-        log_info(f"  ✓ Found {len(events)} The Ritz events")
-    except Exception as e:
-        log_error(f"  ✗ The Ritz error: {type(e).__name__}: {str(e).replace(TICKETMASTER_API_KEY, '***')}")
-    return events
-
-
 async def scrape_motorco(session: aiohttp.ClientSession) -> List[Dict]:
     """motorcomusic.com — Motorco Music Hall, Durham."""
     log_info("Scraping Motorco Music Hall (Durham)...")
@@ -1843,7 +1781,6 @@ async def main():
         ("Carolina Hurricanes",     scrape_carolina_hurricanes),
         ("Booth Amphitheatre",      scrape_booth_amphitheatre),
         ("Red Hat Amphitheater",    scrape_red_hat_amphitheater),
-        ("The Ritz",                scrape_the_ritz),
     ]
 
     # Load previous source counts and zero-strike counts for regression detection
