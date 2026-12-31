@@ -1,28 +1,6 @@
 {
   "events": [
     {
-      "id": "4754b5efe358",
-      "title": "Infectious Diseases Case Conference",
-      "date": "2026-12-31T12:00:00",
-      "location": "Hanes House 160",
-      "description": "In this weekly clinical conference, fellows present cases from the inpatient consult services followed by a review of literature supporting key clinical questions raised in the case. This is a highly ",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "d0f410497d8f",
-      "title": "Secrets of Great Salt Lake",
-      "date": "2026-12-31T12:30:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/49189/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
       "id": "2ae9bcb38a36",
       "title": "Dune: Part Three",
       "date": "2026-12-31T14:00:00",
@@ -34,6 +12,39 @@
       "longitude": -78.635
     },
     {
+      "id": "d0ec77a3ffce",
+      "title": "NYE with Fast Lane",
+      "date": "2026-12-31T19:00:00",
+      "location": "Abbey Road Tavern & Grill - Cary, 1195 W. Chatham St., Cary",
+      "description": "Come ring in 2027 with Fast Lane at a New Year's Eve Party for the ages!",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/nye-with-fast-lane/113850/",
+      "latitude": 35.7706294,
+      "longitude": -78.8069823
+    },
+    {
+      "id": "842b9d1b91d1",
+      "title": "Last Call 2026",
+      "date": "2026-12-31T19:00:00",
+      "location": "Cannonball Music Hall, 2304 Atlantic Ave, Raleigh",
+      "description": "2026 was... a year. We're throwing one last party to send this year packing and brace ourselves for whatever comes next. No resolutions. No expectations. No pressure to become a better person at midni",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/last-call-2026/113841/",
+      "latitude": 35.8106412,
+      "longitude": -78.6188405
+    },
+    {
+      "id": "c9d6ed5e1835",
+      "title": "MASQUEREDD: A REDDHEDD New Year's Eve Experience",
+      "date": "2026-12-31T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "Step into the unexpected as REDDHEDD transforms The Pour House into an underground masquerade for New Year's Eve. MASQUEREDD brings together alternative and hyper pop music, underground sounds, and cr",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/masqueredd%3a-a-reddhedd-new-years-eve-experience/113811/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
+    },
+    {
       "id": "22b736cb2f54",
       "title": "Museum Admission",
       "date": "2026-12-31T19:00:00",
@@ -43,6 +54,17 @@
       "url": "https://marbleskidsmuseum.org/event/48912/",
       "latitude": 35.776,
       "longitude": -78.635
+    },
+    {
+      "id": "c319159422e4",
+      "title": "MAMMA MIA!",
+      "date": "2026-12-31T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "WRAL's Greatest Hits of Broadway | Presented by WakeMed",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/mamma-mia-2026",
+      "latitude": 35.9942,
+      "longitude": -78.903
     },
     {
       "id": "98b283ce1561",
@@ -78,6 +100,127 @@
       "longitude": -78.8986
     },
     {
+      "id": "0ead22f41aa3",
+      "title": "Dune: Part Three",
+      "date": "2027-01-01T14:30:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/47986/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "e0d9ec9d1389",
+      "title": "Big Something After Party w/ Dr. Bacon",
+      "date": "2027-01-01T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "Dr. Bacon is a 4 Piece touring Appalachian Rock, Funk, Grass and Soul band. Blending diverse instrumentation, inspirations, and influence allows the band to perform a synthesis of styles creating a un",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/big-something-after-party-w-dr-bacon/113812/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
+    },
+    {
+      "id": "139ce6eb5f8e",
+      "title": "Dune: Part Three",
+      "date": "2027-01-02T10:30:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/47989/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "7598a4e82a13",
+      "title": "Magic Tree House Space Mission",
+      "date": "2027-01-02T10:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-322/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "2d7075b1aa93",
+      "title": "Earthquakes, Volcanoes, and Tsunamis",
+      "date": "2027-01-02T12:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/earthquakes-volcanoes-and-tsunamis-194/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "160b3da1dacb",
+      "title": "Supermassive Black Holes",
+      "date": "2027-01-02T13:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/supermassive-black-holes-157/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "0771a05063ab",
+      "title": "The Longest Night: A Winter\u2019s Tale",
+      "date": "2027-01-02T15:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-152/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "64644b260f4e",
+      "title": "Carolina Skies",
+      "date": "2027-01-02T16:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-558/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "18e5b6ca9faf",
+      "title": "The Hangover - New Year Still Lit",
+      "date": "2027-01-02T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "Who said the New Year's celebrations had to end on January 1st? INVITE ONLY returns to The Pour House for our first experience of 2027. We're bringing together four DJs, a room full of good people, an",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/the-hangover-new-year-still-lit/113813/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
+    },
+    {
+      "id": "6436ce2bf5a4",
+      "title": "Winter Wonder Weeks",
+      "date": "2027-01-02T19:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49315/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "e0c435f612f2",
+      "title": "Museum Admission",
+      "date": "2027-01-02T19:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/48940/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
       "id": "a6f764b8895c",
       "title": "Carolina Hurricanes vs. Nashville",
       "date": "2027-01-02T19:00:00",
@@ -100,6 +243,17 @@
       "longitude": -78.8986
     },
     {
+      "id": "085ff3b3650e",
+      "title": "Dune: Part Three",
+      "date": "2027-01-03T10:30:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/47995/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
       "id": "84729aa921c2",
       "title": "University Worship",
       "date": "2027-01-03T11:00:00",
@@ -120,6 +274,61 @@
       "url": "https://calendar.duke.edu",
       "latitude": 35.994,
       "longitude": -78.8986
+    },
+    {
+      "id": "b0961b42c8b7",
+      "title": "Mars: The Ultimate Voyage",
+      "date": "2027-01-03T13:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/mars-the-ultimate-voyage-231/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "95f433e53f19",
+      "title": "The Longest Night: A Winter\u2019s Tale",
+      "date": "2027-01-03T15:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-153/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "e8f6c68e9a18",
+      "title": "Carolina Skies",
+      "date": "2027-01-03T16:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-559/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "db0105fac1d3",
+      "title": "Winter Wonder Weeks",
+      "date": "2027-01-03T19:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49316/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "6dc08dfd9ee3",
+      "title": "Museum Admission",
+      "date": "2027-01-03T19:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/48941/",
+      "latitude": 35.776,
+      "longitude": -78.635
     },
     {
       "id": "2c1cf8246da6",
@@ -153,6 +362,17 @@
       "url": "https://calendar.duke.edu",
       "latitude": 35.994,
       "longitude": -78.8986
+    },
+    {
+      "id": "823d028957c8",
+      "title": "Museum Admission",
+      "date": "2027-01-04T19:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/48875/",
+      "latitude": 35.776,
+      "longitude": -78.635
     },
     {
       "id": "35c547fd23e0",
@@ -199,6 +419,17 @@
       "longitude": -78.8986
     },
     {
+      "id": "9174c7134600",
+      "title": "Cities of the Future 3D",
+      "date": "2027-01-05T10:15:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49294/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
       "id": "71cc07716aba",
       "title": "Ancient Nubia Private Curator-Led Exhibition Tour",
       "date": "2027-01-05T11:00:00",
@@ -221,6 +452,17 @@
       "longitude": -78.8986
     },
     {
+      "id": "58591f59ef4a",
+      "title": "Secrets of Great Salt Lake",
+      "date": "2027-01-05T11:15:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49295/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
       "id": "02ec55b9d064",
       "title": "RNHD seminar | Cook: Cell cycle control and replication dynamics",
       "date": "2027-01-05T11:30:00",
@@ -230,6 +472,39 @@
       "url": "https://calendar.duke.edu",
       "latitude": 35.994,
       "longitude": -78.8986
+    },
+    {
+      "id": "89e1e7fd6cfc",
+      "title": "Wild Rescue 3D",
+      "date": "2027-01-05T12:15:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49296/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "fd90ed51751d",
+      "title": "Superhuman Body 3D",
+      "date": "2027-01-05T13:15:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49297/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "5bd21c17b3cb",
+      "title": "Dune: Part Three",
+      "date": "2027-01-05T14:30:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/48001/",
+      "latitude": 35.776,
+      "longitude": -78.635
     },
     {
       "id": "8a940c00ed50",
@@ -254,6 +529,39 @@
       "longitude": -78.8986
     },
     {
+      "id": "12fcf882092f",
+      "title": "Carolina Science Cafe: Water Quality in North Carolina",
+      "date": "2027-01-05T18:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "@ Perspectives on Water Quality in North Carolina: Then, Now, and What We Can Do Moving Forward Mark your calendars! Carolina Science Caf\u00e9 kicks off a new year with environmental toxicologist Kennedy ",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/carolina-science-cafe-jan27/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "13bc603c58e1",
+      "title": "Trivia in Apex",
+      "date": "2027-01-05T19:00:00",
+      "location": "Abbey Road Tavern & Grill - Apex, 1700 Center St., Apex",
+      "description": "Not Rocket Science trivia in Apex! Assemble your crew & win some gift cards!",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/trivia-in-apex/113857/",
+      "latitude": 35.7252754,
+      "longitude": -78.8274764
+    },
+    {
+      "id": "a61b271f128b",
+      "title": "Musis Bingo",
+      "date": "2027-01-05T19:00:00",
+      "location": "Abbey Road Tavern & Grill - Cary, 1195 W. Chatham St., Cary",
+      "description": "Join DJ NYCE Danger the Entertainer for a fun-filled evening of Music Bingo. Spanning all genres, test your music knowledge & win prizes, gift cards, & so much more! Karaoke to follow after music bing",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/musis-bingo/113848/",
+      "latitude": 35.7706294,
+      "longitude": -78.8069823
+    },
+    {
       "id": "7ed4ef7db53c",
       "title": "Open Registration: Duke Industry Statistics Symposium",
       "date": "2027-01-05T19:00:00",
@@ -263,6 +571,17 @@
       "url": "https://sites.duke.edu/diss/",
       "latitude": 35.994,
       "longitude": -78.8986
+    },
+    {
+      "id": "8b33c9a8d154",
+      "title": "Museum Admission",
+      "date": "2027-01-05T19:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/48893/",
+      "latitude": 35.776,
+      "longitude": -78.635
     },
     {
       "id": "14de06c85b11",
@@ -340,6 +659,28 @@
       "url": "https://ncartmuseum.org/event/whats-in-the-box-10/",
       "latitude": 35.8027,
       "longitude": -78.6893
+    },
+    {
+      "id": "af2a5564cbdf",
+      "title": "Secrets of Great Salt Lake",
+      "date": "2027-01-06T10:15:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49298/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
+      "id": "0332c7b761e6",
+      "title": "Wild Rescue 3D",
+      "date": "2027-01-06T11:15:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49299/",
+      "latitude": 35.776,
+      "longitude": -78.635
     },
     {
       "id": "36da0cb54748",
@@ -441,6 +782,17 @@
       "longitude": -78.8986
     },
     {
+      "id": "0219b4c0fd4f",
+      "title": "Dune: Part Three",
+      "date": "2027-01-06T17:40:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/48000/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
       "id": "2482fae06e42",
       "title": "End Paper: Using Comics to Tell the Story of Trauma with Kayla E.",
       "date": "2027-01-06T18:00:00",
@@ -452,6 +804,39 @@
       "longitude": -78.6893
     },
     {
+      "id": "f3319a39d619",
+      "title": "Trivia in Morrisville",
+      "date": "2027-01-06T19:00:00",
+      "location": "Abbey Road Tavern & Grill - Morrisville, 1101 Market Center Dr, Morrisville",
+      "description": "Not Rocket Science! Bring your team and win some gift cards!",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/trivia-in-morrisville/113866/",
+      "latitude": 35.80766,
+      "longitude": -78.8143353
+    },
+    {
+      "id": "b3731fd72ad2",
+      "title": "Music Bingo with DJ NYCE Danger the Entertainer",
+      "date": "2027-01-06T19:00:00",
+      "location": "Abbey Road Tavern & Grill - Apex, 1700 Center St., Apex",
+      "description": "DJ NYCE Danger the Entertainer for a fun-filled evening of Music Bingo. Spanning all genres, test your music knowledge & win prizes, gift cards, & so much more!",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/music-bingo-with-dj-nyce-danger-the-entertainer/113856/",
+      "latitude": 35.7252754,
+      "longitude": -78.8274764
+    },
+    {
+      "id": "518d83d9f8ae",
+      "title": "Open Mic Night",
+      "date": "2027-01-06T19:00:00",
+      "location": "Abbey Road Tavern & Grill - Cary, 1195 W. Chatham St., Cary",
+      "description": "Join us every Wednesday night in Cary at 8pm for Open Mic night hosted by the one and only Karl Mann! Look for the handsome man in the hat & tie to sign up or just come by enjoy local artists showcasi",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/open-mic-night/113846/",
+      "latitude": 35.7706294,
+      "longitude": -78.8069823
+    },
+    {
       "id": "c92b0393043e",
       "title": "Created Equal",
       "date": "2027-01-06T19:00:00",
@@ -461,6 +846,17 @@
       "url": "https://calendar.duke.edu",
       "latitude": 35.994,
       "longitude": -78.8986
+    },
+    {
+      "id": "63780bdf1df0",
+      "title": "Museum Admission",
+      "date": "2027-01-06T19:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/48894/",
+      "latitude": 35.776,
+      "longitude": -78.635
     },
     {
       "id": "b2b109c1bfcd",
@@ -485,6 +881,17 @@
       "longitude": -78.8986
     },
     {
+      "id": "7e7cc0a21bb7",
+      "title": "Wild Rescue 3D",
+      "date": "2027-01-07T10:15:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49322/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
       "id": "1b249d285736",
       "title": "Public Tour",
       "date": "2027-01-07T13:00:00",
@@ -496,6 +903,39 @@
       "longitude": -78.6893
     },
     {
+      "id": "668d302beeed",
+      "title": "Music Bingo with DJ NYCE Danger the Entertainer",
+      "date": "2027-01-07T19:00:00",
+      "location": "Abbey Road Tavern & Grill - Morrisville, 1101 Market Center Dr, Morrisville",
+      "description": "Join DJ NYCE Danger the Entertainer for a fun-filled evening of Music Bingo. Spanning all genres, test your music knowledge & win prizes, gift cards, & so much more!",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/music-bingo-with-dj-nyce-danger-the-entertainer/113860/",
+      "latitude": 35.80766,
+      "longitude": -78.8143353
+    },
+    {
+      "id": "62e733a85692",
+      "title": "Trivia in Cary",
+      "date": "2027-01-07T19:00:00",
+      "location": "Abbey Road Tavern & Grill - Cary, 1195 W. Chatham St., Cary",
+      "description": "Not Rocket Science Trivia! Assemble your crew & win gift cards!",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/trivia-in-cary/113849/",
+      "latitude": 35.7706294,
+      "longitude": -78.8069823
+    },
+    {
+      "id": "adce80d3cd7c",
+      "title": "Shindig w/ Satanic War Machine, Glass, and Crooked Cult",
+      "date": "2027-01-07T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "Shindig w/ Satanic War Machine, Glass, and Crooked Cult are coming to the Pour House.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/shindig-w-satanic-war-machine-glass-and-crooked-cult/113814/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
+    },
+    {
       "id": "f1bb195e8525",
       "title": "Patron Party 2027: Gems, Jazz, and the Crown Jewels",
       "date": "2027-01-07T19:00:00",
@@ -505,6 +945,17 @@
       "url": "https://ncartmuseum.org/event/patron-party-2027-gems-jazz-and-the-crown-jewels/",
       "latitude": 35.8027,
       "longitude": -78.6893
+    },
+    {
+      "id": "d4c0ceba76e7",
+      "title": "Museum Admission",
+      "date": "2027-01-07T19:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/48913/",
+      "latitude": 35.776,
+      "longitude": -78.635
     },
     {
       "id": "6d10714e3e11",
@@ -538,6 +989,50 @@
       "url": "https://ncartmuseum.org/event/in-the-moment-cultural-activities-for-the-memory-community-8/",
       "latitude": 35.8027,
       "longitude": -78.6893
+    },
+    {
+      "id": "7f6b107281fd",
+      "title": "We Are Stars",
+      "date": "2027-01-08T15:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/we-are-stars-234/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "79dcf3397dac",
+      "title": "One Sky, Many Eyes",
+      "date": "2027-01-08T16:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/one-sky-many-eyes-202/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "f0987ff60321",
+      "title": "Zach Burrus",
+      "date": "2027-01-08T19:00:00",
+      "location": "Abbey Road Tavern & Grill - Morrisville, 1101 Market Center Dr, Morrisville",
+      "description": "Pop/ Rock Hits",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/zach-burrus/113868/",
+      "latitude": 35.80766,
+      "longitude": -78.8143353
+    },
+    {
+      "id": "f450d856ea64",
+      "title": "Ray Martin",
+      "date": "2027-01-08T19:00:00",
+      "location": "Abbey Road Tavern & Grill - Cary, 1195 W. Chatham St., Cary",
+      "description": "Pop, Country & Rock Hits",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/ray-martin/113851/",
+      "latitude": 35.7706294,
+      "longitude": -78.8069823
     },
     {
       "id": "f56c074eeb98",
@@ -617,6 +1112,17 @@
       "longitude": -78.6893
     },
     {
+      "id": "020c9bb6e1f2",
+      "title": "Magic Tree House Space Mission",
+      "date": "2027-01-09T10:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-323/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
       "id": "b6373f321136",
       "title": "Notes on View: Katie Glumac",
       "date": "2027-01-09T11:00:00",
@@ -639,6 +1145,17 @@
       "longitude": -78.6893
     },
     {
+      "id": "59ad360a3b33",
+      "title": "Messengers of Time & Space",
+      "date": "2027-01-09T12:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/messengers-of-time-space-61/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
       "id": "91d2e1fd9c69",
       "title": "Public Tour",
       "date": "2027-01-09T13:00:00",
@@ -650,6 +1167,17 @@
       "longitude": -78.6893
     },
     {
+      "id": "dcd6b56479e6",
+      "title": "Supermassive Black Holes",
+      "date": "2027-01-09T13:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/supermassive-black-holes-158/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
       "id": "f2119c716e60",
       "title": "Art on the Dot",
       "date": "2027-01-09T14:30:00",
@@ -659,6 +1187,50 @@
       "url": "https://ncartmuseum.org/event/art-on-the-dot-3/2027-01-09/",
       "latitude": 35.8027,
       "longitude": -78.6893
+    },
+    {
+      "id": "0f505fbd73fc",
+      "title": "The Longest Night: A Winter\u2019s Tale",
+      "date": "2027-01-09T15:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-154/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "319f6578f7c9",
+      "title": "Carolina Skies",
+      "date": "2027-01-09T16:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-560/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "f9fa9b972666",
+      "title": "Yea(h) X Third of Never X Scivic Rivers",
+      "date": "2027-01-09T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "YEA(H) plays punk-infused rock and roll inspired by The Young Ones. Their rowdy live shows touch on punk, blues, and garage pop - with the occasional bagpipe thrown in for good measure. Yea(h) shows a",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/yea(h)-x-third-of-never-x-scivic-rivers/113815/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
+    },
+    {
+      "id": "01ce143286b7",
+      "title": "Tig Notaro",
+      "date": "2027-01-09T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/tig_notaro2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
     },
     {
       "id": "b9291a11c863",
@@ -694,6 +1266,17 @@
       "longitude": -78.6893
     },
     {
+      "id": "1c3f04006e10",
+      "title": "Mars: The Ultimate Voyage",
+      "date": "2027-01-10T13:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/mars-the-ultimate-voyage-232/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
       "id": "cdd22df50ddc",
       "title": "Art on the Dot",
       "date": "2027-01-10T14:30:00",
@@ -705,6 +1288,50 @@
       "longitude": -78.6893
     },
     {
+      "id": "e4dfa3d00518",
+      "title": "The Longest Night: A Winter\u2019s Tale",
+      "date": "2027-01-10T15:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-155/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "bd00e669c1cc",
+      "title": "Carolina Skies",
+      "date": "2027-01-10T16:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-561/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "b805d9f1af26",
+      "title": "Chunky Knit Blanket Workshop",
+      "date": "2027-01-10T19:00:00",
+      "location": "Wine & Design Raleigh, 7365 Six Forks Rd, Raleigh",
+      "description": "Hand-knit your own soft, throw-size chunky blanket in a relaxed workshop, with no experience needed. Five skeins of yarn and step-by-step instruction are included, and you pick your colors when you ar",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/chunky-knit-blanket-workshop/113864/",
+      "latitude": 35.880505,
+      "longitude": -78.64735680000001
+    },
+    {
+      "id": "fc7c3f14a462",
+      "title": "Buzzard Company w/ Autumn House, Bottom Shelf",
+      "date": "2027-01-10T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "Buzzard Company w/ Autumn House, Bottom Shelf are coming to the Pour House",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/buzzard-company-w-autumn-house-bottom-shelf/113816/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
+    },
+    {
       "id": "30c95dc1facf",
       "title": "Damn That Television: A Tribute to Stop Making Sense",
       "date": "2027-01-10T20:00:00",
@@ -714,6 +1341,28 @@
       "url": "https://catscradle.com/event/damn-that-television-a-tribute-to-stop-making-sense/cats-cradle-back-room/carrboro-north-carolina/",
       "latitude": 35.9094,
       "longitude": -79.0758
+    },
+    {
+      "id": "6d930487e306",
+      "title": "Flying Dragon Stained Glass Workshop",
+      "date": "2027-01-12T19:00:00",
+      "location": "Wine & Design Raleigh, 7365 Six Forks Rd, Raleigh",
+      "description": "Learn the fundamentals of stained glass as you foil, assemble and solder your own Flying Dragon piece, guided step by step by our artists. Beginner-friendly and limited to 8 guests, so everyone gets h",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/flying-dragon-stained-glass-workshop/113865/",
+      "latitude": 35.880505,
+      "longitude": -78.64735680000001
+    },
+    {
+      "id": "c9d0d28b50b2",
+      "title": "Haunt3d w/ jelly diver, murphy",
+      "date": "2027-01-13T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "Haunt3d w/ jelly diver, murphy are coming to the Pour House",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/haunt3d-w-jelly-diver-murphy/113817/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
     },
     {
       "id": "53c047931828",
@@ -738,6 +1387,28 @@
       "longitude": -78.6893
     },
     {
+      "id": "d6b63a2e5ce0",
+      "title": "Open Mic Night",
+      "date": "2027-01-14T19:00:00",
+      "location": "Rebus Works, 301-2 Kinsey St., Raleigh",
+      "description": "Bring your lyrics, poems, comedy, or music to our Open Mic Night. Rebus Works' Open Mic is a bit different, as we have our own back up band to play with you if you need it.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/open-mic-night/113845/",
+      "latitude": 35.7769742,
+      "longitude": -78.6496697
+    },
+    {
+      "id": "dfd5b2750a2c",
+      "title": "Antiseen w/ Dallas Tetnus",
+      "date": "2027-01-14T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "Long before it was fashionable, somewhere in the red clay rolling hills of rural North Carolina where time stands still and mass media culture merely flys over, a young Jeff Clayton was stewing up a m",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/antiseen-w-dallas-tetnus/113818/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
+    },
+    {
       "id": "3289ed8c7cb2",
       "title": "The Gringos",
       "date": "2027-01-14T20:00:00",
@@ -747,6 +1418,61 @@
       "url": "https://lincolntheatre.com/event/the-gringos/lincoln-theatre/raleigh-north-carolina/",
       "latitude": 35.774,
       "longitude": -78.6376
+    },
+    {
+      "id": "84dbe16f389e",
+      "title": "We Are Stars",
+      "date": "2027-01-15T15:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/we-are-stars-235/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "dcf0665d3ba6",
+      "title": "One Sky, Many Eyes",
+      "date": "2027-01-15T16:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/one-sky-many-eyes-203/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "ee836509eda3",
+      "title": "Michael Parker",
+      "date": "2027-01-15T19:00:00",
+      "location": "Abbey Road Tavern & Grill - Morrisville, 1101 Market Center Dr, Morrisville",
+      "description": "Classics/ Pop Hits",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/michael-parker/113870/",
+      "latitude": 35.80766,
+      "longitude": -78.8143353
+    },
+    {
+      "id": "cc4ab8c2d220",
+      "title": "Maverick Rose Duo",
+      "date": "2027-01-15T19:00:00",
+      "location": "Abbey Road Tavern & Grill - Cary, 1195 W. Chatham St., Cary",
+      "description": "Rock Hits",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/maverick-rose-duo/113853/",
+      "latitude": 35.7706294,
+      "longitude": -78.8069823
+    },
+    {
+      "id": "5735bd8bc185",
+      "title": "Takeover Tour Starring D. Shawn & Tobias Cortez",
+      "date": "2027-01-15T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "Takeover Tour Starring D. Shawn & Tobias Cortez is coming to the Pour House",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/takeover-tour-starring-d-shawn-%26-tobias-cortez/113819/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
     },
     {
       "id": "5e93fc206db9",
@@ -793,6 +1519,28 @@
       "longitude": -78.6893
     },
     {
+      "id": "032fa5c32299",
+      "title": "Magic Tree House Space Mission",
+      "date": "2027-01-16T10:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-324/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "51a937f985de",
+      "title": "Earthquakes, Volcanoes, and Tsunamis",
+      "date": "2027-01-16T12:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/earthquakes-volcanoes-and-tsunamis-195/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
       "id": "2c945725b4e9",
       "title": "Public Tour",
       "date": "2027-01-16T13:00:00",
@@ -804,6 +1552,17 @@
       "longitude": -78.6893
     },
     {
+      "id": "6fcd3d7a497b",
+      "title": "Supermassive Black Holes",
+      "date": "2027-01-16T13:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/supermassive-black-holes-159/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
       "id": "80c4d5fb3ddd",
       "title": "Art on the Dot",
       "date": "2027-01-16T14:30:00",
@@ -813,6 +1572,50 @@
       "url": "https://ncartmuseum.org/event/art-on-the-dot-3/2027-01-16/",
       "latitude": 35.8027,
       "longitude": -78.6893
+    },
+    {
+      "id": "d32698f1538a",
+      "title": "The Longest Night: A Winter\u2019s Tale",
+      "date": "2027-01-16T15:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-156/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "d32f5cc3e8be",
+      "title": "Carolina Skies",
+      "date": "2027-01-16T16:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-562/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "050abf532bae",
+      "title": "Introduction to Glass Blowing Workshop",
+      "date": "2027-01-16T19:00:00",
+      "location": "Wine & Design Raleigh, 7365 Six Forks Rd, Raleigh",
+      "description": "Try glass blowing for the first time in this hands-on beginner workshop at Wine & Design Raleigh. An instructor walks you through the basics, and you take home three blown-glass ornaments or garden or",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/introduction-to-glass-blowing-workshop/113859/",
+      "latitude": 35.880505,
+      "longitude": -78.6473568
+    },
+    {
+      "id": "b9afb3340d6e",
+      "title": "Combo Platter",
+      "date": "2027-01-16T19:00:00",
+      "location": "Bond Brothers Eastside, 602 E. Chatham St., Cary",
+      "description": "Kris Whitenack (vocals and keys), George Hindenach drums and vocals), and Leslie Land (bass and vocals) have been part of the Triangle area Wrecking crew of pro musicians for 30+ years. You name it, w",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/combo-platter/113834/",
+      "latitude": 35.7906777,
+      "longitude": -78.7676894
     },
     {
       "id": "48930d37b82e",
@@ -870,6 +1673,17 @@
       "longitude": -78.6893
     },
     {
+      "id": "c9385f4fc31a",
+      "title": "Mars: The Ultimate Voyage",
+      "date": "2027-01-17T13:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/mars-the-ultimate-voyage-233/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
       "id": "131cc18b405d",
       "title": "Hermitage Piano Trio",
       "date": "2027-01-17T14:00:00",
@@ -892,6 +1706,28 @@
       "longitude": -78.6893
     },
     {
+      "id": "6bf30db53a0e",
+      "title": "The Longest Night: A Winter\u2019s Tale",
+      "date": "2027-01-17T15:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-157/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "d85fa5c1fa6a",
+      "title": "Carolina Skies",
+      "date": "2027-01-17T16:30:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-563/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
       "id": "8b2243257cee",
       "title": "Carolina Hurricanes vs. Vegas",
       "date": "2027-01-17T18:00:00",
@@ -901,6 +1737,28 @@
       "url": "https://www.nhl.com/hurricanes/schedule",
       "latitude": 35.8033,
       "longitude": -78.7228
+    },
+    {
+      "id": "17191456ac82",
+      "title": "Custom Pet Hat Burning Workshop",
+      "date": "2027-01-17T19:00:00",
+      "location": "Wine & Design Raleigh, 7365 Six Forks Rd, Raleigh",
+      "description": "Give your pet some Western flair: you'll learn to use burning tools to burn your pet's portrait onto your own Western hat. Send a photo of your pet ahead of time and leave with a one-of-a-kind wearabl",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/custom-pet-hat-burning-workshop/113867/",
+      "latitude": 35.880505,
+      "longitude": -78.64735680000001
+    },
+    {
+      "id": "845ff1e005ea",
+      "title": "Bass Battery X St. Divine X Secret Monkey Weekend",
+      "date": "2027-01-17T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "Bass Battery X St. Divine X Secret Monkey Weekend are coming to the Pour House",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/bass-battery-x-st-divine-x-secret-monkey-weekend/113820/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
     },
     {
       "id": "af4ee7b96b53",
@@ -925,6 +1783,50 @@
       "longitude": -78.6376
     },
     {
+      "id": "17f0fc815252",
+      "title": "Yoga Under The Stars",
+      "date": "2027-01-20T18:00:00",
+      "location": "Morehead Planetarium, 250 E Franklin St, Chapel Hill, NC",
+      "description": "",
+      "source": "Morehead Planetarium",
+      "url": "https://moreheadplanetarium.org/calendar/yoga-under-the-stars-37/",
+      "latitude": 35.9133,
+      "longitude": -79.0521
+    },
+    {
+      "id": "d680cef02324",
+      "title": "Player 1 vs Player 2 Date Night",
+      "date": "2027-01-20T19:00:00",
+      "location": "Wine & Design Raleigh, 7365 Six Forks Rd, Raleigh",
+      "description": "A playful video-game-themed date night painting class for two, with our artist guiding you step by step to finished canvases you take home. One ticket covers two people, and no art experience is neede",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/player-1-vs-player-2-date-night/113869/",
+      "latitude": 35.880505,
+      "longitude": -78.64735680000001
+    },
+    {
+      "id": "b0383e77821e",
+      "title": "Dakota Proctor Album Release: w/ Boy Named Sue & Jason Byrley Project",
+      "date": "2027-01-20T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "Dakota Proctor returns with Going Blotto, his first full-length LP under his own name. Riddled with wry musings and laconic melodies, Going Blotto finds the songwriter wrestling with his conscience an",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/dakota-proctor-album-release%3a-w-boy-named-sue-%26-jason-byrley-project/113821/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
+    },
+    {
+      "id": "2e6f1a25567f",
+      "title": "The String Cheese Incident",
+      "date": "2027-01-20T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/string_cheese_incident2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
       "id": "71f1ffa98d69",
       "title": "Inside Out and Backwards",
       "date": "2027-01-20T19:30:00",
@@ -945,6 +1847,28 @@
       "url": "https://lincolntheatre.com/event/north-mississippi-allstars/lincoln-theatre/raleigh-north-carolina/",
       "latitude": 35.774,
       "longitude": -78.6376
+    },
+    {
+      "id": "053ca5a7ea05",
+      "title": "Cody Daniel",
+      "date": "2027-01-22T19:00:00",
+      "location": "Abbey Road Tavern & Grill - Morrisville, 1101 Market Center Dr, Morrisville",
+      "description": "Pop, Rock & Variety of hits",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/cody-daniel/113871/",
+      "latitude": 35.80766,
+      "longitude": -78.8143353
+    },
+    {
+      "id": "5297677fcec4",
+      "title": "Mark Cimerro",
+      "date": "2027-01-22T19:00:00",
+      "location": "Abbey Road Tavern & Grill - Cary, 1195 W. Chatham St., Cary",
+      "description": "Classic Rock/ Variety",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/mark-cimerro/113854/",
+      "latitude": 35.7706294,
+      "longitude": -78.8069823
     },
     {
       "id": "a17995876760",
@@ -969,6 +1893,28 @@
       "longitude": -78.6376
     },
     {
+      "id": "b605561866bf",
+      "title": "Grand Opening of Abbey Road Morrisville",
+      "date": "2027-01-23T19:00:00",
+      "location": "Abbey Road Tavern & Grill - Morrisville, 1101 Market Center Dr, Morrisville",
+      "description": "We're bringing a whole new level of rock & roll to town! Come celebrate the Grand Opening of Abbey Road Morrisville and get ready for a party worth talking about. We're talking juicy, world-famous bur",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/grand-opening-of-abbey-road-morrisville/113872/",
+      "latitude": 35.80766,
+      "longitude": -78.8143353
+    },
+    {
+      "id": "d022cb4451a2",
+      "title": "Lie Heavy w/ The Temp Agency!, Archaos",
+      "date": "2027-01-23T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "Lie Heavy w/ The Temp Agency!, Archaos are coming to the Pour House.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/lie-heavy-w-the-temp-agency!-archaos/113822/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
+    },
+    {
       "id": "7641c26b91d9",
       "title": "Carolina Hurricanes vs. Anaheim",
       "date": "2027-01-23T19:00:00",
@@ -978,6 +1924,17 @@
       "url": "https://www.nhl.com/hurricanes/schedule",
       "latitude": 35.8033,
       "longitude": -78.7228
+    },
+    {
+      "id": "25638cea7417",
+      "title": "Deon Cole",
+      "date": "2027-01-23T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/deon_cole2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
     },
     {
       "id": "061b7ea2475f",
@@ -1000,6 +1957,17 @@
       "url": "https://lincolntheatre.com/event/weekend-excursion-w-runaway-cab-2/lincoln-theatre/raleigh-north-carolina/",
       "latitude": 35.774,
       "longitude": -78.6376
+    },
+    {
+      "id": "95820616c45b",
+      "title": "SPAZI and The Low Tide Losers, Early Exit, Proton & The Hare Brothers Band",
+      "date": "2027-01-24T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "SPAZI and The Low Tide Losers, Early Exit, Proton & The Hare Brothers Band are coming to the Pour House.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/spazi-and-the-low-tide-losers-early-exit-proton-%26-the-hare-brothers-band/113823/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
     },
     {
       "id": "d4a0996c7c84",
@@ -1046,6 +2014,17 @@
       "longitude": -78.7228
     },
     {
+      "id": "d11d21fdcf0f",
+      "title": "Killer Antz w/ Manta Ray",
+      "date": "2027-01-28T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "Killer Antz is an indie rock band from Winston-Salem, North Carolina. After several singles and their EP \u201cCircus Smile\u201d the band released their first full-length debut \u201cA Chorus for The Wasteland\u201d in ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/killer-antz-w-manta-ray/113824/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
+    },
+    {
       "id": "d2bc277dc737",
       "title": "Steep Canyon Rangers",
       "date": "2027-01-28T20:00:00",
@@ -1066,6 +2045,61 @@
       "url": "https://lincolntheatre.com/event/daniel-donatos-cosmic-country-3-day-package-2/lincoln-theatre/raleigh-north-carolina/",
       "latitude": 35.774,
       "longitude": -78.6376
+    },
+    {
+      "id": "2e7162ac1426",
+      "title": "KBomb & The Kool Whips Duo",
+      "date": "2027-01-29T19:00:00",
+      "location": "Abbey Road Tavern & Grill - Morrisville, 1101 Market Center Dr, Morrisville",
+      "description": "Pop, Rock & Variety",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/kbomb-%26-the-kool-whips-duo/113873/",
+      "latitude": 35.80766,
+      "longitude": -78.8143353
+    },
+    {
+      "id": "20b73cb735bb",
+      "title": "Andy Kush",
+      "date": "2027-01-29T19:00:00",
+      "location": "Abbey Road Tavern & Grill - Cary, 1195 W. Chatham St., Cary",
+      "description": "Blues Rock/ Variety",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/andy-kush/113855/",
+      "latitude": 35.7706294,
+      "longitude": -78.8069823
+    },
+    {
+      "id": "5d8115d3aa1f",
+      "title": "Fast Lane Classic Rock Band",
+      "date": "2027-01-29T19:00:00",
+      "location": "Bond Brothers Eastside, 602 E. Chatham St., Cary",
+      "description": "Fast Lane is a six-member classic rock band playing the most rockin\u2019 hits from the 70\u2019s, 80\u2019s, and 90\u2019s. You know - when music was exciting, meaningful, and interesting. With ripping guitars, thumping",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/fast-lane-classic-rock-band/113835/",
+      "latitude": 35.7906777,
+      "longitude": -78.7676894
+    },
+    {
+      "id": "4d1b279eed3a",
+      "title": "Harry Potter and the Prisoner of Azkaban\u2122 in Concert",
+      "date": "2027-01-29T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/harry_potter_in_concert2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
+      "id": "4680cefd853f",
+      "title": "Dead Rusty & Friends",
+      "date": "2027-01-30T19:00:00",
+      "location": "Bond Brothers Eastside, 602 E. Chatham St., Cary",
+      "description": "Dead Rusty blends nostalgia with a modern edge to bring it all together for a night of memories and music",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/dead-rusty-%26-friends/113836/",
+      "latitude": 35.7906777,
+      "longitude": -78.7676894
     },
     {
       "id": "c62cd0c7fb99",
@@ -1090,6 +2124,17 @@
       "longitude": -79.0758
     },
     {
+      "id": "b6de547abf23",
+      "title": "Jay Leno",
+      "date": "2027-01-31T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/jay_leno2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
       "id": "e5e9b26a5a6d",
       "title": "Shakedown Citi (Grateful Dead Tribute)",
       "date": "2027-01-31T20:00:00",
@@ -1101,6 +2146,50 @@
       "longitude": -78.6376
     },
     {
+      "id": "e70756bb7229",
+      "title": "Airshow",
+      "date": "2027-02-03T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "Airshow is a high-flying, Nashville-based jam band featuring a unique contrast of familiar acoustic and mind-bending electric sounds that transports listeners from a campfire picking-party to the oute",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/airshow/113825/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
+    },
+    {
+      "id": "7d33a311e3b5",
+      "title": "Xscape: The Xscape Room Tour",
+      "date": "2027-02-03T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "With Special Guest Lloyd",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/xscape2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
+      "id": "1256d55b3738",
+      "title": "Jac Cain's 2nd Annual 65th Birthday Fandango: The Poonhounds w/ Whoop",
+      "date": "2027-02-04T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "The Poonhounds are Raleigh\u2019s loudest, rawest, most unbothered rock and roll institution. Born around 2001 out of the old Brewery scene, the band blends AC/DC grit, early Van Halen swagger, and Mot\u00f6rhe",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/jac-cains-2nd-annual-65th-birthday-fandango%3a-the-poonhounds-w-whoop/113826/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
+    },
+    {
+      "id": "403266e567ba",
+      "title": "Chicago",
+      "date": "2027-02-04T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/chicago2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
       "id": "85f38618b037",
       "title": "Snocaps",
       "date": "2027-02-04T20:00:00",
@@ -1110,6 +2199,17 @@
       "url": "https://catscradle.com/event/snocaps/cats-cradle-presents-at-107-brewer-lane/carrboro-north-carolina/",
       "latitude": 35.9094,
       "longitude": -79.0758
+    },
+    {
+      "id": "de0ed56ce7c3",
+      "title": "Waitress",
+      "date": "2027-02-05T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "WRAL's Greatest Hits of Broadway | Presented by WakeMed",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/waitress-2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
     },
     {
       "id": "af6e87889fcb",
@@ -1167,6 +2267,17 @@
       "longitude": -78.7228
     },
     {
+      "id": "0f812658a4f3",
+      "title": "Twilight in Concert",
+      "date": "2027-02-11T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/twilightinconcert2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
       "id": "34f6beb5711f",
       "title": "Carolina Hurricanes vs. Minnesota",
       "date": "2027-02-11T19:30:00",
@@ -1189,6 +2300,17 @@
       "longitude": -79.0758
     },
     {
+      "id": "afb258dfe316",
+      "title": "Ali Wong Live",
+      "date": "2027-02-12T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/ali_wong2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
       "id": "7a930b72ebdb",
       "title": "Brown Horse",
       "date": "2027-02-12T20:00:00",
@@ -1209,6 +2331,39 @@
       "url": "https://lincolntheatre.com/event/j-roddy-walston-w-holy-roller/lincoln-theatre/raleigh-north-carolina/",
       "latitude": 35.774,
       "longitude": -78.6376
+    },
+    {
+      "id": "2103f2f6749a",
+      "title": "Smut Poetry Night",
+      "date": "2027-02-13T19:00:00",
+      "location": "Rebus Works, 301-2 Kinsey St., Raleigh",
+      "description": "Josh Tvrdy leads a night of poems before Valentine's Day. The mic is open for anyone to read their poetry.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/smut-poetry-night/113847/",
+      "latitude": 35.7769742,
+      "longitude": -78.6496697
+    },
+    {
+      "id": "fb93dac0e430",
+      "title": "Crimson Peek: A Dark Romance Burlesque & Drag Show",
+      "date": "2027-02-13T19:00:00",
+      "location": "Cannonball Music Hall, 2304 Atlantic Ave, Raleigh",
+      "description": "With the deepest of pleasure, Ghostly Goddess Productions & Atomic Siren Productions have teamed up to bring Crimson Peek: A Dark Romance Burlesque & Drag Show to Cannonball Music Hall this Valentine'",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/crimson-peek%3a-a-dark-romance-burlesque-%26-drag-show/113843/",
+      "latitude": 35.8106412,
+      "longitude": -78.6188405
+    },
+    {
+      "id": "2ab384ec8064",
+      "title": "Still Into You Valentine's Mini Market",
+      "date": "2027-02-13T19:00:00",
+      "location": "Cannonball Music Hall, 2304 Atlantic Ave, Raleigh",
+      "description": "Fall in love like it's 2005. We're throwing a pop-punk Valentine's market packed with alternative makers! Come shop unique gifts and handmade goods, indulge in sweet treats, and enjoy plenty of other ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/still-into-you-valentines-mini-market/113842/",
+      "latitude": 35.8106412,
+      "longitude": -78.6188405
     },
     {
       "id": "da0504ec6228",
@@ -1266,6 +2421,17 @@
       "longitude": -79.0758
     },
     {
+      "id": "75e46ebcc009",
+      "title": "RuPaul's Drag Race",
+      "date": "2027-02-16T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "Werq The World",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/rupaulsdragrace2026",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
       "id": "6ac6f68074ef",
       "title": "Dinosaur Jr. \u2013 Spring Tour 2027",
       "date": "2027-02-18T20:00:00",
@@ -1299,6 +2465,17 @@
       "longitude": -78.6376
     },
     {
+      "id": "9b6d1332222f",
+      "title": "Thirsty Curses",
+      "date": "2027-02-19T19:00:00",
+      "location": "Bond Brothers Eastside, 602 E. Chatham St., Cary",
+      "description": "Thirsty Curses has spent the past several years carving out its own corner of the independent rock scene by blending punk rock urgency with Americana storytelling, garage rock attitude, power pop hook",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/thirsty-curses/113837/",
+      "latitude": 35.7906777,
+      "longitude": -78.7676894
+    },
+    {
       "id": "c64cb01a81bd",
       "title": "Carolina Hurricanes vs. Detroit",
       "date": "2027-02-19T19:00:00",
@@ -1308,6 +2485,17 @@
       "url": "https://www.nhl.com/hurricanes/schedule",
       "latitude": 35.8033,
       "longitude": -78.7228
+    },
+    {
+      "id": "0a3a01b3b054",
+      "title": "Joe Russo\u2019s Almost Dead",
+      "date": "2027-02-19T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/jrad_2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
     },
     {
       "id": "c6e9751fc852",
@@ -1365,6 +2553,28 @@
       "longitude": -78.6376
     },
     {
+      "id": "891d6c473f39",
+      "title": "Pressing Strings",
+      "date": "2027-02-20T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "Hailing from Annapolis, Maryland, the powerhouse trio Pressing Strings, led by guitarist and vocalist Jordan Sokel, has earned a loyal following with their genre bending blend of blues, rock, and folk",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/pressing-strings/113827/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
+    },
+    {
+      "id": "d28ce1129018",
+      "title": "Wild Kratts Live",
+      "date": "2027-02-20T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/wild_kratts2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
       "id": "425645f2ce6d",
       "title": "Amelia Day",
       "date": "2027-02-20T20:00:00",
@@ -1396,6 +2606,28 @@
       "url": "https://www.nhl.com/hurricanes/schedule",
       "latitude": 35.8033,
       "longitude": -78.7228
+    },
+    {
+      "id": "2ee59729a02d",
+      "title": "Ronobir: No Sleep 'Til Raleigh Tour",
+      "date": "2027-02-21T19:00:00",
+      "location": "Cannonball Music Hall, 2304 Atlantic Ave, Raleigh",
+      "description": "Ronobir Lahiri brings his electrifying sitar-driven interpretations of hip-hop and pop to the stage on his 2027 No Sleep \u2019Til Raleigh tour. Blending the sound of the sitar with live vocals and beats, ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/ronobir%3a-no-sleep-til-raleigh-tour/113844/",
+      "latitude": 35.8106412,
+      "longitude": -78.6188405
+    },
+    {
+      "id": "1913cdc317bc",
+      "title": "A Conversation with Larry David",
+      "date": "2027-02-21T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "Special Guest Moderator Cazzie David",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/larrydavid2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
     },
     {
       "id": "7a98fbce80d3",
@@ -1440,6 +2672,17 @@
       "url": "https://www.nhl.com/hurricanes/schedule",
       "latitude": 35.8033,
       "longitude": -78.7228
+    },
+    {
+      "id": "7a8a078f962a",
+      "title": "Bluey's Big Play",
+      "date": "2027-02-26T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/blueysbigplay2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
     },
     {
       "id": "5aa45ce585d6",
@@ -1530,6 +2773,17 @@
       "longitude": -79.0758
     },
     {
+      "id": "9a92b5d3851e",
+      "title": "Jeff Dunham",
+      "date": "2027-03-03T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/jeff_dunham2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
       "id": "c1e88d4e1ee4",
       "title": "John Proctor is the Villain",
       "date": "2027-03-03T19:30:00",
@@ -1541,6 +2795,17 @@
       "longitude": -79.0505
     },
     {
+      "id": "9b96dc0b6581",
+      "title": "Get the Led Out",
+      "date": "2027-03-04T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/get_the_led_out_2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
       "id": "b7af0421ff4a",
       "title": "Pancake & Booze Art Show",
       "date": "2027-03-04T20:00:00",
@@ -1550,6 +2815,17 @@
       "url": "https://lincolntheatre.com/event/pancake-booze-art-show-2/",
       "latitude": 35.774,
       "longitude": -78.6376
+    },
+    {
+      "id": "1e24ce96704c",
+      "title": "Hadestown",
+      "date": "2027-03-05T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "WRAL's Greatest Hits of Broadway",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/hadestown-2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
     },
     {
       "id": "296d86cf0c2c",
@@ -1618,6 +2894,17 @@
       "longitude": -79.0758
     },
     {
+      "id": "e4ed1499aae8",
+      "title": "NEEDTOBREATHE",
+      "date": "2027-03-09T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "With Special Guest The National Parks",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/needtobreathe2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
       "id": "8dc3af2110e5",
       "title": "Missio",
       "date": "2027-03-10T20:00:00",
@@ -1638,6 +2925,17 @@
       "url": "https://catscradle.com/event/the-criticals-3/cats-cradle-back-room/carrboro-north-carolina/",
       "latitude": 35.9094,
       "longitude": -79.0758
+    },
+    {
+      "id": "8159b033bb6e",
+      "title": "Bianca Del Rio",
+      "date": "2027-03-11T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/bianca_del_rio2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
     },
     {
       "id": "6fc36591fe14",
@@ -1673,6 +2971,28 @@
       "longitude": -78.6376
     },
     {
+      "id": "156755ea5a6a",
+      "title": "Jim Ferris Quartet",
+      "date": "2027-03-12T19:00:00",
+      "location": "Bond Brothers Eastside, 602 E. Chatham St., Cary",
+      "description": "The Jim Ferris Trio relocated to Wilmington, NC in 2018 after being a fixture on the Raleigh jazz scene since 2008, playing throughout the region. They have reached #1 on the Raleigh ReverbNation Jazz",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/jim-ferris-quartet/113838/",
+      "latitude": 35.7906777,
+      "longitude": -78.7676894
+    },
+    {
+      "id": "f09e16ed1d50",
+      "title": "Nashville Songwriters",
+      "date": "2027-03-12T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/nashvillesongwriters-2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
       "id": "38a610b2b8ab",
       "title": "On The Border (The Ultimate Eagles Tribute)",
       "date": "2027-03-12T20:00:00",
@@ -1693,6 +3013,28 @@
       "url": "https://www.nhl.com/hurricanes/schedule",
       "latitude": 35.8033,
       "longitude": -78.7228
+    },
+    {
+      "id": "c16b3ee19cfe",
+      "title": "The Roman Spring & Special Guest",
+      "date": "2027-03-13T19:00:00",
+      "location": "Bond Brothers Eastside, 602 E. Chatham St., Cary",
+      "description": "Hailing from the North Carolina Triangle, The Roman Spring is a four-piece outfit delivering dreamy, Americana-tinged rock n roll. Founded by singer/songwriter Alex Lawhon as an \"open door\" project, t",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/the-roman-spring-%26-special-guest/113839/",
+      "latitude": 35.7906777,
+      "longitude": -78.7676894
+    },
+    {
+      "id": "c157e6bfefd6",
+      "title": "Matteo Lane",
+      "date": "2027-03-13T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/matteo_lane2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
     },
     {
       "id": "6fbde9030e10",
@@ -1750,6 +3092,17 @@
       "longitude": -79.0758
     },
     {
+      "id": "8016e6352074",
+      "title": "Sonic Live In Concert",
+      "date": "2027-03-19T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/sonic_live_in_concert2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
       "id": "93ad8d14be88",
       "title": "Gus Dapperton \u2013 4 Dear Life Tour",
       "date": "2027-03-19T20:00:00",
@@ -1772,6 +3125,17 @@
       "longitude": -79.0758
     },
     {
+      "id": "67bb2e099194",
+      "title": "Fonseca",
+      "date": "2027-03-20T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/fonseca2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
       "id": "aa55ade209eb",
       "title": "Hurray For The Riff Raff \u2013 Utopian Impulse Tour",
       "date": "2027-03-20T20:00:00",
@@ -1792,6 +3156,17 @@
       "url": "https://lincolntheatre.com/event/knot-your-kind-tribute-to-slipknot-thoughtless-korn-tribute-shove-it-deftones-tribute/lincoln-theatre/raleigh-north-carolina/",
       "latitude": 35.774,
       "longitude": -78.6376
+    },
+    {
+      "id": "260b3734c3d3",
+      "title": "Bull City Food & Beer Experience",
+      "date": "2027-03-21T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/bullcityexperience2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
     },
     {
       "id": "3c8211fa12e1",
@@ -1860,6 +3235,17 @@
       "longitude": -79.0758
     },
     {
+      "id": "d02bddccaa21",
+      "title": "Brit Floyd",
+      "date": "2027-03-26T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/brit_floyd2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
       "id": "c5c4c6430671",
       "title": "Durham Bulls vs. Nashville Sounds",
       "date": "2027-03-26T22:35:00",
@@ -1869,6 +3255,17 @@
       "url": "https://www.milb.com/durham",
       "latitude": 35.9883,
       "longitude": -78.8986
+    },
+    {
+      "id": "d033bc437eca",
+      "title": "Iliza Shlesinger",
+      "date": "2027-03-27T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/iliza_shlesinger2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
     },
     {
       "id": "1961c77d46b6",
@@ -1948,6 +3345,17 @@
       "longitude": -78.8986
     },
     {
+      "id": "60dc26170f0b",
+      "title": "WICKED",
+      "date": "2027-03-31T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "Broadway at DPAC",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/wicked-2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
       "id": "0deba7985833",
       "title": "Cornelius",
       "date": "2027-03-31T20:00:00",
@@ -2025,6 +3433,17 @@
       "longitude": -78.7228
     },
     {
+      "id": "76fa027c3af5",
+      "title": "Sound System Seven",
+      "date": "2027-04-03T19:00:00",
+      "location": "Bond Brothers Eastside, 602 E. Chatham St., Cary",
+      "description": "Formed in 2015 by members of Raleigh ska staples Archbishops of Blount Street, Sound System Seven (SS-7) delivers high-energy, brass-driven 4th-Wave ska for clubs and festivals. SS-7 pairs punchy voca",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/sound-system-seven/113840/",
+      "latitude": 35.7906777,
+      "longitude": -78.7676894
+    },
+    {
       "id": "87cd9b3486ee",
       "title": "Durham Bulls vs. Rochester Red Wings",
       "date": "2027-04-03T22:35:00",
@@ -2069,6 +3488,17 @@
       "longitude": -78.7228
     },
     {
+      "id": "5a7a3b68ace6",
+      "title": "Earl Nelson & The Company",
+      "date": "2027-04-05T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "Earl Nelson & the Company bridge the raw spirit of the American heartland with the timeless pulse of blues, soul, and country. Their sound is a vivid crossroad\u2014where Mississippi Delta grit meets Motow",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/earl-nelson-%26-the-company/113828/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
+    },
+    {
       "id": "458605c88b18",
       "title": "Camp Bloom Tour",
       "date": "2027-04-06T20:00:00",
@@ -2089,6 +3519,17 @@
       "url": "https://catscradle.com/event/clap-your-hands-say-yeah/cats-cradle/carrboro-north-carolina/",
       "latitude": 35.9094,
       "longitude": -79.0758
+    },
+    {
+      "id": "9be1d0f42ddb",
+      "title": "New Translations - Ode To Being Good Tour",
+      "date": "2027-04-07T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "A desperate, all-consuming yearning has been powering New Translations. The feeling has always been present in their music \u2014 a swooning mix of aqueous synth-pop and gauzy alt-rock that feels both inti",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/new-translations-ode-to-being-good-tour/113829/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
     },
     {
       "id": "df9a58fdbd6a",
@@ -2122,6 +3563,17 @@
       "url": "https://catscradle.com/event/mike-3/cats-cradle/carrboro-north-carolina/",
       "latitude": 35.9094,
       "longitude": -79.0758
+    },
+    {
+      "id": "d137203581e5",
+      "title": "Chris Knight w/ Brian McGee",
+      "date": "2027-04-08T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "After 28 years as a recording artist, singer-songwriter Chris Knight remains boldly empowered to make music that always delivers the unflinching truth. That brutally honest, no-frills philosophy fits ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/chris-knight-w-brian-mcgee/113830/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
     },
     {
       "id": "e955cdbf4455",
@@ -2366,6 +3818,17 @@
       "longitude": -79.0758
     },
     {
+      "id": "f9eea61b71a9",
+      "title": "MST3K LIVE: THE RETURNEN-ING TOUR",
+      "date": "2027-04-20T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/mst3k_2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
       "id": "beef5e7a27a6",
       "title": "Mike Watt + The Missingmen \u2013 Static Tour 2027",
       "date": "2027-04-20T20:00:00",
@@ -2386,6 +3849,28 @@
       "url": "https://catscradle.com/event/beach-bunny-out-of-office-tour/cats-cradle/carrboro-north-carolina/",
       "latitude": 35.9094,
       "longitude": -79.0758
+    },
+    {
+      "id": "dee7675aa4e9",
+      "title": "The Free Label",
+      "date": "2027-04-21T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "Dubbed \"the most exciting dance band in Canada\" by CBC's Tom Power, Toronto six-piece The Free Label fuses 1970s disco, razor-sharp funk, and 1990s R&B into a live-first groove machine honed across mo",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/the-free-label/113831/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
+    },
+    {
+      "id": "34c92177d04e",
+      "title": "Toy Factory Project",
+      "date": "2027-04-21T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/toy_factory_project2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
     },
     {
       "id": "5808767326f0",
@@ -2419,6 +3904,28 @@
       "url": "https://lincolntheatre.com/event/lil-texas-w-tba/lincoln-theatre/raleigh-north-carolina/",
       "latitude": 35.774,
       "longitude": -78.6376
+    },
+    {
+      "id": "6174401d2dd6",
+      "title": "Jeff Arcuri",
+      "date": "2027-04-24T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/jeff_arcuri2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
+      "id": "90bc124721f4",
+      "title": "Eric Andre",
+      "date": "2027-04-25T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/eric_andre2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
     },
     {
       "id": "1500d0032456",
@@ -2487,6 +3994,28 @@
       "longitude": -78.8986
     },
     {
+      "id": "e1221f4c6cf8",
+      "title": "Earth, Wind & Fire",
+      "date": "2027-05-01T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/earthwindfire2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
+      "id": "9d052315139d",
+      "title": "Lizzy McAlpine",
+      "date": "2027-05-04T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "With Special Guests Sydney Ross Mitchell & Annika Bennett",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/lizzy_mcalpine2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
       "id": "36f54e984f67",
       "title": "Hudson Freeman",
       "date": "2027-05-05T20:00:00",
@@ -2531,6 +4060,17 @@
       "longitude": -78.6376
     },
     {
+      "id": "6cca344df034",
+      "title": "Operation Mincemeat",
+      "date": "2027-05-11T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "Broadway at DPAC",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/operation-mincemeat-2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
       "id": "59ffda50637f",
       "title": "Baby Shark",
       "date": "2027-05-12T19:30:00",
@@ -2551,6 +4091,61 @@
       "url": "https://catscradle.com/event/michael-shannon-jason-narducy-and-friends-play-r-e-m-s-document/the-ritz-raleigh/raleigh-north-carolina/",
       "latitude": 35.9094,
       "longitude": -79.0758
+    },
+    {
+      "id": "e319f6c2d626",
+      "title": "FORAGER w/ bedrumor",
+      "date": "2027-05-15T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "FORAGER is a Brooklyn-based trio whose music augments contemporary indie rock with intricate guitar work, melismatic vocals, and curious, shapeshifting grooves. NPR's Bobby Carter called their music \"",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/forager-w-bedrumor/113832/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
+    },
+    {
+      "id": "4e75526eab3c",
+      "title": "All Them Witches",
+      "date": "2027-05-16T19:00:00",
+      "location": "The Ritz, 2820 Industrial Dr., Raleigh",
+      "description": "Versatile hard rock quartet, All Them Witches, thrive on contrast. Now six records deep into a tenure that began in 2012, Ben McLeod (guitarist,) Charles Michael Parks, Jr. (bass/vocals,) Robby Staebl",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/all-them-witches/113809/",
+      "latitude": 35.8161648,
+      "longitude": -78.6203233
+    },
+    {
+      "id": "5a886cb54c26",
+      "title": "STYX",
+      "date": "2027-05-19T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/styx_2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
+      "id": "340609b003c7",
+      "title": "A.R. RAHMAN with Symphony",
+      "date": "2027-05-20T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/ar_rahman2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
+      "id": "a849a7c8675d",
+      "title": "Reel Big Fish - Turn The Radio Off 30th Anniversary Celebration",
+      "date": "2027-05-21T19:00:00",
+      "location": "The Ritz, 2820 Industrial Dr., Raleigh",
+      "description": "For more than two decades, California ska punk favorites Reel Big Fish have had audiences moving, shaking, and skanking up a storm with their upbeat tunes and fun-loving live shows. The band's adrenal",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/reel-big-fish-turn-the-radio-off-30th-anniversary-celebration/113810/",
+      "latitude": 35.8161648,
+      "longitude": -78.6203233
     },
     {
       "id": "096808e04a5e",
@@ -2575,6 +4170,17 @@
       "longitude": -79.0758
     },
     {
+      "id": "b157ff989581",
+      "title": "Phantom of the Opera",
+      "date": "2027-05-26T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "Broadway at DPAC",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/the-phantom-of-the-opera-2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
       "id": "24a12c8985be",
       "title": "Yo La Tengo",
       "date": "2027-05-26T20:00:00",
@@ -2597,6 +4203,17 @@
       "longitude": -79.0758
     },
     {
+      "id": "d06220620960",
+      "title": "Fun Lovin' Criminals w/ Rob Eberle",
+      "date": "2027-06-02T19:00:00",
+      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
+      "description": "Fun Lovin' Criminals are the acclaimed band formed in New York City in 1993. One of the most enduring acts to emerge from a melting pot of pop culture and music in the nineties, with a singular style ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/fun-lovin-criminals-w-rob-eberle/113833/",
+      "latitude": 35.777175,
+      "longitude": -78.636884
+    },
+    {
       "id": "441114c4fd97",
       "title": "Come From Away",
       "date": "2027-06-04T19:30:00",
@@ -2606,10 +4223,131 @@
       "url": "https://raleighlittletheatre.org/shows/come-from-away/",
       "latitude": 35.786,
       "longitude": -78.658
+    },
+    {
+      "id": "fc36d72703b1",
+      "title": "Dr. Neil deGrasse Tyson",
+      "date": "2027-06-10T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/neil_degrasse_tyson2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
+      "id": "b96c89a93f20",
+      "title": "Travis Tritt 2027",
+      "date": "2027-06-18T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "With Special Guest Tyler Reese Tritt",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/travis_tritt2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
+      "id": "acbaa362a829",
+      "title": "Brian Regan",
+      "date": "2027-06-26T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/brianregan2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
+      "id": "81b567608552",
+      "title": "One Vision of Queen",
+      "date": "2027-07-10T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "Featuring Marc Martel",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/one_vision_of_queen2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
+      "id": "86be980222eb",
+      "title": "Just In Time",
+      "date": "2027-07-13T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "Broadway at DPAC",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/just-in-time-2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
+      "id": "8db6d01124b2",
+      "title": "Donny Osmond",
+      "date": "2027-08-03T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/donny_osmond2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
+      "id": "7599b31a308d",
+      "title": "Mary Chapin Carpenter",
+      "date": "2027-08-11T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "With Special Guest Kathleen Edwards",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/marychapincarpenter2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
+      "id": "9b0f9aa6f38b",
+      "title": "The Rocket Man Show",
+      "date": "2027-08-14T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/the_rocket_man2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
+      "id": "84384818a0cd",
+      "title": "Jason Isbell and The 400 Unit and Drive-By Truckers",
+      "date": "2027-08-20T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/jason_isbell2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
+    },
+    {
+      "id": "e184fb9f43cf",
+      "title": "Dermot Kennedy",
+      "date": "2027-08-21T19:00:00",
+      "location": "Red Hat Amphitheater, 500 S McDowell St, Raleigh, NC",
+      "description": "",
+      "source": "Red Hat Amphitheater",
+      "url": "https://www.redhatamphitheater.com/events/detail/dermot-kennedy-1",
+      "latitude": 35.7737,
+      "longitude": -78.6383
+    },
+    {
+      "id": "233531e0e568",
+      "title": "Jimmy Carr",
+      "date": "2027-10-05T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/jimmy_carr2027",
+      "latitude": 35.9942,
+      "longitude": -78.903
     }
   ],
-  "last_updated": "2026-12-31T13:34:17.661752",
-  "total_events": 237,
+  "last_updated": "2026-12-31T15:35:07.832053",
+  "total_events": 395,
   "sources": [
     "Manual Events",
     "Visit Raleigh",
@@ -2637,27 +4375,27 @@
   ],
   "source_counts": {
     "Manual Events": 0,
-    "Visit Raleigh": 0,
+    "Visit Raleigh": 60,
     "Indy Week": 0,
     "Visit Durham": 0,
     "Chapelboro": 0,
-    "DPAC": 0,
+    "DPAC": 49,
     "NC Museum of Art": 28,
     "Cat's Cradle": 86,
     "Lincoln Theatre": 38,
     "Raleigh Arts": 0,
-    "Duke Events": 32,
+    "Duke Events": 31,
     "UNC Events": 0,
     "NC State Events": 0,
-    "Marbles Kids Museum": 3,
-    "Morehead Planetarium": 0,
+    "Marbles Kids Museum": 22,
+    "Morehead Planetarium": 30,
     "Raleigh Little Theatre": 5,
     "PlayMakers Rep": 3,
     "Artspace Raleigh": 0,
     "Durham Bulls": 19,
     "Carolina Hurricanes": 23,
     "Booth Amphitheatre": 0,
-    "Red Hat Amphitheater": 0,
+    "Red Hat Amphitheater": 1,
     "The Ritz": 0
   },
   "zero_strikes": {
@@ -2665,7 +4403,7 @@
     "Visit Raleigh": 0,
     "Indy Week": 0,
     "Visit Durham": 0,
-    "Chapelboro": 1,
+    "Chapelboro": 2,
     "DPAC": 0,
     "NC Museum of Art": 0,
     "Cat's Cradle": 0,
