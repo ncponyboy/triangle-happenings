@@ -17,10 +17,12 @@ import json
 import os
 import random
 import re
+import ssl
 from datetime import datetime, timedelta
 from typing import Dict, List, Optional
 
 import aiohttp
+import certifi
 from bs4 import BeautifulSoup
 from html import unescape as html_unescape
 
@@ -122,6 +124,19 @@ def deduplicate_events(events: List[Dict]) -> List[Dict]:
     return unique_events
 
 
+def unc_ssl() -> ssl.SSLContext:
+    """Normal, full certificate checks, using Mozilla's current list of trusted authorities.
+
+    Some of the servers behind calendar.unc.edu leave out a link of their certificate chain, so
+    that public link is supplied here. It is only accepted because it was itself issued by an
+    authority on the trusted list (emSign Root CA - G1). Only for UNC: other sites keep the
+    default connection, since a different one can trip their bot checks."""
+    context = ssl.create_default_context()
+    context.load_verify_locations(certifi.where())
+    context.load_verify_locations(os.path.join(os.path.dirname(os.path.abspath(__file__)), "emsign_intermediate.pem"))
+    return context
+
+
 FETCH_ERRORS: Dict[str, str] = {}   # url -> why its last fetch failed
 
 
@@ -133,9 +148,10 @@ async def fetch_url(url: str, session: aiohttp.ClientSession, extra_headers: dic
     }
     if extra_headers:
         headers.update(extra_headers)
+    options = {"ssl": unc_ssl()} if url.startswith("https://calendar.unc.edu/") else {}
     for attempt in range(2):
         try:
-            response = await session.get(url, headers=headers, timeout=aiohttp.ClientTimeout(total=20))
+            response = await session.get(url, headers=headers, timeout=aiohttp.ClientTimeout(total=20), **options)
             if response.status == 200:
                 text = await response.text()
                 await response.release()
