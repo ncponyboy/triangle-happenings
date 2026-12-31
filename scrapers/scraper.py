@@ -15,9 +15,11 @@ import asyncio
 import hashlib
 import json
 import os
+import random
 import re
 from datetime import datetime, timedelta
 from typing import Dict, List, Optional
+from urllib.parse import urlencode
 
 import aiohttp
 from bs4 import BeautifulSoup
@@ -29,12 +31,15 @@ from html import unescape as html_unescape
 GEEKFLARE_API_URL = "https://api.geekflare.com/webscraping"
 GEEKFLARE_API_KEY = os.environ.get("GEEKFLARE_API_KEY", "")
 NPS_API_KEY       = os.environ.get("NPS_API_KEY", "")
+TICKETMASTER_API_KEY = os.environ.get("TICKETMASTER_API_KEY", "")
 
 OUTPUT_FILE       = os.path.join(os.path.dirname(__file__), "..", "triangle_happenings.json")
 # Some sites reject requests that claim to be a browser but accept an honest client name.
 HONEST_HEADERS    = {"User-Agent": "TriangleHappenings/1.0 (event listings)"}
 VISIT_RALEIGH_MAX_PAGES = 60    # event pages read per run
 VISIT_RALEIGH_DELAY     = 2     # seconds between pages (their robots.txt Crawl-delay)
+VISIT_DURHAM_MAX_PAGES  = 150
+VISIT_DURHAM_DELAY      = 1
 MANUAL_EVENTS_FILE = os.path.join(os.path.dirname(__file__), "..", "manual_events.json")
 
 
@@ -466,72 +471,90 @@ def _parse_show_run_events(html: str, source_name: str, default_location: str,
 # Scrapers — Triangle area
 # ─────────────────────────────────────────────
 
+async def _scrape_event_pages(session: aiohttp.ClientSession, source_name: str, listed: List[str],
+                              max_pages: int, delay: float, default_location: str,
+                              default_lat: float, default_lon: float) -> List[Dict]:
+    """Read the schema.org Event data on each listed page, politely and incrementally: upcoming
+    events saved by earlier runs are kept while still listed, and at most max_pages others are
+    fetched (in the order given), waiting `delay` seconds between pages."""
+    cutoff = datetime.now() - timedelta(hours=2)
+    try:
+        with open(OUTPUT_FILE) as f:
+            previous = json.load(f).get("events", [])
+    except Exception:
+        previous = []
+    urls = set(listed)
+    events = [e for e in previous if e.get("source") == source_name and e.get("url") in urls
+              and datetime.fromisoformat(e["date"]) >= cutoff]
+    known = {e["url"] for e in events}
+    kept = len(events)
+    for n, url in enumerate([u for u in listed if u not in known][:max_pages]):
+        if n:
+            await asyncio.sleep(delay)
+        page = await fetch_url(url, session, HONEST_HEADERS)
+        for script in BeautifulSoup(page or "", "html.parser").find_all("script", type="application/ld+json"):
+            try:
+                data = json.loads(script.string or "")
+                item = next(x for x in data.get("@graph", [data]) if x.get("@type") == "Event")
+                start = item["startDate"]
+                if "T" in start and start[11:16] != "00:00":   # midnight means all day
+                    event_date = datetime.strptime(start[:16], "%Y-%m-%dT%H:%M")   # already local time
+                else:   # day only; 7 PM matches how other date-only events are stored
+                    event_date = datetime.strptime(start[:10], "%Y-%m-%d").replace(hour=19)
+                title = clean_text(item["name"])
+            except Exception:
+                continue
+            if not title or event_date < cutoff or "Cancelled" in (item.get("eventStatus") or ""):
+                continue
+            # Venue details vary by listing: any of these can be missing, a list or plain text.
+            place = item.get("location")
+            place = place[0] if isinstance(place, list) and place else place
+            place = place if isinstance(place, dict) else {"name": place if isinstance(place, str) else ""}
+            address = place.get("address")
+            address = address if isinstance(address, dict) else {"streetAddress": address if isinstance(address, str) else ""}
+            geo = place.get("geo") if isinstance(place.get("geo"), dict) else {}
+            where = ", ".join(x for x in (place.get("name"), address.get("streetAddress"),
+                                          address.get("addressLocality")) if x)
+            try:
+                lat, lon = float(geo.get("latitude") or default_lat), float(geo.get("longitude") or default_lon)
+            except (TypeError, ValueError):
+                lat, lon = default_lat, default_lon
+            events.append({
+                "id": create_event_id(title, event_date.isoformat(), source_name),
+                "title": title,
+                "date": event_date.isoformat(),
+                "location": clean_text(where)[:100] or default_location,
+                "description": clean_text(item.get("description") or "")[:200],
+                "source": source_name,
+                "url": url,
+                "latitude": lat,
+                "longitude": lon,
+            })
+            break
+    log_info(f"  ✓ Found {len(events)} events ({kept} kept, {len(events) - kept} new)")
+    return events
+
+
 async def scrape_visit_raleigh(session: aiohttp.ClientSession) -> List[Dict]:
     """visitraleigh.com — official Raleigh CVB events calendar.
 
     The events page builds its list in the browser from a feed that refuses outside requests, so
-    this reads the published sitemap and the structured data on each event page instead. Events
-    found on earlier runs are kept while still listed; only the newest unseen pages are fetched."""
+    this reads the published sitemap and event pages instead, newest listings first."""
     log_info("Scraping Visit Raleigh...")
-    events = []
-    source_name = "Visit Raleigh"
-    base_url = "https://www.visitraleigh.com"
     try:
-        sitemap = await fetch_url(f"{base_url}/sitemap.xml", session, HONEST_HEADERS)
+        sitemap = await fetch_url("https://www.visitraleigh.com/sitemap.xml", session, HONEST_HEADERS)
         listed = {}   # url -> event number (higher = added more recently)
         for url, number in re.findall(r"<loc>\s*(https://www\.visitraleigh\.com/event/[^<\s]+?/(\d+)/)\s*</loc>", sitemap or ""):
             listed[html_unescape(url)] = int(number)
         if not listed:
             log_warn("Visit Raleigh: no events in the sitemap")
-            return events
-        now = datetime.now()
-        cutoff = now - timedelta(hours=2)
-        try:
-            with open(OUTPUT_FILE) as f:
-                previous = json.load(f).get("events", [])
-        except Exception:
-            previous = []
-        events = [e for e in previous if e.get("source") == source_name and e.get("url") in listed
-                  and datetime.fromisoformat(e["date"]) >= cutoff]
-        known = {e["url"] for e in events}
-        kept = len(events)
-        fresh = sorted((u for u in listed if u not in known), key=listed.get, reverse=True)
-        for n, url in enumerate(fresh[:VISIT_RALEIGH_MAX_PAGES]):
-            if n:
-                await asyncio.sleep(VISIT_RALEIGH_DELAY)
-            page = await fetch_url(url, session, HONEST_HEADERS)
-            for script in BeautifulSoup(page or "", "html.parser").find_all("script", type="application/ld+json"):
-                try:
-                    data = json.loads(script.string or "")
-                    item = next(x for x in data.get("@graph", [data]) if x.get("@type") == "Event")
-                    # Only the day is published; 7 PM matches how other date-only events are stored.
-                    event_date = datetime.strptime(item["startDate"][:10], "%Y-%m-%d").replace(hour=19)
-                    title = clean_text(item["name"])
-                except Exception:
-                    continue
-                if not title or event_date < cutoff or "Cancelled" in item.get("eventStatus", ""):
-                    continue
-                place = item.get("location") or {}
-                address = place.get("address") or {}
-                geo = place.get("geo") or {}
-                where = ", ".join(x for x in (place.get("name"), address.get("streetAddress"),
-                                              address.get("addressLocality")) if x)
-                events.append({
-                    "id": create_event_id(title, event_date.isoformat(), source_name),
-                    "title": title,
-                    "date": event_date.isoformat(),
-                    "location": clean_text(where)[:100] or "Raleigh, NC",
-                    "description": clean_text(item.get("description") or "")[:200],
-                    "source": source_name,
-                    "url": url,
-                    "latitude": float(geo.get("latitude") or 35.7796),
-                    "longitude": float(geo.get("longitude") or -78.6382),
-                })
-                break
-        log_info(f"  ✓ Found {len(events)} events ({kept} kept, {len(events) - kept} new)")
+            return []
+        return await _scrape_event_pages(
+            session, "Visit Raleigh", sorted(listed, key=listed.get, reverse=True),
+            VISIT_RALEIGH_MAX_PAGES, VISIT_RALEIGH_DELAY, "Raleigh, NC", 35.7796, -78.6382)
     except Exception as e:
         log_error(f"  ✗ Visit Raleigh error: {e}")
-    return events
+    return []
 
 
 async def scrape_indy_week(session: aiohttp.ClientSession) -> List[Dict]:
@@ -660,117 +683,23 @@ async def scrape_indy_week(session: aiohttp.ClientSession) -> List[Dict]:
 
 
 async def scrape_visit_durham(session: aiohttp.ClientSession) -> List[Dict]:
-    """discoverdurham.com — Durham tourism events (visitdurham.com redirects here)."""
+    """discoverdurham.com — Durham tourism events, from the site's event sitemap and pages."""
     log_info("Scraping Discover Durham...")
-    events = []
-    source_name = "Visit Durham"
-    base_url = "https://www.discoverdurham.com"
     try:
-        # Try iCal
-        for ical_path in ["/events/?ical=1", "/events/ical/"]:
-            ical_raw = await fetch_url(f"{base_url}{ical_path}", session)
-            if ical_raw and 'BEGIN:VCALENDAR' in ical_raw:
-                events = parse_ical_feed(ical_raw, source_name, "Durham, NC", 35.9940, -78.8986, f"{base_url}/events/")
-                if events:
-                    log_info(f"  ✓ Found {len(events)} events via iCal")
-                    return events
-        html = await fetch_url(f"{base_url}/events/", session) or await fetch_with_geekflare(f"{base_url}/events/", session)
-        if not html:
-            return events
-        soup = BeautifulSoup(html, 'html.parser')
-        cutoff = datetime.now() - timedelta(hours=2)
-        seen = set()
-        # JSON-LD
-        for script in soup.find_all('script', type='application/ld+json'):
-            try:
-                data = json.loads(script.string or '')
-                items = data if isinstance(data, list) else [data]
-                for item in items:
-                    if 'Event' not in item.get('@type', ''):
-                        continue
-                    title_text = clean_text(item.get('name', ''))
-                    start_date = item.get('startDate', '')
-                    if not title_text or not start_date:
-                        continue
-                    try:
-                        dt_clean = re.sub(r'[+-]\d{2}:\d{2}$', '', start_date)
-                        event_date = datetime.strptime(dt_clean[:16], '%Y-%m-%dT%H:%M')
-                    except Exception:
-                        continue
-                    if event_date < cutoff:
-                        continue
-                    key = f"{title_text.lower()}_{event_date.date()}"
-                    if key in seen:
-                        continue
-                    seen.add(key)
-                    events.append({
-                        "id": create_event_id(title_text, event_date.isoformat(), source_name),
-                        "title": title_text,
-                        "date": event_date.isoformat(),
-                        "location": "Durham, NC",
-                        "description": clean_text(item.get('description', ''))[:200],
-                        "source": source_name,
-                        "url": item.get('url', f"{base_url}/events/"),
-                        "latitude": 35.9940,
-                        "longitude": -78.8986,
-                    })
-            except Exception:
-                continue
-        if not events:
-            # Full month name date regex fallback for CVB-style HTML
-            events = _parse_tribe_events(soup, source_name, f"{base_url}/events/", "Durham, NC", 35.9940, -78.8986, base_url)
-        if not events:
-            # discoverdurham.com uses concatenated dates like "May192026" as link text
-            concat_date_re = re.compile(
-                r'^(January|February|March|April|May|June|July|August|September|October|November|December)'
-                r'(\d{1,2})(\d{4})$',
-                re.IGNORECASE
-            )
-            for a_tag in soup.find_all('a', href=re.compile(r'/events/')):
-                date_text = clean_text(a_tag.get_text())
-                dm = concat_date_re.match(date_text)
-                if not dm:
-                    continue
-                month = dm.group(1).title()
-                day = dm.group(2)
-                year = int(dm.group(3))
-                event_date = parse_date_time(month, day, year=year, time_str="12:00 pm")
-                if not event_date or event_date < cutoff:
-                    continue
-                # Title is usually in a heading sibling or the href itself
-                card = a_tag.parent
-                title_tag = card.find(['h2', 'h3', 'h4']) if card else None
-                if not title_tag:
-                    card = card.parent if card else None
-                    title_tag = card.find(['h2', 'h3', 'h4']) if card else None
-                if not title_tag:
-                    continue
-                title_link = title_tag.find('a') or title_tag
-                title_text = clean_text(title_link.get_text())
-                if not title_text or len(title_text) < 4:
-                    continue
-                event_url = title_link.get('href', f"{base_url}/events/") if hasattr(title_link, 'get') else f"{base_url}/events/"
-                if event_url.startswith('/'):
-                    event_url = base_url + event_url
-                key = f"{title_text.lower()}_{event_date.date()}"
-                if key in seen:
-                    continue
-                seen.add(key)
-                events.append({
-                    "id": create_event_id(title_text, event_date.isoformat(), source_name),
-                    "title": title_text,
-                    "date": event_date.isoformat(),
-                    "location": "Durham, NC",
-                    "description": "",
-                    "source": source_name,
-                    "url": event_url,
-                    "latitude": 35.9940,
-                    "longitude": -78.8986,
-                })
-        log_info(f"  ✓ Found {len(events)} events")
+        sitemap = await fetch_url(
+            "https://www.discoverdurham.com/sitemaps-1-event-default-1-sitemap.xml", session, HONEST_HEADERS)
+        listed = [html_unescape(u) for u in re.findall(
+            r"<loc>\s*(https://www\.discoverdurham\.com/events/[^<\s]+)\s*</loc>", sitemap or "")]
+        if not listed:
+            log_warn("Visit Durham: no events in the sitemap")
+            return []
+        random.shuffle(listed)   # no useful order; this way every page gets its turn
+        return await _scrape_event_pages(
+            session, "Visit Durham", listed, VISIT_DURHAM_MAX_PAGES, VISIT_DURHAM_DELAY,
+            "Durham, NC", 35.9940, -78.8986)
     except Exception as e:
         log_error(f"  ✗ Visit Durham error: {e}")
-    return events
+    return []
 
 
 def _parse_dpac_list(html: str, seen: set) -> List[Dict]:
@@ -1823,104 +1752,62 @@ async def scrape_red_hat_amphitheater(session: aiohttp.ClientSession) -> List[Di
 
 
 async def scrape_the_ritz(session: aiohttp.ClientSession) -> List[Dict]:
-    """ritzraleigh.com — The Ritz, Raleigh music venue."""
+    """The Ritz, Raleigh music venue, from Ticketmaster's official Discovery API.
+
+    ritzraleigh.com blocks automated visitors, so this uses the ticket seller's public API.
+    Needs a free key from developer.ticketmaster.com in the TICKETMASTER_API_KEY secret."""
     log_info("Scraping The Ritz (Raleigh)...")
     events = []
     source_name = "The Ritz"
-    base_url = "https://www.ritzraleigh.com"
-    location = "The Ritz, 2820 Industrial Dr, Raleigh, NC"
+    api = "https://app.ticketmaster.com/discovery/v2"
+    if not TICKETMASTER_API_KEY:
+        log_warn("TICKETMASTER_API_KEY not set — skipping The Ritz")
+        return events
+
+    async def call(path: str, **params) -> Dict:
+        # Not fetch_url: it logs addresses, and this one contains the key.
+        response = await session.get(f"{api}/{path}?{urlencode({**params, 'apikey': TICKETMASTER_API_KEY})}",
+                                     headers=HONEST_HEADERS, timeout=aiohttp.ClientTimeout(total=20))
+        body = await response.text()
+        if response.status != 200:
+            raise RuntimeError(f"Ticketmaster returned {response.status}")
+        return json.loads(body).get("_embedded", {})
+
     try:
-        html = await fetch_url(base_url, session) or await fetch_with_geekflare(base_url, session)
-        if not html:
+        venues = (await call("venues.json", keyword="Ritz", stateCode="NC", countryCode="US", size=50)).get("venues", [])
+        venue_ids = [v["id"] for v in venues if "ritz" in v.get("name", "").lower()
+                     and v.get("city", {}).get("name", "").lower() == "raleigh"]
+        if not venue_ids:
+            log_warn("The Ritz: venue not found on Ticketmaster")
             return events
-        soup = BeautifulSoup(html, 'html.parser')
+        found = (await call("events.json", venueId=",".join(venue_ids), size=100, sort="date,asc")).get("events", [])
         cutoff = datetime.now() - timedelta(hours=2)
         seen = set()
-        # Try JSON-LD first
-        for script in soup.find_all('script', type='application/ld+json'):
-            try:
-                data = json.loads(script.string or '')
-                items = data if isinstance(data, list) else [data]
-                for item in items:
-                    if 'Event' not in item.get('@type', ''):
-                        continue
-                    title_text = clean_text(item.get('name', ''))
-                    start_date = item.get('startDate', '')
-                    if not title_text or not start_date:
-                        continue
-                    try:
-                        dt_clean = re.sub(r'[+-]\d{2}:\d{2}$', '', start_date)
-                        event_date = datetime.strptime(dt_clean[:16], '%Y-%m-%dT%H:%M')
-                    except Exception:
-                        continue
-                    if event_date < cutoff:
-                        continue
-                    key = f"{title_text.lower()}_{event_date.date()}"
-                    if key in seen:
-                        continue
-                    seen.add(key)
-                    events.append({
-                        "id": create_event_id(title_text, event_date.isoformat(), source_name),
-                        "title": title_text,
-                        "date": event_date.isoformat(),
-                        "location": location,
-                        "description": clean_text(item.get('description', ''))[:200],
-                        "source": source_name,
-                        "url": item.get('url', base_url),
-                        "latitude": 35.8468,
-                        "longitude": -78.6379,
-                    })
-            except Exception:
+        for item in found:
+            dates = item.get("dates", {})
+            start = dates.get("start", {})
+            title = clean_text(item.get("name", ""))
+            if not title or not start.get("localDate") or dates.get("status", {}).get("code") == "cancelled":
                 continue
-        if not events:
-            # HTML fallback: date split as "Fri\n24\nJul" across sibling divs above the title link
-            date_re = re.compile(
-                r'(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)[\s\n]+(\d{1,2})[\s\n]+'
-                r'(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)(?:[\s\n]+(\d{4}))?',
-                re.IGNORECASE
-            )
-            time_re = re.compile(r'(\d{1,2}(?::\d{2})?\s*(?:am|pm))', re.IGNORECASE)
-            for a_tag in soup.find_all('a', href=re.compile(r'ritzraleigh\.com|/event')):
-                title_text = clean_text(a_tag.get_text())
-                if not title_text or len(title_text) < 4:
-                    continue
-                event_url = a_tag.get('href', base_url)
-                if event_url.startswith('/'):
-                    event_url = base_url + event_url
-                # Walk up to find the event card container that includes the date
-                block = a_tag.parent
-                block_text = block.get_text() if block else ''
-                dm = date_re.search(block_text)
-                if not dm and block and block.parent:
-                    block_text = block.parent.get_text()
-                    dm = date_re.search(block_text)
-                if not dm:
-                    continue
-                day = dm.group(1)
-                month = _MONTH_ABBR.get(dm.group(2)[:3].lower(), dm.group(2).title())
-                year = int(dm.group(3)) if dm.group(3) else datetime.now().year
-                tm = time_re.search(block_text)
-                event_date = parse_date_time(month, day, year=year, time_str=tm.group(1) if tm else "8:00 pm")
-                if not event_date or event_date < cutoff:
-                    continue
-                key = f"{title_text.lower()}_{event_date.date()}"
-                if key in seen:
-                    continue
-                seen.add(key)
-                events.append({
-                    "id": create_event_id(title_text, event_date.isoformat(), source_name),
-                    "title": title_text,
-                    "date": event_date.isoformat(),
-                    "location": location,
-                    "description": "",
-                    "source": source_name,
-                    "url": event_url,
-                    "latitude": 35.8468,
-                    "longitude": -78.6379,
-                })
+            event_date = datetime.strptime(f"{start['localDate']} {(start.get('localTime') or '20:00')[:5]}", "%Y-%m-%d %H:%M")
+            key = f"{title.lower()}_{event_date.date()}"
+            if event_date < cutoff or key in seen:
+                continue
+            seen.add(key)
+            events.append({
+                "id": create_event_id(title, event_date.isoformat(), source_name),
+                "title": title,
+                "date": event_date.isoformat(),
+                "location": "The Ritz, 2820 Industrial Dr, Raleigh, NC",
+                "description": "",
+                "source": source_name,
+                "url": item.get("url") or "https://www.ritzraleigh.com",
+                "latitude": 35.8468,
+                "longitude": -78.6379,
+            })
         log_info(f"  ✓ Found {len(events)} The Ritz events")
     except Exception as e:
-        log_error(f"  ✗ The Ritz error: {e}")
+        log_error(f"  ✗ The Ritz error: {type(e).__name__}: {str(e).replace(TICKETMASTER_API_KEY, '***')}")
     return events
 
 

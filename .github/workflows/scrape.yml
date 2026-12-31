@@ -29,6 +29,7 @@ jobs:
         env:
           GEEKFLARE_API_KEY: ${{ secrets.GEEKFLARE_API_KEY }}
           NPS_API_KEY: ${{ secrets.NPS_API_KEY }}
+          TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
         run: python scrapers/scraper.py
         continue-on-error: true   # commit whatever data collected before failing
 
