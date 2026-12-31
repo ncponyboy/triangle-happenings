@@ -210,6 +210,72 @@
       "longitude": -78.6398083
     },
     {
+      "id": "09afff4e2fdc",
+      "title": "The 495th Annual Capulet Masquerade Ball",
+      "date": "2026-12-31T19:00:00",
+      "location": "Capulet Cocktail Club, 1000 Social St., Ste. 110 The Exchange, Raleigh",
+      "description": "Four ninety five years of mystery. One extraordinary night. Step into an evening of elegance, intrigue and celebration. This New Year's Eve, Capulet transforms into a world of masquerade, where extrao",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/the-495th-annual-capulet-masquerade-ball/113612/",
+      "latitude": 35.8300484,
+      "longitude": -78.6237172
+    },
+    {
+      "id": "835ba9ed6cf7",
+      "title": "New Year's Eve at Dave & Buster's 2026",
+      "date": "2026-12-31T19:00:00",
+      "location": "Dave & Buster's, 1111 Walnut St., Cary",
+      "description": "Celebrate New Year's Eve at Dave & Buster's with arcade thrills, great food and festive fun. Choose a family-friendly daytime countdown, an early evening celebration or a late-night party to welcome 2",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/new-years-eve-at-dave-%26-busters-2026/113599/",
+      "latitude": 35.7714285,
+      "longitude": -78.7616251
+    },
+    {
+      "id": "55f3d092c00d",
+      "title": "The Brass Tap x Bags & Birdies NYE Celebration",
+      "date": "2026-12-31T19:00:00",
+      "location": "The Brass Tap Raleigh, 16 N. West St., Raleigh",
+      "description": "Skip the overpriced downtown cover charges and ring in 2027 with us at The Brass Tap Raleigh for our co-hosted Bags & Birdies New Year\u2019s Eve Celebration! Located right in the heart of Downtown Raleigh",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/the-brass-tap-x-bags-%26-birdies-nye-celebration/113590/",
+      "latitude": 35.7811893,
+      "longitude": -78.6455896
+    },
+    {
+      "id": "9cf7d4326602",
+      "title": "NYE Party at Boxcar",
+      "date": "2026-12-31T19:00:00",
+      "location": "Boxcar Bar + Arcade, 330 W. Davie St., Raleigh",
+      "description": "And absolutely no pressure to have a magical night (though it might happen anyway). \ud83c\udf89 All the classic NYE party favors \u23f0 Midnight countdown to ring in 2027 \ud83c\udf7e Holiday drink specials \ud83d\udd79\ufe0f Arcade games all",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/nye-party-at-boxcar/113587/",
+      "latitude": 35.77603020000001,
+      "longitude": -78.64506
+    },
+    {
+      "id": "a35f0897f7c4",
+      "title": "New Year's Eve Party at Trophy Brewing Five Points",
+      "date": "2026-12-31T19:00:00",
+      "location": "Trophy Five Points, 207 Bickett Blvd., Raleigh",
+      "description": "Trophy Brewing Five Points will host a family-friendly New Year's Eve party, with a ball drop at 7 p.m! Adult tickets include dinner, unlimited Trophy beer and two drink tickets good for beer, wine or",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/new-years-eve-party-at-trophy-brewing-five-points/113572/",
+      "latitude": 35.8006455,
+      "longitude": -78.638761
+    },
+    {
+      "id": "98198645e001",
+      "title": "Saved by the '90s New Year's Eve Party",
+      "date": "2026-12-31T19:00:00",
+      "location": "Super Rad Retro Lounge, 106 Glenwood Ave., Raleigh",
+      "description": "Ring in 2027 at Super Rad Retro Lounge with a 90s throwback party on Glenwood South. DJ MadHunny plays 80s and 90s hits all night, with a 90s costume contest with cash prizes, party favors, a photo bo",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/saved-by-the-90s-new-years-eve-party/113556/",
+      "latitude": 35.7820677,
+      "longitude": -78.64725399999999
+    },
+    {
       "id": "fdcbfd91d9cb",
       "title": "New Year\u2019s Eve Extravaganza at Ponysaurus Brewing Co. \ud83e\udea9\ud83c\udf89",
       "date": "2026-12-31T19:00:00",
@@ -307,17 +373,6 @@
       "url": "https://www.discoverdurham.com/events/new-years-sapphic-speakeasy/",
       "latitude": 35.9965255,
       "longitude": -78.9036678
-    },
-    {
-      "id": "7ee101cff450",
-      "title": "NYE Party",
-      "date": "2026-12-31T20:00:00",
-      "location": "Boxcar Bar + Arcade, 621 Foster St, Durham",
-      "description": "A fresh year deserves a proper send-off to the last one. Join Boxcar on December 31st from 8pm-2am for a fuss-free, fun-filled end to 2026: \ud83c\udfa7 DJ Drop spinning",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/nye-party/",
-      "latitude": 36.0032384,
-      "longitude": -78.9017232
     },
     {
       "id": "12af7b63b6e0",
@@ -428,17 +483,6 @@
       "url": "https://www.discoverdurham.com/events/queereoke-karaoke/",
       "latitude": 35.9906486,
       "longitude": -78.8966359
-    },
-    {
-      "id": "933d6aa99107",
-      "title": "New Year's Eve Party",
-      "date": "2026-12-31T21:00:00",
-      "location": "Primrose Bar & Lounge, 111 W Main Street, Durham",
-      "description": "Ring in 2027 at Primrose Bar & Lounge, a downtown Durham lounge hosting a New Year's Eve Party on Thursday, December 31, 2026. The celebration starts at",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/new-years-eve-party/",
-      "latitude": 35.995129,
-      "longitude": -78.9012738
     },
     {
       "id": "e7cdb58febe1",
@@ -804,6 +848,28 @@
       "longitude": -78.6586512
     },
     {
+      "id": "8920a8d3e76f",
+      "title": "Distillery Tours",
+      "date": "2027-01-02T19:00:00",
+      "location": "Boatman Spirits Co., 713 Seaboard Station Dr., Raleigh",
+      "description": "Raleigh's Boatman Spirits Co. offers distillery tours which include a tasting. Boatman Spirits Co. is a craft cocktail bar, restaurant and distillery.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/distillery-tours/113580/",
+      "latitude": 35.7896388,
+      "longitude": -78.6396733
+    },
+    {
+      "id": "90bf84a12766",
+      "title": "Live Music: Maskell Freeman Band",
+      "date": "2027-01-02T19:00:00",
+      "location": "Peak of the Vine, 301 N Salem St STE 101, Apex",
+      "description": "Saturday night live music with the Maskell Freeman Band, 8\u201311 PM, at Peak of the Vine, a wine bar in historic downtown Apex. Wine, cocktails, bourbon and charcuterie. Reserve your table at peakofthevi",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/live-music%3a-maskell-freeman-band/113577/",
+      "latitude": 35.7330815,
+      "longitude": -78.8505785
+    },
+    {
       "id": "d1fe5b14e215",
       "title": "Downtown Durham Food Tour with Taste Carolina",
       "date": "2027-01-02T19:00:00",
@@ -978,6 +1044,28 @@
       "url": "https://moreheadplanetarium.org/calendar/carolina-skies-559/",
       "latitude": 35.9133,
       "longitude": -79.0521
+    },
+    {
+      "id": "f695d1b6aab1",
+      "title": "Yoga at Trophy Brewing",
+      "date": "2027-01-03T19:00:00",
+      "location": "Trophy Brewing Co. + Taproom, 656 Maywood Ave, Raleigh",
+      "description": "Trophy Brewing's Maywood location is hosting fun, beginner-friendly Yoga sessions at every Sunday! This 60-minute flow class is held inside the brewery or outside on the lawn depending on the weather.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/yoga-at-trophy-brewing/113582/",
+      "latitude": 35.7616045,
+      "longitude": -78.65702209999999
+    },
+    {
+      "id": "b4968dada3f3",
+      "title": "Paint and Sip: Starry Night",
+      "date": "2027-01-03T19:00:00",
+      "location": "House of Hops, 6909 Glenwood Ave., Raleigh",
+      "description": "Meet new people, catch up with friends and create Starry Night in this paint and sip class hosted by Instructor Celia. Book a fun-filled evening of painting and socializing!",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/paint-and-sip%3a-starry-night/113566/",
+      "latitude": 35.8630705,
+      "longitude": -78.7136989
     },
     {
       "id": "c7e945ab3a7d",
@@ -1398,6 +1486,17 @@
       "longitude": -78.6398083
     },
     {
+      "id": "d7a16eaecf90",
+      "title": "Dry Gin-uary Cocktail Class",
+      "date": "2027-01-05T19:00:00",
+      "location": "Boatman Spirits Co., 713 Seaboard Station Dr., Raleigh",
+      "description": "Boatman Spirits Co. hosts a monthly cocktail class called \"A Parting Class.\" The name plays on \"the parting glass,\" a Scottish tradition of sharing a last drink at the end of a gathering. This class i",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/dry-gin-uary-cocktail-class/113584/",
+      "latitude": 35.7896388,
+      "longitude": -78.6396733
+    },
+    {
       "id": "4f7a16ee80a7",
       "title": "Trivia Night @ DSSOLVR (FREE & Dog Friendly!)",
       "date": "2027-01-05T19:00:00",
@@ -1728,6 +1827,17 @@
       "longitude": -78.8069823
     },
     {
+      "id": "39e5ca22aedf",
+      "title": "Peter Lamb Presents Jazz Night",
+      "date": "2027-01-06T19:00:00",
+      "location": "Boatman Spirits Co., 713 Seaboard Station Dr., Raleigh",
+      "description": "Boatman Spirits Co. has teamed up with Raleigh musician Peter Lamb on a weekly jazz series featuring Grammy-nominated artists and local favorites. Upcoming lineup: Jan. 6: Peter Lamb Trio. Jan. 13: Si",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/peter-lamb-presents-jazz-night/113583/",
+      "latitude": 35.7896388,
+      "longitude": -78.6396733
+    },
+    {
       "id": "e899ce3401e8",
       "title": "Music Bingo Wednesdays at Ponysaurus Brewing Co.",
       "date": "2027-01-06T19:00:00",
@@ -1968,6 +2078,17 @@
       "url": "https://www.visitraleigh.com/event/longform-house-teams/113734/",
       "latitude": 35.7939173,
       "longitude": -78.6883692
+    },
+    {
+      "id": "daa9d2fbda59",
+      "title": "Robert Broderson and Horace Farlowe: Paintings and Sculpture from the 20th Century",
+      "date": "2027-01-07T19:00:00",
+      "location": "Gallery C, 540 N. Blount St., Raleigh",
+      "description": "Gallery C presents Robert Broderson and Horace Farlowe: Paintings and Sculpture from the 20th Century. This exhibition brings together two distinctive voices of twentieth-century art, pairing Broderso",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/robert-broderson-and-horace-farlowe%3a-paintings-and-sculpture-from-the-20th-century/113617/",
+      "latitude": 35.7876128,
+      "longitude": -78.63576599999999
     },
     {
       "id": "f1bb195e8525",
@@ -2465,6 +2586,17 @@
       "longitude": -78.638023
     },
     {
+      "id": "f2217acec630",
+      "title": "Pasta Making With Chef Lucas",
+      "date": "2027-01-09T19:00:00",
+      "location": "Boatman Spirits Co., 713 Seaboard Station Dr, Raleigh",
+      "description": "Learn time-honored techniques to create pasta from scratch, paired with a delicious homemade Alfredo sauce. Begin by mastering a traditional pasta dough recipe using flour, eggs, salt and olive oil. T",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/pasta-making-with-chef-lucas/113561/",
+      "latitude": 35.7896388,
+      "longitude": -78.6396733
+    },
+    {
       "id": "3115008f419c",
       "title": "Saba Taj's ephemera exhibition",
       "date": "2027-01-09T19:00:00",
@@ -2694,6 +2826,28 @@
       "url": "https://www.visitraleigh.com/event/stephens-pharmacy-with-plank-jones/113660/",
       "latitude": 35.7773903,
       "longitude": -78.638023
+    },
+    {
+      "id": "a7d3a55db74c",
+      "title": "Original artwork reveal",
+      "date": "2027-01-10T19:00:00",
+      "location": "Saint Andrews Presbyterian Church, 7506 Falls of Neuse Rd, RALEIGH",
+      "description": "Fifty years of faith, fellowship and community will come to life in brilliant color when Saint Andrews Presbyterian Church unveils an original five-panel sanctuary mural created by Raleigh artist and ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/original-artwork-reveal/113571/",
+      "latitude": 35.8866968,
+      "longitude": -78.6265128
+    },
+    {
+      "id": "a63358ab9d33",
+      "title": "Cooking Class: Sushi Making With Chef Jenny",
+      "date": "2027-01-10T19:00:00",
+      "location": "House of Hops, 6909 Glenwood Ave., Raleigh",
+      "description": "Make sushi with Chef Jenny in a hands-on class. Learn to season sushi rice, build California rolls with avocado, cucumber and surimi, and assemble vegetable rolls with avocado, cucumber and mango. Pra",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/cooking-class%3a-sushi-making-with-chef-jenny/113562/",
+      "latitude": 35.8630705,
+      "longitude": -78.7136989
     },
     {
       "id": "b9e47451df0f",
@@ -3433,6 +3587,17 @@
       "longitude": -78.638023
     },
     {
+      "id": "978ac0778c7e",
+      "title": "Candlelight: Tribute to Michael Jackson",
+      "date": "2027-01-16T19:00:00",
+      "location": "Jones Chapel at Meredith College, 3800 Hillsborough Rd, Raleigh",
+      "description": "Candlelight concerts bring the magic of a live, multi-sensory musical experience to awe-inspiring locations like never seen before in Raleigh.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/candlelight%3a-tribute-to-michael-jackson/113618/",
+      "latitude": 35.7972072,
+      "longitude": -78.689006
+    },
+    {
       "id": "48930d37b82e",
       "title": "Film Trivia",
       "date": "2027-01-16T19:00:00",
@@ -3629,6 +3794,17 @@
       "url": "https://www.visitraleigh.com/event/bass-battery-x-st-divine-x-secret-monkey-weekend/113820/",
       "latitude": 35.777175,
       "longitude": -78.636884
+    },
+    {
+      "id": "37ce10e84366",
+      "title": "Paint and Sip: Winter Cardinal",
+      "date": "2027-01-17T19:00:00",
+      "location": "House of Hops, 6909 Glenwood Ave., Raleigh",
+      "description": "Embrace the season's charm with a guided paint and sip session led by Instructor Celia and her team. Delve into the enchanting painting Winter Cardinal that captures the magic of winter, ideal for coz",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/paint-and-sip%3a-winter-cardinal/113567/",
+      "latitude": 35.8630705,
+      "longitude": -78.7136989
     },
     {
       "id": "af4ee7b96b53",
@@ -3851,6 +4027,17 @@
       "longitude": -78.6398083
     },
     {
+      "id": "c3bd5a9b97ac",
+      "title": "Wine Tasting on the Rooftop",
+      "date": "2027-01-21T19:00:00",
+      "location": "10th & Terrace at Residence Inn Raleigh Downtown, 616 S. Salisbury St., Raleigh",
+      "description": "Join us from 5\u20137 PM on January 21st at 10th & Terrace for a complimentary rooftop wine tasting experience. Guided by Laurence Vuelta of Sunrise Wine, this tasting offers the opportunity to explore a c",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/wine-tasting-on-the-rooftop/113607/",
+      "latitude": 35.7725057,
+      "longitude": -78.64079219999999
+    },
+    {
       "id": "41ce7a44971d",
       "title": "Peter Antoniou",
       "date": "2027-01-21T19:00:00",
@@ -3959,6 +4146,17 @@
       "url": "https://www.visitraleigh.com/event/an-evening-with-ashni/113625/",
       "latitude": 35.9741741,
       "longitude": -78.5087038
+    },
+    {
+      "id": "0f2ada484dc6",
+      "title": "Ben Rosenblum Trio Live at the Halle Cultural Center",
+      "date": "2027-01-22T19:00:00",
+      "location": "The Halle Cultural Arts Center, 237 N. Salem St., Apex",
+      "description": "Experience the vibrant, genre-spanning sound of Ben Rosenblum, an acclaimed pianist, accordionist, composer, and bandleader. Performing across 25+ countries, Rosenblum has shared the stage with Grammy",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/ben-rosenblum-trio-live-at-the-halle-cultural-center/113585/",
+      "latitude": 35.7326745,
+      "longitude": -78.8504403
     },
     {
       "id": "a17995876760",
@@ -4071,6 +4269,28 @@
       "longitude": -78.6398083
     },
     {
+      "id": "a0b51d642417",
+      "title": "Alterations Bootcamp",
+      "date": "2027-01-23T19:00:00",
+      "location": "Plum, 505 S. Blount St., Raleigh",
+      "description": "This class will show you some of the most basic tricks and methods of altering your clothes both by hand and with a sewing machine. Some sewing skills recommended.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/alterations-bootcamp/113588/",
+      "latitude": 35.7737694,
+      "longitude": -78.6365713
+    },
+    {
+      "id": "4df7f8ea5d59",
+      "title": "Groove Therapy at Bitter Social: featuring Reefbum, B2B, & Woller",
+      "date": "2027-01-23T19:00:00",
+      "location": "Bitter Social, 104 S. Wilmington St. above Centro, Raleigh",
+      "description": "Join us Saturday, January 23rd, 2027 with @reefbum_ & @markwollerman behind the decks ready to take you through a therapy session full of House, Groovy House & Disco House! Consider this your group th",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/groove-therapy-at-bitter-social%3a-featuring-reefbum-b2b-%26-woller/113586/",
+      "latitude": 35.77926,
+      "longitude": -78.6384398
+    },
+    {
       "id": "a53a0dadeb6e",
       "title": "Madgrrl",
       "date": "2027-01-23T19:00:00",
@@ -4181,6 +4401,28 @@
       "longitude": -78.8909509
     },
     {
+      "id": "99e875533013",
+      "title": "Cocktails & Cuisine Class: Dry-ish January",
+      "date": "2027-01-24T19:00:00",
+      "location": "The Willard Rooftop Lounge, 9 Glenwood Ave., Raleigh",
+      "description": "Start the new year with a fresh take on cocktails at The Willard Rooftop! Join us for our next Cocktails & Cuisine Class: Dry(ish) January. Whether you\u2019re participating in Dry January or simply curiou",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/cocktails-%26-cuisine-class%3a-dry-ish-january/113621/",
+      "latitude": 35.7812661,
+      "longitude": -78.6477774
+    },
+    {
+      "id": "eed5eccb4153",
+      "title": "Cooking Class: Sushi Making With Chef Jenny",
+      "date": "2027-01-24T19:00:00",
+      "location": "House of Hops, 6909 Glenwood Ave., Raleigh",
+      "description": "Make sushi with Chef Jenny in a hands-on class. Learn to season sushi rice, build California rolls with avocado, cucumber and surimi, and assemble vegetable rolls with avocado, cucumber and mango. Pra",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/cooking-class%3a-sushi-making-with-chef-jenny/113563/",
+      "latitude": 35.8630705,
+      "longitude": -78.7136989
+    },
+    {
       "id": "d943728076ed",
       "title": "In Conversation with Chris Fleming",
       "date": "2027-01-24T21:30:00",
@@ -4267,6 +4509,17 @@
       "url": "https://calendar.ncsu.edu/event/av-geeks-animals-at-the-zoo",
       "latitude": 35.787562,
       "longitude": -78.669711
+    },
+    {
+      "id": "ba92580bbca5",
+      "title": "Ole Wines and Tapas",
+      "date": "2027-01-27T19:00:00",
+      "location": "The Loading Dock - 1053, 1053 E. Whitaker Mill Rd., Ste. 115, Raleigh",
+      "description": "Join us for a unique tasting class to experience the vibrant flavors of Spain: from its wines and culinary delights to its exquisite olive oils. Immerse yourself in the rich tradition of tapas and the",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/ole-wines-and-tapas/113600/",
+      "latitude": 35.8089767,
+      "longitude": -78.62125429999999
     },
     {
       "id": "3705c051ae97",
@@ -4511,6 +4764,28 @@
       "longitude": -78.7812738
     },
     {
+      "id": "1f3c6b1e01d4",
+      "title": "Malbec & Empanadas",
+      "date": "2027-01-29T19:00:00",
+      "location": "The Loading Dock - 1053, 1053 E. Whitaker Mill Rd., Ste. 115, Raleigh",
+      "description": "Embark on a captivating journey to Argentina and Uruguay. Unlock the secrets beyond Malbec as we traverse from Salta to Mendoza, indulging in the vibrant flavors of Torront\u00e9s and the rich depths of Bo",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/malbec-%26-empanadas/113601/",
+      "latitude": 35.8089767,
+      "longitude": -78.62125429999999
+    },
+    {
+      "id": "eb7bddfc8e5f",
+      "title": "Candlelight: Disney Love Songs",
+      "date": "2027-01-29T19:00:00",
+      "location": "Merrimon-Wynne House, 500 N Blount St, Raleigh",
+      "description": "Enter a world of enchantment and nostalgia with Candlelight: Disney Love Songs",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/candlelight%3a-disney-love-songs/113592/",
+      "latitude": 35.7862939,
+      "longitude": -78.6357708
+    },
+    {
       "id": "98fba6b39eb5",
       "title": "TREES | Directed & Performed by Sam Green",
       "date": "2027-01-29T19:30:00",
@@ -4597,6 +4872,17 @@
       "url": "https://www.visitraleigh.com/event/an-evening-with-tyler-ramsey/113626/",
       "latitude": 35.9741741,
       "longitude": -78.5087038
+    },
+    {
+      "id": "ecc5e9a24c10",
+      "title": "Build Your Own Bee Hotel",
+      "date": "2027-01-30T19:00:00",
+      "location": "JC Raulston Arboretum at North Carolina State University, 4415 Beryl Rd, Raleigh",
+      "description": "Did you know that North Carolina is home to over 400 species of native bees? While honey bees often steal the spotlight, these native pollinators are the real MVPs, pollinating more efficiently, adapt",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/build-your-own-bee-hotel/113579/",
+      "latitude": 35.7942376,
+      "longitude": -78.69964089999999
     },
     {
       "id": "c62cd0c7fb99",
@@ -4753,6 +5039,17 @@
       "longitude": -78.6455669
     },
     {
+      "id": "b94f409b4674",
+      "title": "Battle of Piedmont",
+      "date": "2027-02-03T19:00:00",
+      "location": "The Loading Dock - 1053, 1053 E. Whitaker Mill Rd., Ste. 115, Raleigh",
+      "description": "Six exceptional wines. Italian bites. One legendary wine region. Journey to Piemonte (Piedmont), a land of mist-covered vineyards, charming medieval villages, prized truffles, artisan cheeses and some",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/battle-of-piedmont/113602/",
+      "latitude": 35.8089767,
+      "longitude": -78.62125429999999
+    },
+    {
       "id": "7d33a311e3b5",
       "title": "Xscape: The Xscape Room Tour",
       "date": "2027-02-03T19:30:00",
@@ -4784,6 +5081,17 @@
       "url": "https://www.visitraleigh.com/event/jac-cains-2nd-annual-65th-birthday-fandango%3a-the-poonhounds-w-whoop/113826/",
       "latitude": 35.777175,
       "longitude": -78.636884
+    },
+    {
+      "id": "c1e4fa56f0fb",
+      "title": "Candlelight: Featuring Vivaldi\u2019s Four Seasons & More",
+      "date": "2027-02-04T19:00:00",
+      "location": "Merrimon-Wynne House, 500 N Blount St, Raleigh",
+      "description": "Candlelight concerts bring the magic of a live, multi-sensory musical experience to awe-inspiring locations like never seen before in Raleigh",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/candlelight%3a-featuring-vivaldi%e2%80%99s-four-seasons-%26-more/113593/",
+      "latitude": 35.7862939,
+      "longitude": -78.6357708
     },
     {
       "id": "176b970c02c0",
@@ -4861,6 +5169,17 @@
       "url": "https://www.visitraleigh.com/event/total-maniac-hagstorm-doltz-valleta/113722/",
       "latitude": 35.7771353,
       "longitude": -78.6398083
+    },
+    {
+      "id": "3394d6e95897",
+      "title": "Sensory 101",
+      "date": "2027-02-05T19:00:00",
+      "location": "The Loading Dock - 1053, 1053 E. Whitaker Mill Rd., Ste. 115, Raleigh",
+      "description": "Unlock the secrets of wine tasting and elevate your palate with our fun, educational in-classroom experience! From grape to glass, learn the art of smelling and tasting wine like a pro, building your ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/sensory-101/113603/",
+      "latitude": 35.8089767,
+      "longitude": -78.62125429999999
     },
     {
       "id": "8d2f247d8097",
@@ -4984,6 +5303,17 @@
       "longitude": -78.8909509
     },
     {
+      "id": "269ce21572f5",
+      "title": "Brunch with the Beatles",
+      "date": "2027-02-07T19:00:00",
+      "location": "Peak of the Vine, 301 N Salem St STE 101, Apex",
+      "description": "Celebrate 63 years since The Beatles landed at JFK on February 7, 1964, ahead of their historic Ed Sullivan Show debut. Live Beatles music all afternoon and a British food truck outside in historic do",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/brunch-with-the-beatles/113578/",
+      "latitude": 35.7330815,
+      "longitude": -78.8505785
+    },
+    {
       "id": "86dd4050f2b0",
       "title": "Ernest Aines",
       "date": "2027-02-07T19:00:00",
@@ -5072,6 +5402,28 @@
       "longitude": -78.5087038
     },
     {
+      "id": "d1eff5f2b826",
+      "title": "Romantic Reds",
+      "date": "2027-02-11T19:00:00",
+      "location": "The Loading Dock - 1053, 1053 E. Whitaker Mill Rd., Ste. 115, Raleigh",
+      "description": "Embark on a journey to the heart of Italy, where every sip and every bite is infused with passion and history. Dive into the enchanting world of Italian food and wine with our exclusive class, where w",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/romantic-reds/113604/",
+      "latitude": 35.8089767,
+      "longitude": -78.62125429999999
+    },
+    {
+      "id": "af0aeabafdd7",
+      "title": "Candle Making Class: Valentine's Candle Making Workshop",
+      "date": "2027-02-11T19:00:00",
+      "location": "Boatman Spirits Co., 713 Seaboard Station Dr, Raleigh",
+      "description": "Celebrate the season of romance with a relaxed, hands-on class led by Instructor Caroline. You'll discover how to match the right wax and wick, then blend fragrance oils into a Valentine 's-inspired s",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/candle-making-class%3a-valentines-candle-making-workshop/113564/",
+      "latitude": 35.7896388,
+      "longitude": -78.6396733
+    },
+    {
       "id": "72884ff2d21e",
       "title": "Twilight in Concert",
       "date": "2027-02-11T19:30:00",
@@ -5136,6 +5488,28 @@
       "url": "https://www.visitraleigh.com/event/kids-exchange-consignment-sale/113691/",
       "latitude": 35.7951997,
       "longitude": -78.7069772
+    },
+    {
+      "id": "9fb3f3617d1e",
+      "title": "Candlelight: Tribute to The Beatles",
+      "date": "2027-02-12T19:00:00",
+      "location": "Jones Chapel at Meredith College, 3800 Hillsborough Rd, Raleigh",
+      "description": "Experience Candlelight: Tribute to The Beatles at Jones Chapel in Raleigh.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/candlelight%3a-tribute-to-the-beatles/113619/",
+      "latitude": 35.7980843,
+      "longitude": -78.6911894
+    },
+    {
+      "id": "a327cab7da6a",
+      "title": "Champagne & Friends - The Luxe Edition",
+      "date": "2027-02-12T19:00:00",
+      "location": "The Loading Dock - 1053, 1053 E. Whitaker Mill Rd., Ste. 115, Raleigh",
+      "description": "Our signature Champagne & Friends experience, reimagined with a touch of luxury. Discover some of the finest expressions of Champagne and the world\u2019s most celebrated sparkling wine regions, from excep",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/champagne-%26-friends-the-luxe-edition/113606/",
+      "latitude": 35.8089767,
+      "longitude": -78.62125429999999
     },
     {
       "id": "b08a691dac2a",
@@ -5413,6 +5787,61 @@
       "longitude": -78.638023
     },
     {
+      "id": "34b0d87773a2",
+      "title": "Paint and Sip: Love Brids",
+      "date": "2027-02-14T19:00:00",
+      "location": "House of Hops, 6909 Glenwood Ave., Raleigh",
+      "description": "Join a paint and sip session in Raleigh and ignite the romance with a heartwarming painting, Lovebirds. Book your experience today and express your love through art under the guidance of Instructor Ce",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/paint-and-sip%3a-love-brids/113568/",
+      "latitude": 35.8630705,
+      "longitude": -78.7136989
+    },
+    {
+      "id": "07a6ec5e305d",
+      "title": "Needle Felting Mending Sweaters",
+      "date": "2027-02-14T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Repair your natural fiber sweaters with needle felted designs you will create such as flowers, critters, organic or geometric designs, etc. If you're new to needle felting or have done this craft in t",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/needle-felting-mending-sweaters/113546/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "5e889ae2b651",
+      "title": "Teacher Workday Camp: Sewing Explorations 2nd-8th Grade",
+      "date": "2027-02-15T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Ready for a sewing challenge? This one-day camp is for students who are comfortable using a sewing machine, have completed some basic projects like making a tote bag or pillow, and are ready to try so",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/teacher-workday-camp%3a-sewing-explorations-2nd-8th-grade/113549/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "291ba5ba739b",
+      "title": "Teacher Workday Camp: Makers' Studio 4th-8th Grade",
+      "date": "2027-02-15T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Ready to level up your creativity? Makers' Studio is a dynamic, one-day craft camp designed specifically for 4th through 8th graders. We're diving deep into exciting art forms, focusing on detailed te",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/teacher-workday-camp%3a-makers-studio-4th-8th-grade/113548/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "a42c0a64f447",
+      "title": "Teacher Workday Camp: Craft Sampler",
+      "date": "2027-02-15T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Give your K-3rd grader a creative spin on their school break! Our single-day camp sessions are a perfect blend of unique crafts, fun games, and imaginative play. Each day features a new project that k",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/teacher-workday-camp%3a-craft-sampler/113547/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
       "id": "3e094f8e29cf",
       "title": "The Last Revel",
       "date": "2027-02-15T20:00:00",
@@ -5589,6 +6018,17 @@
       "longitude": -78.5087038
     },
     {
+      "id": "22cf78ed931f",
+      "title": "Candlelight: Disney Love Songs",
+      "date": "2027-02-19T19:00:00",
+      "location": "Merrimon-Wynne House, 500 N Blount St, Raleigh",
+      "description": "Enter a world of enchantment and nostalgia with Candlelight: Disney Love Songs",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/candlelight%3a-disney-love-songs/113594/",
+      "latitude": 35.7862939,
+      "longitude": -78.6357708
+    },
+    {
       "id": "c64cb01a81bd",
       "title": "Carolina Hurricanes vs. Detroit",
       "date": "2027-02-19T19:00:00",
@@ -5721,6 +6161,28 @@
       "longitude": -78.8469666
     },
     {
+      "id": "21c061363a68",
+      "title": "Youth Crochet Level 1: Intro to Crochet",
+      "date": "2027-02-20T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Join us and learn the basics of crochet over two 90 minute sessions and make a square coaster! When students finish this two part class, they will be ready to move up to Youth Crochet - Level 2 and le",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/youth-crochet-level-1%3a-intro-to-crochet/113552/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
+      "id": "58e59c4dbb55",
+      "title": "Youth Sewing Level 1: Intro to Sewing Machines",
+      "date": "2027-02-20T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Do you have a young person in your life who has been asking for a sewing machine or how to use one? This class is perfect to help beginners get started on their sewing journey! Over the course of two ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/youth-sewing-level-1%3a-intro-to-sewing-machines/113551/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
       "id": "60f5056336fc",
       "title": "Laya",
       "date": "2027-02-20T20:00:00",
@@ -5807,6 +6269,17 @@
       "url": "https://www.visitraleigh.com/event/onslaught-profanatica-void/113709/",
       "latitude": 35.7618224,
       "longitude": -78.6577961
+    },
+    {
+      "id": "84d929ec0c33",
+      "title": "Youth Sewing Level 2: Crafting Supplies Bundle",
+      "date": "2027-02-21T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "In our Youth Sewing 2 classes, students will learn how to sew consistent seam allowances as well as learn other sewing skills. In this class, students will sew a crafting supplies bundle that can be u",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/youth-sewing-level-2%3a-crafting-supplies-bundle/113553/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
     },
     {
       "id": "fcaaa62d3168",
@@ -5908,6 +6381,17 @@
       "longitude": -78.6376
     },
     {
+      "id": "be3e5abe3c48",
+      "title": "Candle Making Class: Fun Candle Making",
+      "date": "2027-02-25T19:00:00",
+      "location": "Boatman Spirits Co., 713 Seaboard Station Dr, Raleigh",
+      "description": "You\u2019ll learn how to pick your wax, mix different scents together and pour your candles like a real professional. This creative candle making session is a great way to relax while exploring your creati",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/candle-making-class%3a-fun-candle-making/113565/",
+      "latitude": 35.7896388,
+      "longitude": -78.6396733
+    },
+    {
       "id": "12a8f247fa06",
       "title": "Indie Movie Soundtrack Live: Forrest Nolan",
       "date": "2027-02-25T19:00:00",
@@ -5972,6 +6456,17 @@
       "url": "https://www.visitraleigh.com/event/bleeding-hearts/113669/",
       "latitude": 35.7773879,
       "longitude": -78.6380216
+    },
+    {
+      "id": "28817f5b79f1",
+      "title": "The Jury Experience \u2013 The Deadly Boat Ride",
+      "date": "2027-02-26T19:00:00",
+      "location": "Garner Performing Arts Center, 742 W Garner Rd, Raleigh",
+      "description": "Step into an immersive courtroom trial. As members of the jury, the power to deliver justice rests entirely in your hands. Debate the case, question the motives and cast your votes throughout the show",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/the-jury-experience-%26%238211%3b-the-deadly-boat-ride/113620/",
+      "latitude": 35.7117933,
+      "longitude": -78.612032
     },
     {
       "id": "5a65add17216",
@@ -6148,6 +6643,39 @@
       "url": "https://www.visitraleigh.com/event/rock-your-world-benefit-featuring%3a-whale-%26-the-band-of-brothers/113782/",
       "latitude": 35.7738728,
       "longitude": -78.6374357
+    },
+    {
+      "id": "374eccaee577",
+      "title": "Paint and Sip: Rustic Charm",
+      "date": "2027-02-28T19:00:00",
+      "location": "House of Hops, 6909 Glenwood Ave., Raleigh",
+      "description": "Get ready for a fun night with this paint and sip session hosted by Instructor Celia and her team in Raleigh during which you\u2019ll paint the unique Rustic Charm. You\u2019ll have a blast exploring your creat",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/paint-and-sip%3a-rustic-charm/113569/",
+      "latitude": 35.8630705,
+      "longitude": -78.7136989
+    },
+    {
+      "id": "f1d82b2608c1",
+      "title": "Crochet Level 2: Round Coaster - Spring 2027",
+      "date": "2027-02-28T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "This Round Coaster class teaches techniques of crochet which can be used for projects like amigurumi, rugs, and blankets. In this class, you will learn the Magic Ring technique/crocheting in the round",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/crochet-level-2%3a-round-coaster-spring-2027/113555/",
+      "latitude": 35.8020468,
+      "longitude": -78.5885185
+    },
+    {
+      "id": "cafe7a8f0f92",
+      "title": "Crochet Level 1: Square Coaster",
+      "date": "2027-02-28T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Join Craft Habit's Amy Stagner for this two-part beginner crochet series in our new project based format. You do not have to take both square and round coaster classes but we recommend you do for a mo",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/crochet-level-1%3a-square-coaster/113554/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
     },
     {
       "id": "3f8963dbf21f",
@@ -6425,6 +6953,17 @@
       "longitude": -78.5087038
     },
     {
+      "id": "5b20b1bd81bb",
+      "title": "Candlelight: Tribute to Dolly Parton",
+      "date": "2027-03-06T19:00:00",
+      "location": "Fever, 3800 Hillsborough St., Raleigh",
+      "description": "Candlelight concerts bring the magic of a live, multi-sensory musical experience to awe-inspiring locations like never seen before in Raleigh",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/candlelight%3a-tribute-to-dolly-parton/113595/",
+      "latitude": 35.7980843,
+      "longitude": -78.6911894
+    },
+    {
       "id": "ec104dd4ebcc",
       "title": "Johanna Warren",
       "date": "2027-03-06T19:00:00",
@@ -6557,6 +7096,17 @@
       "longitude": -78.6577961
     },
     {
+      "id": "8e218c40e2d3",
+      "title": "Palate vs. Perception",
+      "date": "2027-03-10T19:00:00",
+      "location": "The Loading Dock - 1053, 1053 E. Whitaker Mill Rd., Ste. 115, Raleigh",
+      "description": "Ever chosen a bottle just because the label looked expensive\u2026 or because it sounded French? You\u2019re not alone. When it comes to wine, your brain is constantly influencing what you think you smell and t",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/palate-vs-perception/113608/",
+      "latitude": 35.8089767,
+      "longitude": -78.62125429999999
+    },
+    {
       "id": "d36936c79bce",
       "title": "VNV Nation",
       "date": "2027-03-10T20:00:00",
@@ -6632,6 +7182,17 @@
       "url": "https://www.visitraleigh.com/event/the-backfires/113648/",
       "latitude": 35.7771353,
       "longitude": -78.6398083
+    },
+    {
+      "id": "483b064a0130",
+      "title": "Sip the Camino",
+      "date": "2027-03-11T19:00:00",
+      "location": "The Loading Dock - 1053, 1053 E. Whitaker Mill Rd., Ste. 115, Raleigh",
+      "description": "Exploring the Wines of Northern Spain. Walk the Camino\u2026 one glass at a time. The Camino de Santiago has inspired travelers, pilgrims, and food lovers for centuries\u2014winding through breathtaking landsca",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/sip-the-camino/113609/",
+      "latitude": 35.8089767,
+      "longitude": -78.62125429999999
     },
     {
       "id": "7150bfcae29c",
@@ -6821,6 +7382,17 @@
       "longitude": -78.612032
     },
     {
+      "id": "26bee73d094e",
+      "title": "Paint and Sip: Peaceful Sunset",
+      "date": "2027-03-14T19:00:00",
+      "location": "House of Hops, 6909 Glenwood Ave., Raleigh",
+      "description": "Grab your friends and create Peaceful Sunset in this paint and sip session hosted by Instructor Celia and team in Raleigh. With step-by-step guidance, you\u2019ll create a stunning piece of art to take hom",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/paint-and-sip%3a-peaceful-sunset/113570/",
+      "latitude": 35.8630705,
+      "longitude": -78.7136989
+    },
+    {
       "id": "758e50d9ae59",
       "title": "Suzanne Vega \u2013 Flying With Angels",
       "date": "2027-03-14T20:00:00",
@@ -6874,6 +7446,17 @@
       "url": "https://www.visitraleigh.com/event/an-evening-with-tish-hinojosa/113631/",
       "latitude": 35.9741741,
       "longitude": -78.5087038
+    },
+    {
+      "id": "1bc29dcedbd7",
+      "title": "Wines From the Bible",
+      "date": "2027-03-19T19:00:00",
+      "location": "The Loading Dock - 1053, 1053 E. Whitaker Mill Rd., Ste. 115, Raleigh",
+      "description": "We\u2019re going back to where it all began! These original wine destinations speak to us through history, culture, food and of course, wine. Come explore the old wines of Greece and Israel with us and tas",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/wines-from-the-bible/113610/",
+      "latitude": 35.8089767,
+      "longitude": -78.62125429999999
     },
     {
       "id": "9033a1a90087",
@@ -7017,6 +7600,17 @@
       "url": "https://www.discoverdurham.com/events/bull-city-food-beer-experience/",
       "latitude": 35.9939816,
       "longitude": -78.9026312
+    },
+    {
+      "id": "149b98e997c9",
+      "title": "Wine 101",
+      "date": "2027-03-21T19:00:00",
+      "location": "The Loading Dock - 1053, 1053 E. Whitaker Mill Rd., Ste. 115, Raleigh",
+      "description": "Step into the world of wine with our fun and fabulously educational wine tasting class. An experience tailor-made for those who sip but want to soar in their wine knowledge! But wait, there\u2019s a twist ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/wine-101/113611/",
+      "latitude": 35.8089767,
+      "longitude": -78.62125429999999
     },
     {
       "id": "3c8211fa12e1",
@@ -8317,6 +8911,17 @@
       "longitude": -78.6577961
     },
     {
+      "id": "24543686332e",
+      "title": "SpringsFest 2027",
+      "date": "2027-04-24T19:00:00",
+      "location": "Holly Springs Chamber of Commerce, 344 Raleigh St, Holly Springs",
+      "description": "SpringsFest is returning to Downtown Holly Springs, and it\u2019s shaping up to be the biggest and best year yet! Hosted by the Holly Springs Chamber of Commerce for the 6th year, SpringsFest has become a ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/springsfest-2027/113573/",
+      "latitude": 35.650256,
+      "longitude": -78.8333986
+    },
+    {
       "id": "89ede24084e0",
       "title": "Earth Day Festival for the Eno",
       "date": "2027-04-24T19:00:00",
@@ -9461,8 +10066,8 @@
       "longitude": -78.9030268
     }
   ],
-  "last_updated": "2026-12-31T16:46:38.079839",
-  "total_events": 860,
+  "last_updated": "2026-12-31T16:58:23.792921",
+  "total_events": 915,
   "sources": [
     "Manual Events",
     "Visit Raleigh",
@@ -9487,7 +10092,7 @@
   ],
   "source_counts": {
     "Manual Events": 0,
-    "Visit Raleigh": 237,
+    "Visit Raleigh": 294,
     "Indy Week": 1,
     "Visit Durham": 255,
     "DPAC": 49,
