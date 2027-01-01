@@ -1,567 +1,6 @@
 {
   "events": [
     {
-      "id": "f6b2e288b745",
-      "title": "The Jug Drop: Nine Years Eve",
-      "date": "2026-12-31T16:00:00",
-      "location": "Glass Jug Downtown, 545 Foster Street, Suite 10, Durham",
-      "description": "Want to ring in the new year AND be in bed at a reasonable hour? Then join Glass Jug to ring in the new year a little bit early with all kinds of festive fun!",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/the-jug-drop-nine-years-eve/",
-      "latitude": 36.0014902,
-      "longitude": -78.9018252
-    },
-    {
-      "id": "e318da08ac49",
-      "title": "New Year's Eve Dinner before the Ball Drop",
-      "date": "2026-12-31T16:00:00",
-      "location": "Flying Bull Restaurant and Brewery, 300 Morris Street, Durham",
-      "description": "New Year's Eve party plans? Eat first. Begin with a \"Champagne Problems\" toast, then enjoy your choice of three courses of Bullvarian steak and seafood",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/new-years-eve-dinner-before-the-ball-drop/",
-      "latitude": 35.9998354,
-      "longitude": -78.9032685
-    },
-    {
-      "id": "adffa5bff8af",
-      "title": "New Year\u2019s Eve Omakase",
-      "date": "2026-12-31T17:00:00",
-      "location": "Dashi Ramen Shop and Izakaya, 415 East Chapel Hill Street, Durham",
-      "description": "Kanpai to the New Year! Celebrate the last evening of 2026 with friends & family at a one-night-only omakase dinner in our cozy izakaya. Experience five",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/new-years-eve-omakase/",
-      "latitude": 35.9970933,
-      "longitude": -78.8992279
-    },
-    {
-      "id": "d75308b6cde9",
-      "title": "New Year\u2019s Eve Dinner at Washington Duke Inn & Golf Club",
-      "date": "2026-12-31T17:00:00",
-      "location": "Washington Duke Inn & Golf Club, 3001 Cameron Blvd, Durham",
-      "description": "Bid farewell to 2026 in style at the AAA Four Diamond Fairview Dining Room, where Area Executive Chef Troy Stauffer's four-course menu brings elegance and",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/new-years-eve-dinner-at-washington-duke-inn-golf-club/",
-      "latitude": 35.9928719,
-      "longitude": -78.946721
-    },
-    {
-      "id": "3e1433d0a981",
-      "title": "Walking Club with Bull City Strollers",
-      "date": "2026-12-31T17:30:00",
-      "location": "Crank Arm Brewing Company, 620 Fernway Ave, Durham",
-      "description": "Join The Bull City Strollers every Thursday for a beer and a walk! Meet at Crank Arm at 5:45pm then go for a 30-40 minute stroll downtown with beers in hand,",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/walking-club-with-bull-city-strollers/",
-      "latitude": 35.9999917,
-      "longitude": -78.905025
-    },
-    {
-      "id": "77946981af03",
-      "title": "high.low",
-      "date": "2026-12-31T17:30:00",
-      "location": "Sips & Sounds at 1619, 1619 Fayetteville Street, Durham",
-      "description": "A weekly gathering for curious minds who enjoy examining life through conversation.Join in for an evening of thoughtful conversation about culture,",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/highlow/",
-      "latitude": 35.9775333,
-      "longitude": -78.9003312
-    },
-    {
-      "id": "f09307643c11",
-      "title": "FestiBull of Lights",
-      "date": "2026-12-31T17:30:00",
-      "location": "Durham Bulls Athletic Park, 409 Blackwell St, Durham",
-      "description": "FestiBull of Lights transforms the Durham Bulls Athletic Park into a dazzling winter wonderland! Stroll through thousands of twinkling lights synchronized to",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/festibull-of-lights/",
-      "latitude": 35.9915488,
-      "longitude": -78.9044238
-    },
-    {
-      "id": "9573c6d21fa1",
-      "title": "First Night Friday",
-      "date": "2026-12-31T18:00:00",
-      "location": "City Plaza, Raleigh",
-      "description": "",
-      "source": "Indy Week",
-      "url": "https://www.artsplosure.org/events#tickets",
-      "latitude": 35.7796,
-      "longitude": -78.6382
-    },
-    {
-      "id": "95888753ebc4",
-      "title": "Thursdays at the Nasher",
-      "date": "2026-12-31T18:00:00",
-      "location": "Nasher Museum of Art, 2001 Campus Drive, Durham",
-      "description": "Join the Nasher Museum of Art every Thursday for an evening at the museum. Evenings range in activities from lectures to film screenings to dance parties!",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/thursdays-at-the-nasher/",
-      "latitude": 35.9990359,
-      "longitude": -78.9290359
-    },
-    {
-      "id": "203cf175a7c6",
-      "title": "New Year\u2019s Eve Pony Run \ud83c\udfc3\u200d\u2640\ufe0f\ud83c\udf89",
-      "date": "2026-12-31T18:30:00",
-      "location": "Ponysaurus Brewing Co., 219 Hood Street, Durham",
-      "description": "Get a running start on 2027! Join for the final Pony Run of the year, with 3- and 5-mile routes. All paces are welcome and it\u2019s free to join in! Stick around",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/new-years-eve-pony-run-%EF%B8%8F/",
-      "latitude": 35.9895936,
-      "longitude": -78.8952565
-    },
-    {
-      "id": "d4f93e7aa040",
-      "title": "Latinos & Latinas Run Club",
-      "date": "2026-12-31T18:30:00",
-      "location": "Glass Jug Downtown, 545 Foster Street, Suite 10, Durham",
-      "description": "Come connect over a run! Hosted by Latinos Run and Latinas Run of Raleigh & Durham, all paces and people are welcome weekly starting at 6:30pm. Follow a",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/latinos-latinas-run-club-3/",
-      "latitude": 36.0014902,
-      "longitude": -78.9018252
-    },
-    {
-      "id": "c2b5c395e882",
-      "title": "Glow NYE 90-Minute Dance Fitness Party",
-      "date": "2026-12-31T18:30:00",
-      "location": "The 360 Approach, 404 Hunt St. Suite 135, Durham",
-      "description": "Join on New Year\u2019s Eve at 6:30 PM for a special 90-minute \"Glow\" dance fitness celebration designed to help you close out the year with joy and intention.",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/glow-nye-90-minute-dance-fitness-party/",
-      "latitude": 36.0003105,
-      "longitude": -78.9028939
-    },
-    {
-      "id": "d0ec77a3ffce",
-      "title": "NYE with Fast Lane",
-      "date": "2026-12-31T19:00:00",
-      "location": "Abbey Road Tavern & Grill - Cary, 1195 W. Chatham St., Cary",
-      "description": "Come ring in 2027 with Fast Lane at a New Year's Eve Party for the ages!",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/nye-with-fast-lane/113850/",
-      "latitude": 35.7706294,
-      "longitude": -78.8069823
-    },
-    {
-      "id": "842b9d1b91d1",
-      "title": "Last Call 2026",
-      "date": "2026-12-31T19:00:00",
-      "location": "Cannonball Music Hall, 2304 Atlantic Ave, Raleigh",
-      "description": "2026 was... a year. We're throwing one last party to send this year packing and brace ourselves for whatever comes next. No resolutions. No expectations. No pressure to become a better person at midni",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/last-call-2026/113841/",
-      "latitude": 35.8106412,
-      "longitude": -78.6188405
-    },
-    {
-      "id": "c9d6ed5e1835",
-      "title": "MASQUEREDD: A REDDHEDD New Year's Eve Experience",
-      "date": "2026-12-31T19:00:00",
-      "location": "The Pour House Music Hall & Record Shop, 224 S Blount St, Raleigh",
-      "description": "Step into the unexpected as REDDHEDD transforms The Pour House into an underground masquerade for New Year's Eve. MASQUEREDD brings together alternative and hyper pop music, underground sounds, and cr",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/masqueredd%3a-a-reddhedd-new-years-eve-experience/113811/",
-      "latitude": 35.777175,
-      "longitude": -78.636884
-    },
-    {
-      "id": "29c888a652a1",
-      "title": "First Night at City of Raleigh Museum",
-      "date": "2026-12-31T19:00:00",
-      "location": "City of Raleigh Museum (COR Museum), 220 Fayetteville St., Ste. 100, Raleigh",
-      "description": "Celebrate ringing in the new year with the City of Raleigh Museum! Fayetteville Street will be a bustling holiday hub, and our doors will be open with festive cheer. We will stay open late so that we ",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/first-night-at-city-of-raleigh-museum/113747/",
-      "latitude": 35.7776668,
-      "longitude": -78.6397472
-    },
-    {
-      "id": "43ddc6231718",
-      "title": "Soft Opening at Madeleine",
-      "date": "2026-12-31T19:00:00",
-      "location": "Madeleine, 421 N. Harrington St., Ste. 110, Raleigh",
-      "description": "Dear Raleigh It is with eagerness and earnest feelings I would like to personally invite each of you to the opening of our newest space built for you and the most important day in our history in Ralei",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/soft-opening-at-madeleine/113744/",
-      "latitude": 35.7866226,
-      "longitude": -78.6448738
-    },
-    {
-      "id": "36587cfddf6a",
-      "title": "New Year\u2019s Eve Party: Malort Toast at Midnight",
-      "date": "2026-12-31T19:00:00",
-      "location": "Slim's Dive Bar, 227 S. Wilmington St., Raleigh",
-      "description": "New Year\u2019s Eve Party: Malort Shots at Midnight.",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/new-year%e2%80%99s-eve-party%3a-malort-toast-at-midnight/113655/",
-      "latitude": 35.7773903,
-      "longitude": -78.638023
-    },
-    {
-      "id": "ffc635e0ec81",
-      "title": "Living in Y2K - NYE Early 2000's Dance Party",
-      "date": "2026-12-31T19:00:00",
-      "location": "KINGS, 14 W. Martin St., Raleigh",
-      "description": "We're back in Raleigh throwing the biggest NYE party since the turn of the millennium. Nothing but the best throwback hits and remixes spinning all night long. A Costume Contest with $100 Cash Prize. ",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/living-in-y2k-nye-early-2000s-dance-party/113642/",
-      "latitude": 35.7771353,
-      "longitude": -78.6398083
-    },
-    {
-      "id": "09afff4e2fdc",
-      "title": "The 495th Annual Capulet Masquerade Ball",
-      "date": "2026-12-31T19:00:00",
-      "location": "Capulet Cocktail Club, 1000 Social St., Ste. 110 The Exchange, Raleigh",
-      "description": "Four ninety five years of mystery. One extraordinary night. Step into an evening of elegance, intrigue and celebration. This New Year's Eve, Capulet transforms into a world of masquerade, where extrao",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/the-495th-annual-capulet-masquerade-ball/113612/",
-      "latitude": 35.8300484,
-      "longitude": -78.6237172
-    },
-    {
-      "id": "835ba9ed6cf7",
-      "title": "New Year's Eve at Dave & Buster's 2026",
-      "date": "2026-12-31T19:00:00",
-      "location": "Dave & Buster's, 1111 Walnut St., Cary",
-      "description": "Celebrate New Year's Eve at Dave & Buster's with arcade thrills, great food and festive fun. Choose a family-friendly daytime countdown, an early evening celebration or a late-night party to welcome 2",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/new-years-eve-at-dave-%26-busters-2026/113599/",
-      "latitude": 35.7714285,
-      "longitude": -78.7616251
-    },
-    {
-      "id": "55f3d092c00d",
-      "title": "The Brass Tap x Bags & Birdies NYE Celebration",
-      "date": "2026-12-31T19:00:00",
-      "location": "The Brass Tap Raleigh, 16 N. West St., Raleigh",
-      "description": "Skip the overpriced downtown cover charges and ring in 2027 with us at The Brass Tap Raleigh for our co-hosted Bags & Birdies New Year\u2019s Eve Celebration! Located right in the heart of Downtown Raleigh",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/the-brass-tap-x-bags-%26-birdies-nye-celebration/113590/",
-      "latitude": 35.7811893,
-      "longitude": -78.6455896
-    },
-    {
-      "id": "9cf7d4326602",
-      "title": "NYE Party at Boxcar",
-      "date": "2026-12-31T19:00:00",
-      "location": "Boxcar Bar + Arcade, 330 W. Davie St., Raleigh",
-      "description": "And absolutely no pressure to have a magical night (though it might happen anyway). \ud83c\udf89 All the classic NYE party favors \u23f0 Midnight countdown to ring in 2027 \ud83c\udf7e Holiday drink specials \ud83d\udd79\ufe0f Arcade games all",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/nye-party-at-boxcar/113587/",
-      "latitude": 35.77603020000001,
-      "longitude": -78.64506
-    },
-    {
-      "id": "a35f0897f7c4",
-      "title": "New Year's Eve Party at Trophy Brewing Five Points",
-      "date": "2026-12-31T19:00:00",
-      "location": "Trophy Five Points, 207 Bickett Blvd., Raleigh",
-      "description": "Trophy Brewing Five Points will host a family-friendly New Year's Eve party, with a ball drop at 7 p.m! Adult tickets include dinner, unlimited Trophy beer and two drink tickets good for beer, wine or",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/new-years-eve-party-at-trophy-brewing-five-points/113572/",
-      "latitude": 35.8006455,
-      "longitude": -78.638761
-    },
-    {
-      "id": "98198645e001",
-      "title": "Saved by the '90s New Year's Eve Party",
-      "date": "2026-12-31T19:00:00",
-      "location": "Super Rad Retro Lounge, 106 Glenwood Ave., Raleigh",
-      "description": "Ring in 2027 at Super Rad Retro Lounge with a 90s throwback party on Glenwood South. DJ MadHunny plays 80s and 90s hits all night, with a 90s costume contest with cash prizes, party favors, a photo bo",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/saved-by-the-90s-new-years-eve-party/113556/",
-      "latitude": 35.7820677,
-      "longitude": -78.64725399999999
-    },
-    {
-      "id": "d4084242e832",
-      "title": "Teacher Workday Camp: Craft Sampler 4th-8th Grade",
-      "date": "2026-12-31T19:00:00",
-      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
-      "description": "Ready to level up your creativity? Makers' Studio is a dynamic, one-day craft camp designed specifically for 4th through 8th graders. We're diving deep into exciting art forms, focusing on detailed te",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/teacher-workday-camp%3a-craft-sampler-4th-8th-grade/113439/",
-      "latitude": 35.8021384,
-      "longitude": -78.5886125
-    },
-    {
-      "id": "fa011a0048a1",
-      "title": "Teacher Workday Camp: Craft Sampler K-3rd Grade",
-      "date": "2026-12-31T19:00:00",
-      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
-      "description": "Give your K-3rd grader a creative spin on their school break! Our single-day camp sessions are a perfect blend of unique crafts, fun games, and imaginative play. Each day features a new project that k",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/teacher-workday-camp%3a-craft-sampler-k-3rd-grade/113436/",
-      "latitude": 35.8021384,
-      "longitude": -78.5886125
-    },
-    {
-      "id": "fdcbfd91d9cb",
-      "title": "New Year\u2019s Eve Extravaganza at Ponysaurus Brewing Co. \ud83e\udea9\ud83c\udf89",
-      "date": "2026-12-31T19:00:00",
-      "location": "Ponysaurus Brewing Co., 219 Hood Street, Durham",
-      "description": "Ring in 2027 under the sparkling lights of Ponysaurus Wonderland! Grab your friends, get cozy by the fire pits, and count down to midnight with our annual Keg",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/new-years-eve-extravaganza-at-ponysaurus-brewing-co/",
-      "latitude": 35.9895936,
-      "longitude": -78.8952565
-    },
-    {
-      "id": "0e96bd883b94",
-      "title": "New Year Party with DJ Zay",
-      "date": "2026-12-31T19:00:00",
-      "location": "Sky Zone Durham, 1720 Guess Rd, Suite 90, Durham",
-      "description": "DJ Zay is taking over Sky Zone on New Year's Eve! Jump, dunk and dodge till 9, then go catch your countdown.$29, 7 to 9pm. Every attraction in the park is",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/new-year-party-with-dj-zay/",
-      "latitude": 36.0211686,
-      "longitude": -78.9131768
-    },
-    {
-      "id": "e389c7bf78a9",
-      "title": "Trivia: Hammered Trivia at Durham Beer Garden",
-      "date": "2026-12-31T19:00:00",
-      "location": "Durham Beer Garden, 812 N. Mangum St., Durham",
-      "description": "Why settle for one trivia night when you can have TWO? \ud83e\udde0\ud83c\udf7a Durham Beer Garden is bringing you Hammered Trivia twice a week with plenty of questions, cold beer,",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/trivia-hammered-trivia-at-durham-beer-garden/",
-      "latitude": 36.002013,
-      "longitude": -78.894902
-    },
-    {
-      "id": "8d5f4d88924b",
-      "title": "Tricycle Trivia",
-      "date": "2026-12-31T19:00:00",
-      "location": "Crank Arm Durham, 620 Fernway Ave, Durham",
-      "description": "Join in every Thursday night at Crank Arm DURHAM for a game that\u2019s more about glory than grit. Whether you\u2019re playing for the top prizes, the honor of the win,",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/tricycle-trivia/",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
-      "id": "7bb905e81528",
-      "title": "New Year's Eve All Day Party: Countdowns Around the World",
-      "date": "2026-12-31T19:00:00",
-      "location": "Sky Zone Durham, 1720 Guess Rd, Suite 90, Durham",
-      "description": "It's always midnight somewhere! Sky Zone Durham is counting down with a new part of the world every hour from noon, so kids get their midnight moment and",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/new-years-eve-all-day-party-countdowns-around-the-world/",
-      "latitude": 36.0211686,
-      "longitude": -78.9131768
-    },
-    {
-      "id": "22b736cb2f54",
-      "title": "Museum Admission",
-      "date": "2026-12-31T19:00:00",
-      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
-      "description": "",
-      "source": "Marbles Kids Museum",
-      "url": "https://marbleskidsmuseum.org/event/48912/",
-      "latitude": 35.776,
-      "longitude": -78.635
-    },
-    {
-      "id": "43236b2d5d2c",
-      "title": "2026 Chinese Lantern Festival",
-      "date": "2026-12-31T19:00:00",
-      "location": "Koka Booth Amphitheatre, 8003 Regency Pkwy, Cary, NC",
-      "description": "Runs Sat, Nov 21 - Sun, Jan 10. Check the website for open days and hours.",
-      "source": "Booth Amphitheatre",
-      "url": "https://www.boothamphitheatre.com/events/category/series/2026-chinese-lantern-festival/",
-      "latitude": 35.7916,
-      "longitude": -78.8152
-    },
-    {
-      "id": "c319159422e4",
-      "title": "MAMMA MIA!",
-      "date": "2026-12-31T19:30:00",
-      "location": "DPAC, 123 Vivian St, Durham, NC",
-      "description": "WRAL's Greatest Hits of Broadway | Presented by WakeMed",
-      "source": "DPAC",
-      "url": "https://www.dpacnc.com/events/detail/mamma-mia-2026",
-      "latitude": 35.9942,
-      "longitude": -78.903
-    },
-    {
-      "id": "a8edc1ca7fc2",
-      "title": "New Year's Sapphic Speakeasy",
-      "date": "2026-12-31T20:00:00",
-      "location": "Arcana, 331 W Main St, Durham",
-      "description": "What better way to ring in a New Year than with some amazing jazz and a bunch of dapper sapphic friends and lovers and lover-friends? Join Arcana, with Trio",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/new-years-sapphic-speakeasy/",
-      "latitude": 35.9965255,
-      "longitude": -78.9036678
-    },
-    {
-      "id": "12af7b63b6e0",
-      "title": "New Year's Eve at The Velvet Hippo",
-      "date": "2026-12-31T20:00:00",
-      "location": "The Velvet Hippo, 119 Orange Street, 3rd Floor, Durham",
-      "description": "It\u2019s almost that time! Join Velvet Hippo for their biggest party of the year on Thursday, December 31st. If you\u2019ve been in the past, you know the importance of",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/new-years-eve-at-the-velvet-hippo/",
-      "latitude": 35.9964307,
-      "longitude": -78.9004895
-    },
-    {
-      "id": "4300ab367f72",
-      "title": "New Year's Eve at Unscripted Durham",
-      "date": "2026-12-31T20:00:00",
-      "location": "Unscripted Hotel, 202 Corcoran St, Durham",
-      "description": "Get ready to ring in the new year in style at The Studio!Welcome to New Year's Eve at Unscripted! Get ready to ring in the 2027 in style at The Studio. Join us",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/new-years-eve-at-unscripted-durham/",
-      "latitude": 35.9964427,
-      "longitude": -78.9010638
-    },
-    {
-      "id": "98b283ce1561",
-      "title": "The All Y\u2019all New Years Ball",
-      "date": "2026-12-31T20:00:00",
-      "location": "Cat's Cradle, 300 E Main St, Carrboro, NC",
-      "description": "",
-      "source": "Cat's Cradle",
-      "url": "https://catscradle.com/event/the-all-yall-new-years-ball/cats-cradle-back-room/carrboro-north-carolina/",
-      "latitude": 35.9094,
-      "longitude": -79.0758
-    },
-    {
-      "id": "439c5f9be710",
-      "title": "Cosmic Charlie New Year\u2019s Eve Bash 2027",
-      "date": "2026-12-31T20:00:00",
-      "location": "Cat's Cradle, 300 E Main St, Carrboro, NC",
-      "description": "",
-      "source": "Cat's Cradle",
-      "url": "https://catscradle.com/event/cosmic-charlie-new-years-eve-bash-2027/cats-cradle/carrboro-north-carolina/",
-      "latitude": 35.9094,
-      "longitude": -79.0758
-    },
-    {
-      "id": "5371ed08684d",
-      "title": "New Year\u2019s Eve Mid-Century Masquerade",
-      "date": "2026-12-31T21:00:00",
-      "location": "The Durham, 315 E Chapel Hill St, Durham",
-      "description": "On New Year\u2019s Eve, the Lobby becomes a mid-century masquerade ball. The building dates to 1968, and the night follows its lead: dinner jackets and cocktail",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/new-years-eve-mid-century-masquerade/",
-      "latitude": 35.9970287,
-      "longitude": -78.901021
-    },
-    {
-      "id": "07c31f5b437a",
-      "title": "Race to a Near Year",
-      "date": "2026-12-31T21:00:00",
-      "location": "The Fruit, 305 S Dillard St, Durham",
-      "description": "The future's calling & 2027's looking bright.Time to floor it towards a turbocharged new year & kissing 2026 goodbye! Let'z get down!The Fruit &",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/race-to-a-near-year/",
-      "latitude": 35.9906486,
-      "longitude": -78.8966359
-    },
-    {
-      "id": "ae6b8e7e7db0",
-      "title": "New Year\u2019s Eve Celebration at Kingfisher",
-      "date": "2026-12-31T21:00:00",
-      "location": "Kingfisher, 321 E. Chapel Hill St, Durham",
-      "description": "Ring in 2027 with Kingfisher \u2014 less than 30 tickets left for their ticketed, intimate, and extravagant New Year\u2019s Eve Celebration! The award-winning bar\u2019s 2026",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/new-years-eve-celebration-at-kingfisher/",
-      "latitude": 35.9957803,
-      "longitude": -78.9021706
-    },
-    {
-      "id": "9c28aaa0816b",
-      "title": "New Year's Eve Masquerade Party",
-      "date": "2026-12-31T21:00:00",
-      "location": "Zeitgeist Gallery & Bar, 725 N. Mangum St., Durham",
-      "description": "Bring a mask and join Zeitgeist Gallery & Bar this New Year\u2019s Eve! No cover! Together, let\u2019s welcome 2027 with an abundance of local art, music by DJ",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/new-years-eve-masquerade-party/",
-      "latitude": 36.0010465,
-      "longitude": -78.8956833
-    },
-    {
-      "id": "29b02d7c58c2",
-      "title": "New Year's Bull Drop",
-      "date": "2026-12-31T21:00:00",
-      "location": "The Rickhouse, 609 Foster St., Durham",
-      "description": "Be there when the BULL drops!Celebrate New Year\u2019s Eve with the Durham Parks Foundation. Join for an unforgettable night of music, dancing, food, and a",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/new-years-bull-drop/",
-      "latitude": 36.0027082,
-      "longitude": -78.9017097
-    },
-    {
-      "id": "819478ce3d1d",
-      "title": "QueerEoke (Karaoke)",
-      "date": "2026-12-31T21:00:00",
-      "location": "Club ERA, 305 S Dillard St, Durham",
-      "description": "SING FOR YOUR LIFE at the Club ERA's QueerEoke every Thursday in Durham's only basement bar and nightclub. Scan the QR Code on the TV screen ad yourself to the",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/queereoke-karaoke/",
-      "latitude": 35.9906486,
-      "longitude": -78.8966359
-    },
-    {
-      "id": "e7cdb58febe1",
-      "title": "New Year's Eve at Top Golf",
-      "date": "2026-12-31T21:00:00",
-      "location": "Topgolf Durham, 4901 Topgolf Way, Durham",
-      "description": "New year. Same crew. Better plans. Swing into 2027 with 4 hours of Topgolf game play, a chef-curated buffet, a live DJ & more!SWING IN THE NEW YEAR at",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/new-years-eve-at-top-golf/",
-      "latitude": 35.879604,
-      "longitude": -78.8342888
-    },
-    {
-      "id": "23ea7d257e49",
-      "title": "New Year's Eve Block Party",
-      "date": "2026-12-31T21:30:00",
-      "location": "Saint Mars and Bar Virgile, 105 South Magnum Street, Durham",
-      "description": "Come celebrate with us for the 3rd year in a row! We will have lots of fun things planned to ring in 2027.We\u2019re bringing back the block party for the third",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/new-years-eve-block-party/",
-      "latitude": 35.9947144,
-      "longitude": -78.9007814
-    },
-    {
-      "id": "616653a56ade",
-      "title": "Proxy \u2014 the debut \u2014 NYE at Shadowbox",
-      "date": "2026-12-31T22:00:00",
-      "location": "Shadowbox Studio, 2200-D Dominion Street, Durham",
-      "description": "Proxy makes its debut on New Year's Eve at Shadowbox Studio, with long-form sets from Nile Ashton and mutait exploring Detroit-rooted electro, breaks and",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/proxy-the-debut-nye-at-shadowbox/",
-      "latitude": 36.020871,
-      "longitude": -78.8795915
-    },
-    {
-      "id": "1475c0cf5191",
-      "title": "New Year\u2019s Day Brunch",
-      "date": "2027-01-01T10:30:00",
-      "location": "The Durham, 315 E Chapel Hill St, Durham",
-      "description": "Welcome 2027 with Brunch at The Durham Ease into the new year with a cozy New Year\u2019s Day Brunch in the Coffee Bar. Join in on Friday, January 1, from 10:30 am",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/new-years-day-brunch/",
-      "latitude": 35.9970287,
-      "longitude": -78.901021
-    },
-    {
-      "id": "76b9245a0a43",
-      "title": "Pathology Grand Rounds",
-      "date": "2027-01-01T12:00:00",
-      "location": "None",
-      "description": "Pathology Grand Rounds",
-      "source": "Duke Events",
-      "url": "https://calendar.duke.edu",
-      "latitude": 35.994,
-      "longitude": -78.8986
-    },
-    {
       "id": "f6fb8d9186be",
       "title": "Pints at the Playground",
       "date": "2027-01-01T14:00:00",
@@ -593,6 +32,17 @@
       "url": "https://marbleskidsmuseum.org/event/47986/",
       "latitude": 35.776,
       "longitude": -78.635
+    },
+    {
+      "id": "268cfa370228",
+      "title": "FestiBull of Lights",
+      "date": "2027-01-01T17:30:00",
+      "location": "Durham Bulls Athletic Park, 409 Blackwell St, Durham",
+      "description": "FestiBull of Lights transforms the Durham Bulls Athletic Park into a dazzling winter wonderland! Stroll through thousands of twinkling lights synchronized to",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/festibull-of-lights/",
+      "latitude": 35.9915488,
+      "longitude": -78.9044238
     },
     {
       "id": "e0d9ec9d1389",
@@ -661,6 +111,17 @@
       "longitude": -78.638023
     },
     {
+      "id": "371a993faaa5",
+      "title": "Benji Brown",
+      "date": "2027-01-01T19:00:00",
+      "location": "Goodnights Comedy Club, 401 Woodburn Rd., Raleigh",
+      "description": "Benji Brown is a rising comedy favorite known for his high-energy performances, memorable characters, and appearances on the Rickey Smiley Morning Show. A veteran of Martin Lawrence\u2019s LIT AF Tour, Ben",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/benji-brown/113897/",
+      "latitude": 35.7896074,
+      "longitude": -78.6597085
+    },
+    {
       "id": "5dea6338c4d0",
       "title": "Zero Proof January",
       "date": "2027-01-01T19:00:00",
@@ -681,6 +142,28 @@
       "url": "https://www.discoverdurham.com/events/kwanzaa-fest/",
       "latitude": 35.9978248,
       "longitude": -78.901466
+    },
+    {
+      "id": "89672d87977b",
+      "title": "2026 Chinese Lantern Festival",
+      "date": "2027-01-01T19:00:00",
+      "location": "Koka Booth Amphitheatre, 8003 Regency Pkwy, Cary, NC",
+      "description": "Runs Sat, Nov 21 - Sun, Jan 10. Check the website for open days and hours.",
+      "source": "Booth Amphitheatre",
+      "url": "https://www.boothamphitheatre.com/events/category/series/2026-chinese-lantern-festival/",
+      "latitude": 35.7916,
+      "longitude": -78.8152
+    },
+    {
+      "id": "055c2aab3f31",
+      "title": "MAMMA MIA!",
+      "date": "2027-01-01T19:30:00",
+      "location": "DPAC, 123 Vivian St, Durham, NC",
+      "description": "WRAL's Greatest Hits of Broadway | Presented by WakeMed",
+      "source": "DPAC",
+      "url": "https://www.dpacnc.com/events/detail/mamma-mia-2026",
+      "latitude": 35.9942,
+      "longitude": -78.903
     },
     {
       "id": "a28dbbcc9f73",
@@ -1156,6 +639,17 @@
       "longitude": -78.635
     },
     {
+      "id": "6dc08dfd9ee3",
+      "title": "Museum Admission",
+      "date": "2027-01-03T19:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/48941/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
       "id": "2c1cf8246da6",
       "title": "Mobile Health Assessment",
       "date": "2027-01-04T09:30:00",
@@ -1264,6 +758,28 @@
       "url": "https://www.visitraleigh.com/event/keeping-collapse/113658/",
       "latitude": 35.7773903,
       "longitude": -78.638023
+    },
+    {
+      "id": "735f3d435274",
+      "title": "Strength Training",
+      "date": "2027-01-04T19:00:00",
+      "location": "Rolesville Community Center, 514 Southtown Cir., Rolesville",
+      "description": "Get moving and feel your best with Adult Fitness! Enjoy a variety of fun, low-impact exercises, including balance and strength training, chair aerobics, dance aerobics, and more\u2014all while staying acti",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/strength-training/113888/",
+      "latitude": 35.9158366,
+      "longitude": -78.471598
+    },
+    {
+      "id": "b0a1cbbe2898",
+      "title": "Mahjong",
+      "date": "2027-01-04T19:00:00",
+      "location": "Rolesville Community Center, 514 Southtown Cir., Rolesville",
+      "description": "Come join us for a fun and social game of Mahjong! Match tiles, build your hand, and enjoy friendly competition while connecting with others.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/mahjong/113886/",
+      "latitude": 35.9158366,
+      "longitude": -78.471598
     },
     {
       "id": "bea0cfa39699",
@@ -1805,17 +1321,6 @@
       "longitude": -78.6893
     },
     {
-      "id": "6ac2efd54326",
-      "title": "Mahjong Night",
-      "date": "2027-01-06T18:30:00",
-      "location": "The Glass Jug Downtown, 545 Foster Street, Suite 10, Durham",
-      "description": "Mahjong is a mesmerizing game of skill, strategy, and calculation involving domino-like tiles. It's easy to learn but offers endless depth, making it",
-      "source": "Visit Durham",
-      "url": "https://www.discoverdurham.com/events/mahjong-night-2/",
-      "latitude": 36.0014902,
-      "longitude": -78.9018252
-    },
-    {
       "id": "f3319a39d619",
       "title": "Trivia in Morrisville",
       "date": "2027-01-06T19:00:00",
@@ -1858,6 +1363,39 @@
       "url": "https://www.visitraleigh.com/event/peter-lamb-presents-jazz-night/113583/",
       "latitude": 35.7896388,
       "longitude": -78.6396733
+    },
+    {
+      "id": "1ca97e053c2f",
+      "title": "Zumba",
+      "date": "2027-01-06T19:00:00",
+      "location": "Rolesville Community Center, 514 Southtown Cir., Rolesville",
+      "description": "Come out and join us for a workout like no other! We will teach you steps like Salsa, Merengue, Cumbia, Reggaeton, Hip-hop, and more. This will be a high-cardio workout where you will see results take",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/zumba/113890/",
+      "latitude": 35.9158366,
+      "longitude": -78.471598
+    },
+    {
+      "id": "3405761f41d2",
+      "title": "Bunco",
+      "date": "2027-01-06T19:00:00",
+      "location": "Rolesville Community Center, 514 Southtown Cir., Rolesville",
+      "description": "Join us for a game of Bunco. It is all about easy fun, laughter, and a little bit of luck. With simple dice rolls, quick rounds, and lots of cheering, it\u2019s a social game that keeps the energy.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/bunco/113889/",
+      "latitude": 35.9158366,
+      "longitude": -78.471598
+    },
+    {
+      "id": "4801015eaaf2",
+      "title": "Mahjong Night",
+      "date": "2027-01-06T19:00:00",
+      "location": "Rolesville Community Center, 514 Southtown Cir., Rolesville",
+      "description": "Mahjong is a mesmerizing game of skill, strategy, and calculation involving domino-like tiles. It's easy to learn but offers endless depth, making it",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/mahjong/113887/",
+      "latitude": 35.9158366,
+      "longitude": -78.471598
     },
     {
       "id": "e899ce3401e8",
@@ -1915,6 +1453,17 @@
       "longitude": -78.8986
     },
     {
+      "id": "10378f72f779",
+      "title": "Mystery Beer Thursdays",
+      "date": "2027-01-07T11:00:00",
+      "location": "The Glass Jug Beer Lab, The Glass Jug Beer Lab, Durham",
+      "description": "Want to try something new? Put your faith in the trusty hands of our knowledgeable bartenders for Thursday Mystery Beers! Our barkeeps will be choosing",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/mystery-beer-thursdays-2/",
+      "latitude": 35.8901639,
+      "longitude": -78.8981917
+    },
+    {
       "id": "5175fa18c5cc",
       "title": "Critical Care Grand Rounds",
       "date": "2027-01-07T12:00:00",
@@ -1970,6 +1519,17 @@
       "longitude": -78.8986
     },
     {
+      "id": "015f1cf4717d",
+      "title": "Cities of the Future 3D",
+      "date": "2027-01-07T13:15:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49324/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
       "id": "2903e67a32e3",
       "title": "Centennial Campus Running Club: Wolves on the Run",
       "date": "2027-01-07T17:15:00",
@@ -1981,6 +1541,72 @@
       "longitude": -78.677586
     },
     {
+      "id": "f2323d5b6437",
+      "title": "high.low",
+      "date": "2027-01-07T17:30:00",
+      "location": "Sips & Sounds at 1619, 1619 Fayetteville Street, Durham",
+      "description": "A weekly gathering for curious minds who enjoy examining life through conversation.Join in for an evening of thoughtful conversation about culture,",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/highlow/",
+      "latitude": 35.9775333,
+      "longitude": -78.9003312
+    },
+    {
+      "id": "3f1d7bf9a644",
+      "title": "Walking Club with Bull City Strollers",
+      "date": "2027-01-07T17:30:00",
+      "location": "Crank Arm Brewing Company, 620 Fernway Ave, Durham",
+      "description": "Join The Bull City Strollers every Thursday for a beer and a walk! Meet at Crank Arm at 5:45pm then go for a 30-40 minute stroll downtown with beers in hand,",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/walking-club-with-bull-city-strollers/",
+      "latitude": 35.9999917,
+      "longitude": -78.905025
+    },
+    {
+      "id": "c050e7ce84c7",
+      "title": "Thursdays at the Nasher",
+      "date": "2027-01-07T18:00:00",
+      "location": "Nasher Museum of Art, 2001 Campus Drive, Durham",
+      "description": "Join the Nasher Museum of Art every Thursday for an evening at the museum. Evenings range in activities from lectures to film screenings to dance parties!",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/thursdays-at-the-nasher/",
+      "latitude": 35.9990359,
+      "longitude": -78.9290359
+    },
+    {
+      "id": "9ca66c9fc37e",
+      "title": "Startup Fest",
+      "date": "2027-01-07T18:00:00",
+      "location": "Fuqua School of Business Geneen Auditorium",
+      "description": "Join Duke Innovation & Entrepreneurship for Startup Fest! Connect with fellow students, entrepreneurs, and innovators while exploring resources to help bring your ideas to life. Hear from Duke alumna ",
+      "source": "Duke Events",
+      "url": "https://du.ke/startupfest",
+      "latitude": 35.994,
+      "longitude": -78.8986
+    },
+    {
+      "id": "16e652160497",
+      "title": "Gallery Guide Tour: In Your Dreams",
+      "date": "2027-01-07T18:00:00",
+      "location": "Nasher Museum of Art",
+      "description": "Step into a world where reality blurs and explore artworks that evoke the surreal, the mysterious, and the fantastical. Discover dreamlike scenes, unexpected forms, and evocative imagery that invite y",
+      "source": "Duke Events",
+      "url": "https://du.ke/g/z6g9",
+      "latitude": 35.994,
+      "longitude": -78.8986
+    },
+    {
+      "id": "b98d57afdcac",
+      "title": "Dune: Part Three Open Caption",
+      "date": "2027-01-07T18:00:00",
+      "location": "Marbles Kids Museum, 201 E Hargett St, Raleigh, NC",
+      "description": "",
+      "source": "Marbles Kids Museum",
+      "url": "https://marbleskidsmuseum.org/event/49447/",
+      "latitude": 35.776,
+      "longitude": -78.635
+    },
+    {
       "id": "dae68344f5cb",
       "title": "Silent Book Club Every 1st & 3rd Thursday @ DSSOLVR",
       "date": "2027-01-07T18:30:00",
@@ -1990,6 +1616,17 @@
       "url": "https://www.discoverdurham.com/events/silent-book-club-every-1st-3rd-thursday-dssolvr/",
       "latitude": 36.0018623,
       "longitude": -78.8997983
+    },
+    {
+      "id": "5a4a74d2142e",
+      "title": "Latinos & Latinas Run Club",
+      "date": "2027-01-07T18:30:00",
+      "location": "Glass Jug Downtown, 545 Foster Street, Suite 10, Durham",
+      "description": "Come connect over a run! Hosted by Latinos Run and Latinas Run of Raleigh & Durham, all paces and people are welcome weekly starting at 6:30pm. Follow a",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/latinos-latinas-run-club-3/",
+      "latitude": 36.0014902,
+      "longitude": -78.9018252
     },
     {
       "id": "668d302beeed",
@@ -2058,6 +1695,39 @@
       "longitude": -78.63576599999999
     },
     {
+      "id": "ecf2a7588244",
+      "title": "50 First Jokes",
+      "date": "2027-01-07T19:00:00",
+      "location": "Goodnights Comedy Club, 401 Woodburn Rd., Raleigh",
+      "description": "Continuing a 20-year tradition started in New York City, 50 First Jokes: Raleigh will showcase 50 of the state's best comedians telling the first joke they've written in the new year. This once-a-year",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/50-first-jokes/113899/",
+      "latitude": 35.7896074,
+      "longitude": -78.6597085
+    },
+    {
+      "id": "953c17b9dec8",
+      "title": "Tricycle Trivia",
+      "date": "2027-01-07T19:00:00",
+      "location": "Crank Arm Durham, 620 Fernway Ave, Durham",
+      "description": "Join in every Thursday night at Crank Arm DURHAM for a game that\u2019s more about glory than grit. Whether you\u2019re playing for the top prizes, the honor of the win,",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/tricycle-trivia/",
+      "latitude": 35.994,
+      "longitude": -78.8986
+    },
+    {
+      "id": "b5e176fd2898",
+      "title": "Trivia: Hammered Trivia at Durham Beer Garden",
+      "date": "2027-01-07T19:00:00",
+      "location": "Durham Beer Garden, 812 N. Mangum St., Durham",
+      "description": "Why settle for one trivia night when you can have TWO? \ud83e\udde0\ud83c\udf7a Durham Beer Garden is bringing you Hammered Trivia twice a week with plenty of questions, cold beer,",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/trivia-hammered-trivia-at-durham-beer-garden/",
+      "latitude": 36.002013,
+      "longitude": -78.894902
+    },
+    {
       "id": "f1bb195e8525",
       "title": "Patron Party 2027: Gems, Jazz, and the Crown Jewels",
       "date": "2027-01-07T19:00:00",
@@ -2089,6 +1759,17 @@
       "url": "https://catscradle.com/event/juniper/cats-cradle-back-room/carrboro-north-carolina/",
       "latitude": 35.9094,
       "longitude": -79.0758
+    },
+    {
+      "id": "eeaf87f2e357",
+      "title": "QueerEoke (Karaoke)",
+      "date": "2027-01-07T21:00:00",
+      "location": "Club ERA, 305 S Dillard St, Durham",
+      "description": "SING FOR YOUR LIFE at the Club ERA's QueerEoke every Thursday in Durham's only basement bar and nightclub. Scan the QR Code on the TV screen ad yourself to the",
+      "source": "Visit Durham",
+      "url": "https://www.discoverdurham.com/events/queereoke-karaoke/",
+      "latitude": 35.9906486,
+      "longitude": -78.8966359
     },
     {
       "id": "e153046f8d01",
@@ -2298,6 +1979,17 @@
       "url": "https://www.visitraleigh.com/event/milestone-moves-is-your-home-ready-for-you%3f/113423/",
       "latitude": 35.6464417,
       "longitude": -78.8293599
+    },
+    {
+      "id": "802557d2e618",
+      "title": "Andrew Schulz",
+      "date": "2027-01-08T19:00:00",
+      "location": "Goodnights Comedy Club, 401 Woodburn Rd., Raleigh",
+      "description": "Andrew Schulz is a boundary-pushing comedian whose Netflix special LIFE became a global hit, following a sold-out world tour that included two nights at Madison Square Garden. Known for his fearless t",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/andrew-schulz/113900/",
+      "latitude": 35.7896074,
+      "longitude": -78.6597085
     },
     {
       "id": "60f4cee2f8ce",
@@ -2685,6 +2377,17 @@
       "longitude": -78.5885185
     },
     {
+      "id": "5f678adb13b9",
+      "title": "Let Them Eat: A birthday benefit bash for ANOVA Nicole Smith at Bitter Social",
+      "date": "2027-01-09T19:00:00",
+      "location": "Bitter Social, 104 S. Wilmington St. above Centro, Raleigh",
+      "description": "Join this sickening cast of entertainers as we feed you what you need. Beats by DJ Steven J. ANOVA will be serving CAKE at 9pm.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/let-them-eat%3a-a-birthday-benefit-bash-for-anova-nicole-smith-at-bitter-social/113399/",
+      "latitude": 35.77926,
+      "longitude": -78.6384398
+    },
+    {
       "id": "3115008f419c",
       "title": "Saba Taj's ephemera exhibition",
       "date": "2027-01-09T19:00:00",
@@ -3015,6 +2718,17 @@
       "longitude": -78.6358
     },
     {
+      "id": "e57e2b583650",
+      "title": "Balance Training",
+      "date": "2027-01-11T19:00:00",
+      "location": "Rolesville Community Center, 514 Southtown Cir., Rolesville",
+      "description": "Get moving and feel your best with Adult Fitness! Enjoy a variety of fun, low-impact exercises, including balance and strength training, chair aerobics, dance aerobics, and more\u2014all while staying acti",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/balance-training/113894/",
+      "latitude": 35.9158366,
+      "longitude": -78.471598
+    },
+    {
       "id": "4f21f61dcd28",
       "title": "There's a Yeti in the Garden!",
       "date": "2027-01-12T09:00:00",
@@ -3057,6 +2771,17 @@
       "url": "https://www.visitraleigh.com/event/crochet-level-1%3a-square-coaster/113463/",
       "latitude": 35.8021384,
       "longitude": -78.5886125
+    },
+    {
+      "id": "abb9fdea307f",
+      "title": "Line Dancing",
+      "date": "2027-01-12T19:00:00",
+      "location": "Rolesville Community Center, 514 Southtown Cir., Rolesville",
+      "description": "Join our Line Dancing course, where fun meets rhythm in a vibrant group setting! Perfect for anyone looking to step into the world of dance, this course offers an engaging way to learn choreographed r",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/line-dancing/113895/",
+      "latitude": 35.9158366,
+      "longitude": -78.471598
     },
     {
       "id": "f145de5e29f7",
@@ -3961,6 +3686,17 @@
       "longitude": -78.3102963
     },
     {
+      "id": "18c8865f5ba5",
+      "title": "Twilight Drag Brunch",
+      "date": "2027-01-17T19:00:00",
+      "location": "Goodnights Comedy Club, 401 Woodburn Rd., Raleigh",
+      "description": "This is the skin of a killer... and the looks are to die for! Enter the world of vampires, werewolves, forbidden romance, and supernatural glamour. Get ready for a drag brunch filled with dark fantasy",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/twilight-drag-brunch/113904/",
+      "latitude": 35.7896074,
+      "longitude": -78.6597085
+    },
+    {
       "id": "af4ee7b96b53",
       "title": "The Chain \u2013 The Fleetwood Mac Experience",
       "date": "2027-01-17T20:00:00",
@@ -4093,6 +3829,17 @@
       "longitude": -78.5886125
     },
     {
+      "id": "a4f21feff3d9",
+      "title": "Teacher Workday Camp: Craft Sampler K-3rd Grade",
+      "date": "2027-01-19T19:00:00",
+      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
+      "description": "Give your K-3rd grader a creative spin on their school break! Our single-day camp sessions are a perfect blend of unique crafts, fun games, and imaginative play. Each day features a new project that k",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/teacher-workday-camp%3a-craft-sampler-k-3rd-grade/113475/",
+      "latitude": 35.8021384,
+      "longitude": -78.5886125
+    },
+    {
       "id": "600a50cdbb35",
       "title": "MAGNET: \"Body\"",
       "date": "2027-01-19T19:00:00",
@@ -4179,6 +3926,17 @@
       "url": "https://www.visitraleigh.com/event/2027-full-moon-book-and-craft-club-with-bear-hands/113539/",
       "latitude": 35.7320581,
       "longitude": -78.851067
+    },
+    {
+      "id": "f9bb144cd761",
+      "title": "A Night for Two - Candle Making Workshop",
+      "date": "2027-01-20T19:00:00",
+      "location": "Apex Senior Center, 63 Hunter St., Apex",
+      "description": "Step into a fun date night and learn something new! Participants will choose oils, mix with wax, and pour into a mold to make custom candles. While the candles dry, couples can create Valentines for o",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/a-night-for-two-candle-making-workshop/113393/",
+      "latitude": 35.7340735,
+      "longitude": -78.8469666
     },
     {
       "id": "2e6f1a25567f",
@@ -4289,6 +4047,28 @@
       "url": "https://www.visitraleigh.com/event/princeton-triangle-show-presents%3a-ding/113452/",
       "latitude": 35.7858726,
       "longitude": -78.6351655
+    },
+    {
+      "id": "dac50f7f6d8f",
+      "title": "Kyle & Tucker Thorn",
+      "date": "2027-01-21T19:00:00",
+      "location": "Goodnights Comedy Club, 401 Woodburn Rd., Raleigh",
+      "description": "Get ready for an unforgettable night of laughs and pure chaos! Kyle & Tucker are bringing their viral TikTok moments from your screen to the live stage in a one-of-a-kind variety show packed with hila",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/kyle-%26-tucker-thorn/113905/",
+      "latitude": 35.7896074,
+      "longitude": -78.6597085
+    },
+    {
+      "id": "5e985e50850c",
+      "title": "Chair Aerobics",
+      "date": "2027-01-21T19:00:00",
+      "location": "Rolesville Community Center, 514 Southtown Cir., Rolesville",
+      "description": "Get moving and feel your best with Adult Fitness! Enjoy a variety of fun, low-impact exercises including balance and strength training, chair aerobics, dance aerobics, and more\u2014all while staying activ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/chair-aerobics/113896/",
+      "latitude": 35.9158366,
+      "longitude": -78.471598
     },
     {
       "id": "41ce7a44971d",
@@ -4786,6 +4566,17 @@
       "longitude": -78.8504515
     },
     {
+      "id": "5c7ce7496f7e",
+      "title": "Triangle Restaurant Week",
+      "date": "2027-01-25T19:00:00",
+      "location": "Participating restaurants in the Triangle area",
+      "description": "Triangle Restaurant Week (January 25-31, 2027) is a week-long celebration of culinary excellence designed to incorporate the premier Raleigh, Durham, Chapel Hill and surrounding area restaurants. Duri",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/triangle-restaurant-week/113893/",
+      "latitude": 35.7595731,
+      "longitude": -79.0192997
+    },
+    {
       "id": "1fd355a2d0c0",
       "title": "Our Common Home",
       "date": "2027-01-25T19:00:00",
@@ -4839,6 +4630,17 @@
       "url": "https://www.visitraleigh.com/event/crochet-level-2%3a-round-coaster-spring-2027/113451/",
       "latitude": 35.8020468,
       "longitude": -78.58851849999999
+    },
+    {
+      "id": "d2c3e87a18e3",
+      "title": "Chente Ydrach's \"Tr\u00e9pate Aqu\u00ed\" EN ESPA\u00d1OL (THIS SHOW IS COMPLETELY IN SPANISH WITH NO TRANSLATION)",
+      "date": "2027-01-26T19:00:00",
+      "location": "Goodnights Comedy Club, 401 Woodburn Rd., Raleigh",
+      "description": "\u00a1Acompa\u00f1a a Chente Ydrach, el renombrado comediante, actor e influencer, en su regreso al escenario despu\u00e9s de una pausa de cinco a\u00f1os! Conocido por su estilo \u00fanico de contar historias y su perspectiv",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/chente-ydrachs-tr%c3%a9pate-aqu%c3%ad-en-espa%c3%91ol-(this-show-is-completely-in-spanish-with-no-translation)/113906/",
+      "latitude": 35.7896074,
+      "longitude": -78.6597085
     },
     {
       "id": "2b08d63236ba",
@@ -5004,6 +4806,17 @@
       "url": "https://www.visitraleigh.com/event/doc-meets-world/113793/",
       "latitude": 35.8030683,
       "longitude": -78.6455669
+    },
+    {
+      "id": "b3088ca384b9",
+      "title": "Black Box Dance Theatre - PATRIOT Community Workshops",
+      "date": "2027-01-28T19:00:00",
+      "location": "Talley Student Union, 2610 Cates Ave., Raleigh",
+      "description": "Join Black Box Dance Theatre for welcoming, community-led workshops exploring movement, storytelling, and connection as part of the creation of PATRIOT, a multimedia dance and theater production. Open",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/black-box-dance-theatre-patriot-community-workshops/113405/",
+      "latitude": 35.7839872,
+      "longitude": -78.6708036
     },
     {
       "id": "2b95489bbd8a",
@@ -5193,6 +5006,39 @@
       "longitude": -78.8504515
     },
     {
+      "id": "e531429c8f19",
+      "title": "Dan Lamorte",
+      "date": "2027-01-29T19:00:00",
+      "location": "Goodnights Comedy Club, 401 Woodburn Rd., Raleigh",
+      "description": "Dan LaMorte is a New York-based comedian known for his sharp, self-aware humor and distinctive perspective. After losing more than 185 pounds and becoming an ultra runner, he has turned his remarkable",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/dan-lamorte/113907/",
+      "latitude": 35.7896074,
+      "longitude": -78.6597085
+    },
+    {
+      "id": "45152fc913d5",
+      "title": "Winter Twig ID",
+      "date": "2027-01-29T19:00:00",
+      "location": "JC Raulston Arboretum at North Carolina State University, 4415 Beryl Rd., Raleigh",
+      "description": "When the leaves are gone, the clues are still there! Discover how buds, branching patterns and bark can reveal a plant's identity in this hands-on winter twig identification program with Greg Paige, d",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/winter-twig-id/113396/",
+      "latitude": 35.7942376,
+      "longitude": -78.69964089999999
+    },
+    {
+      "id": "c381cbe81467",
+      "title": "Winter Storytime",
+      "date": "2027-01-29T19:00:00",
+      "location": "JC Raulston Arboretum at North Carolina State University, 4415 Beryl Rd., Raleigh",
+      "description": "Chase away the winter blues with a morning of outdoor fun! Winter Storytimes are a great way for families with preschool children to experience the garden. The program begins at the Bobby G. Wilder Vi",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/winter-storytime/113395/",
+      "latitude": 35.7942376,
+      "longitude": -78.69964089999999
+    },
+    {
       "id": "98fba6b39eb5",
       "title": "TREES | Directed & Performed by Sam Green",
       "date": "2027-01-29T19:30:00",
@@ -5224,17 +5070,6 @@
       "url": "https://www.dpacnc.com/events/detail/harry_potter_in_concert2027",
       "latitude": 35.9942,
       "longitude": -78.903
-    },
-    {
-      "id": "aa8d5c005c3d",
-      "title": "Budding Explorers",
-      "date": "2027-01-30T10:00:00",
-      "location": "JC Raulston Arboretum, Raleigh, NC",
-      "description": "Are your children curious about nature? Would they be interested in learning how to be a scientist while earning badges and prizes? If so, let them participate in the Budding Explorers program to lear",
-      "source": "NC State Events",
-      "url": "https://calendar.ncsu.edu/event/budding-explorers-295",
-      "latitude": 35.794251,
-      "longitude": -78.699671
     },
     {
       "id": "7f4f557c32ac",
@@ -5345,6 +5180,17 @@
       "url": "https://www.visitraleigh.com/event/wfpd-polar-plunge-2027/113418/",
       "latitude": 35.950962,
       "longitude": -78.5013013
+    },
+    {
+      "id": "42a90109c357",
+      "title": "Budding Explorers",
+      "date": "2027-01-30T19:00:00",
+      "location": "JC Raulston Arboretum at North Carolina State University, 4415 Beryl Rd., Raleigh",
+      "description": "Curious about nature? Want to learn how you can be a scientist while earning badges and prizes? Join us for Budding Explorers to learn more about ecoEXPLORE, an incentive-based community science progr",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/budding-explorers/113397/",
+      "latitude": 35.7942376,
+      "longitude": -78.69964089999999
     },
     {
       "id": "c62cd0c7fb99",
@@ -5477,6 +5323,17 @@
       "url": "https://www.visitraleigh.com/event/joes-cousin-one-man-band/113666/",
       "latitude": 35.7773903,
       "longitude": -78.638023
+    },
+    {
+      "id": "612c83362fba",
+      "title": "Lunar Lab",
+      "date": "2027-02-01T19:00:00",
+      "location": "Town of Morrisville, 260 #A Town Hall Dr, Morrisville",
+      "description": "Celebrate Lunar New Year through Chinese calligraphy! Learn brush techniques, explore traditional materials, and create a take-home calligraphy piece. Open to all skill levels, with personalized feedb",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/lunar-lab/113411/",
+      "latitude": 35.8234926,
+      "longitude": -78.83074340000002
     },
     {
       "id": "4ade5322b804",
@@ -5875,6 +5732,17 @@
       "longitude": -78.5886125
     },
     {
+      "id": "f82d3b382291",
+      "title": "Every Song Has a Story: Black Music\u2019s Impact on America",
+      "date": "2027-02-07T19:00:00",
+      "location": "The Halle Cultural Arts Center, 237 N. Salem St., Apex",
+      "description": "Can you hear them? Can you hear the notes, the beats, the unique musical rhythms, and messages of the African American experience? Join us as Linda Gorham takes the audience on a musical journey over ",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/every-song-has-a-story%3a-black-music%e2%80%99s-impact-on-america/113403/",
+      "latitude": 35.7326745,
+      "longitude": -78.8504403
+    },
+    {
       "id": "86dd4050f2b0",
       "title": "Ernest Aines",
       "date": "2027-02-07T19:00:00",
@@ -5950,6 +5818,17 @@
       "url": "https://calendar.ncsu.edu/event/the-o-academy",
       "latitude": 35.783987,
       "longitude": -78.670804
+    },
+    {
+      "id": "fc4a5a2a386b",
+      "title": "TrapFit Celebrate Black History Month with Movement",
+      "date": "2027-02-10T19:00:00",
+      "location": "Morrisville Aquatics & Fitness Center, 1301 Morrisville Parkway, Morrisville",
+      "description": "Movement and music are integral to the culture and community of African Americans, as well as the African diaspora. Come move your body with a light HIIT workout featuring combos of dance and step aer",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/trapfit-celebrate-black-history-month-with-movement/113412/",
+      "latitude": 35.8099812,
+      "longitude": -78.840836
     },
     {
       "id": "c1d2a9514780",
@@ -6161,6 +6040,17 @@
       "longitude": -78.8293599
     },
     {
+      "id": "2207279babd4",
+      "title": "The Third Man",
+      "date": "2027-02-12T19:00:00",
+      "location": "Theatre Raleigh, 6638 Old Wake Forest Rd., Raleigh",
+      "description": "The American premiere of The Third Man brings the classic film noir thriller to the stage in a suspenseful adaptation set in postwar Vienna. Follow American writer Holly Martins as he investigates the",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/the-third-man/113406/",
+      "latitude": 35.8666527,
+      "longitude": -78.58811949999999
+    },
+    {
       "id": "b08a691dac2a",
       "title": "Ali Wong Live",
       "date": "2027-02-12T19:00:00",
@@ -6346,6 +6236,17 @@
       "url": "https://www.visitraleigh.com/event/youth-art-series-spring/113542/",
       "latitude": 35.8020468,
       "longitude": -78.5885185
+    },
+    {
+      "id": "9138e6d0d875",
+      "title": "Love at First Bark",
+      "date": "2027-02-13T19:00:00",
+      "location": "Morrisville Dog Park, 329 Franklin Upchurch Senior St., Morrisville",
+      "description": "Celebrate Valentine\u2019s Day with your pup at Love at First Bark! Enjoy themed activities, vendors, photo ops, food trucks, and more at the Morrisville Dog Park. Proof of rabies vaccination is required.",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/love-at-first-bark/113413/",
+      "latitude": 35.8211699,
+      "longitude": -78.8278478
     },
     {
       "id": "da0504ec6228",
@@ -7723,6 +7624,17 @@
       "longitude": -78.7812738
     },
     {
+      "id": "807752c4110b",
+      "title": "Black Box Dance Theatre\u2019s PATRIOT",
+      "date": "2027-03-05T19:00:00",
+      "location": "Stewart Theatre - Talley Student Center at North Carolina State University, 2610 Cates Ave., Raleigh",
+      "description": "Black Box Dance Theatre\u2019s PATRIOT Project is a multimedia dance, theater, and storytelling performance that honors the experiences of military veterans through movement and personal stories. Rooted in",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/black-box-dance-theatre%e2%80%99s-patriot/113404/",
+      "latitude": 35.7840099,
+      "longitude": -78.670987
+    },
+    {
       "id": "aa75d7105577",
       "title": "Ret-Con",
       "date": "2027-03-05T19:00:00",
@@ -8933,6 +8845,17 @@
       "longitude": -78.5087038
     },
     {
+      "id": "ea88c66cf57c",
+      "title": "On The Steps with Sachal Vadandani",
+      "date": "2027-04-02T19:00:00",
+      "location": "The Halle Cultural Arts Center, 237 N. Salem St., Apex",
+      "description": "On The Steps at The Halle offers an intimate acoustic concert experience, bringing audiences face-to-face with acclaimed touring artists in a setting limited to just 100 guests. The season closes with",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/on-the-steps-with-sachal-vadandani/113402/",
+      "latitude": 35.7326745,
+      "longitude": -78.8504403
+    },
+    {
       "id": "f6cb65a73df7",
       "title": "Axel Gremmelspacher, piano | Guest Artist Recital",
       "date": "2027-04-02T19:30:00",
@@ -9173,6 +9096,17 @@
       "url": "https://www.visitraleigh.com/event/acrylic-painting-tutorial%3a-farmhouse/113427/",
       "latitude": 35.6464417,
       "longitude": -78.8293599
+    },
+    {
+      "id": "30d6390df79b",
+      "title": "Rent",
+      "date": "2027-04-07T19:00:00",
+      "location": "Theatre Raleigh, 6638 Old Wake Forest Rd., Raleigh",
+      "description": "Jonathan Larson\u2019s Tony Award and Pulitzer Prize-winning musical Rent follows a group of artists and friends navigating love, friendship, and ambition amid the challenges of life in New York City durin",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/rent/113407/",
+      "latitude": 35.8666527,
+      "longitude": -78.5881195
     },
     {
       "id": "df9a58fdbd6a",
@@ -10429,6 +10363,17 @@
       "longitude": -78.9003041
     },
     {
+      "id": "b536ecb633a4",
+      "title": "Durham Bulls vs. Columbus Clippers",
+      "date": "2027-05-01T22:35:00",
+      "location": "Durham Bulls Athletic Park, Durham, NC",
+      "description": "Durham Bulls minor league baseball \u2014 Triple-A affiliate of the Tampa Bay Rays.",
+      "source": "Durham Bulls",
+      "url": "https://www.milb.com/durham",
+      "latitude": 35.9883,
+      "longitude": -78.8986
+    },
+    {
       "id": "54e377c56778",
       "title": "Chamber Orchestra of the Triangle - Music of Masks",
       "date": "2027-05-02T15:30:00",
@@ -10603,6 +10548,17 @@
       "url": "https://www.boothamphitheatre.com/event/tom-segura-preposterous/koka-booth-amphitheatre/cary-north-carolina/",
       "latitude": 35.7916,
       "longitude": -78.8152
+    },
+    {
+      "id": "d2e65e75d00c",
+      "title": "Cary Ballet Company's: Cinderella",
+      "date": "2027-05-09T19:00:00",
+      "location": "A.J. Fletcher Opera Theater at Martin Marietta Center for the Performing Arts, 2 E. South St., Ralei",
+      "description": "Come see Cary Ballet Company's rendition of Cinderella!",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/cary-ballet-companys%3a-cinderella/113401/",
+      "latitude": 35.7712601,
+      "longitude": -78.6396078
     },
     {
       "id": "019859204fdd",
@@ -10924,6 +10880,17 @@
       "longitude": -78.636884
     },
     {
+      "id": "dd33eb3095f4",
+      "title": "Kimberly Akimbo",
+      "date": "2027-06-02T19:00:00",
+      "location": "Theatre Raleigh, 6638 Old Wake Forest Rd., Raleigh",
+      "description": "Funny, poignant, and utterly original, Kimberly Akimbo is the Tony Award-winning Best Musical that reminds us life isn't measured by the years we have, but by how fully we choose to live them. As Kimb",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/kimberly-akimbo/113408/",
+      "latitude": 35.8666527,
+      "longitude": -78.5881195
+    },
+    {
       "id": "441114c4fd97",
       "title": "Come From Away",
       "date": "2027-06-04T19:30:00",
@@ -11144,6 +11111,17 @@
       "longitude": -78.851067
     },
     {
+      "id": "3b386514282b",
+      "title": "Ain't Too Proud: The Life and Times of the Temptations",
+      "date": "2027-08-11T19:00:00",
+      "location": "Theatre Raleigh, 6638 Old Wake Forest Rd., Raleigh",
+      "description": "The 2019 Tony Award-winning Broadway smash hit follows The Temptations' extraordinary journey from the streets of Detroit to the Rock & Roll Hall of Fame. Bursting with electrifying choreography, dazz",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/aint-too-proud%3a-the-life-and-times-of-the-temptations/113409/",
+      "latitude": 35.8666527,
+      "longitude": -78.5881195
+    },
+    {
       "id": "3445bd354f9e",
       "title": "Mary Chapin Carpenter",
       "date": "2027-08-11T19:30:00",
@@ -11309,6 +11287,17 @@
       "longitude": -78.8504515
     },
     {
+      "id": "56f7445fb120",
+      "title": "Kick or Treat the Trail",
+      "date": "2027-10-29T19:00:00",
+      "location": "Knightdale Station Park, 810 N. First Ave., Knightdale",
+      "description": "Put on your best costume and join us with Neuse River Futbol Alliance for a night of spooky fun! Enjoy trick-or-treat stations, games, activities, food trucks, and music. Don\u2019t forget your candy bucke",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/kick-or-treat-the-trail/113881/",
+      "latitude": 35.7953674,
+      "longitude": -78.470932
+    },
+    {
       "id": "100207fe9e33",
       "title": "NC Comicon",
       "date": "2027-11-06T10:00:00",
@@ -11318,6 +11307,39 @@
       "url": "https://www.discoverdurham.com/events/nc-comicon1-2/",
       "latitude": 35.9975142,
       "longitude": -78.9023468
+    },
+    {
+      "id": "9cbea156a2c6",
+      "title": "Veterans Day Tribute",
+      "date": "2027-11-07T19:00:00",
+      "location": "Knightdale Station Park, 810 N. First Ave., Knightdale",
+      "description": "Pay tribute to the men and women who have served our country at Knightdale\u2019s Veterans Day Tribute. This event is co-sponsored by the Two Green Thumbs Garden Club with the Town providing operational su",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/veterans-day-tribute/113882/",
+      "latitude": 35.7953674,
+      "longitude": -78.470932
+    },
+    {
+      "id": "66e47bf010c6",
+      "title": "Turkey Leg 5K",
+      "date": "2027-11-20T19:00:00",
+      "location": "Knightdale Station Park, 810 N. First Ave., Knightdale",
+      "description": "Celebrate the season with the annual Turkey Leg 5K! This fun run is open to both runners and walkers, with the race starting and finishing in the park. Each participant will receive a medal and a spec",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/turkey-leg-5k/113883/",
+      "latitude": 35.7973172,
+      "longitude": -78.4752261
+    },
+    {
+      "id": "7c000d65ca98",
+      "title": "Tree Lighting",
+      "date": "2027-12-03T19:00:00",
+      "location": "Knightdale Station Park, 810 N. First Ave., Knightdale",
+      "description": "Kick off the holiday season with an evening of festive fun! Take pictures with Santa, enjoy performances by local entertainers, sip on hot chocolate, snack on cookies, and help us count down to the li",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/tree-lighting/113884/",
+      "latitude": 35.7953674,
+      "longitude": -78.470932
     },
     {
       "id": "538136869e7b",
@@ -11331,6 +11353,17 @@
       "longitude": -78.9030268
     },
     {
+      "id": "f616aeb5e7ed",
+      "title": "Christmas Parade",
+      "date": "2027-12-11T19:00:00",
+      "location": "Knightdale Station Park, 810 N. First Ave., Knightdale",
+      "description": "Experience the magic of the season at Knightdale\u2019s Christmas Parade! Enjoy festive floats, marching bands, local performers, and a special appearance by Santa himself as the holiday spirit comes to li",
+      "source": "Visit Raleigh",
+      "url": "https://www.visitraleigh.com/event/christmas-parade/113885/",
+      "latitude": 35.7957839,
+      "longitude": -78.4745353
+    },
+    {
       "id": "2c81073a16cb",
       "title": "December Craft Coven Craft Club - Light-Up Mushroom Book",
       "date": "2027-12-14T19:00:00",
@@ -11342,8 +11375,8 @@
       "longitude": -78.851067
     }
   ],
-  "last_updated": "2026-12-31T17:28:01.433579",
-  "total_events": 1031,
+  "last_updated": "2027-01-01T14:05:37.690827",
+  "total_events": 1034,
   "sources": [
     "Manual Events",
     "Visit Raleigh",
@@ -11368,22 +11401,22 @@
   ],
   "source_counts": {
     "Manual Events": 0,
-    "Visit Raleigh": 404,
-    "Indy Week": 1,
-    "Visit Durham": 255,
+    "Visit Raleigh": 429,
+    "Indy Week": 0,
+    "Visit Durham": 233,
     "DPAC": 49,
     "NC Museum of Art": 28,
-    "Cat's Cradle": 86,
+    "Cat's Cradle": 84,
     "Lincoln Theatre": 38,
-    "Duke Events": 36,
+    "Duke Events": 37,
     "UNC Events": 89,
     "NC State Events": 65,
-    "Marbles Kids Museum": 22,
+    "Marbles Kids Museum": 25,
     "Morehead Planetarium": 30,
     "Raleigh Little Theatre": 5,
     "PlayMakers Rep": 3,
     "Artspace Raleigh": 10,
-    "Durham Bulls": 19,
+    "Durham Bulls": 20,
     "Carolina Hurricanes": 23,
     "Booth Amphitheatre": 2,
     "Red Hat Amphitheater": 1
@@ -11421,17 +11454,6 @@
       "url": "https://www.visitraleigh.com/event/sewing-level-1%3a-machine-sewing-for-absolute-beginners/113464/",
       "latitude": 35.8020468,
       "longitude": -78.5885185
-    },
-    {
-      "id": "a4f21feff3d9",
-      "title": "Teacher Workday Camp: Craft Sampler K-3rd Grade",
-      "date": "2027-01-19T19:00:00",
-      "location": "Craft Habit, 3224 Lake Woodard Dr. Ste 101, Raleigh",
-      "description": "Give your K-3rd grader a creative spin on their school break! Our single-day camp sessions are a perfect blend of unique crafts, fun games, and imaginative play. Each day features a new project that k",
-      "source": "Visit Raleigh",
-      "url": "https://www.visitraleigh.com/event/teacher-workday-camp%3a-craft-sampler-k-3rd-grade/113475/",
-      "latitude": 35.8021384,
-      "longitude": -78.5886125
     },
     {
       "id": "a3683afeeab8",
